@@ -16,21 +16,21 @@ There are currently two different models of the Peppy Player:
 
 The individual **Hardware** features for each player can be found on its own wiki pages. Here are the key features of the **Hardware** component common for both players:
 * It is based on popular single-board computer **Raspberry Pi**.
-* High quality audio achieved either by using external Digital-to-Analog Converter like in [microPeppy](https://github.com/project-owner/microPeppy.doc/wiki/Home) model or by using single-board Integrated Amplifier like in [Peppy](https://github.com/project-owner/Peppy.doc/wiki/Home) model.
+* High quality audio achieved either by using external Digital-to-Analog Converter like in [**microPeppy**](https://github.com/project-owner/microPeppy.doc/wiki/Home) model or by using single-board Integrated Amplifier like in [**Peppy**](https://github.com/project-owner/Peppy.doc/wiki/Home) model.
 * The most common ways to control Peppy Players are:
     * **Infrared Remote Control**
     * **Web Browser** running on any computer in a local network or mobile device
 
-Here are the key features of the **Software **component:
+Here are the key features of the **Software** component:
 * This is application written in Python.
-* It provides Graphical User Interface for audio players running in a headless mode. Currently Peppy supports 'mpd' and 'mplayer' audio player.
+* It provides Graphical User Interface for audio players running in a headless mode. Currently Peppy Players can use '**mpd**' and '**mplayer**' audio players.
 * Embedded Web Server allows to control audio playback from any Web Browser in your local network.
-* The screen resolution of the player depends on the model. Peppy Player has resolution 480*320. microPeppy Player has resolution 320x240.
+* The screen resolution of the player depends on the model. [**Peppy Player**](https://github.com/project-owner/Peppy.doc/wiki/Home) has resolution 480*320 pixels and [**microPeppy Player**](https://github.com/project-owner/microPeppy.doc/wiki/Home) has resolution 320x240 pixels.
 * Currently Peppy has only Internet Radio functionality. In the future releases support for playing audio files and streams will be implemented as well.
-* By default Peppy has playlists containing free radio stations for English, French, German and Russian languages. Users can add their own stations to the playlists.
+* By default Peppy Players have playlists containing free radio stations for English, French, German and Russian languages. Users can add their own stations to the playlists.
 
 The key features of the **Woodware** component include:
 * Original custom design.
-* Made of solid wood. Cherry and Walnut used for Peppy Player and Sapele was used for microPeppy Player.
+* Made of solid wood. Cherry and Walnut used for [**Peppy Player**](https://github.com/project-owner/Peppy.doc/wiki/Home) and Sapele was used for [**microPeppy Player**](https://github.com/project-owner/microPeppy.doc/wiki/Home).
 * Natural finish - the variation of [French polish](https://en.wikipedia.org/wiki/French_polish).
 
