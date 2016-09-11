@@ -12,7 +12,12 @@ Why Peppy? This is the first word which came to my mind when I tried to find out
 
 There are currently two different models of the Peppy Player:
 * [**Peppy Player**](https://github.com/project-owner/Peppy.doc/wiki/Home)
+
+[[https://github.com/project-owner/PeppyPlayers.doc/blob/master/peppy-player.jpg|alt=peppy-player]]
+
 * [**microPeppy Player**](https://github.com/project-owner/microPeppy.doc/wiki/Home)
+
+[[https://github.com/project-owner/PeppyPlayers.doc/blob/master/micro-peppy-player.jpg|alt=micro-peppy-player]]
 
 The individual **Hardware** features for each player can be found on its own wiki pages. Here are the key features of the **Hardware** component common for both players:
 * It is based on popular single-board computer **Raspberry Pi**.
