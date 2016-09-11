@@ -5,7 +5,7 @@
 * **Woodware**
 
 <p align="center">
-[[https://github.com/project-owner/PeppyPlayers.doc/blob/master/images/peppy.png|alt=peppy]]
+[[https://github.com/project-owner/PeppyPlayers.doc/blob/master/peppy.png|alt=peppy]]
 </p>
 
 Why Peppy? This is the first word which came to my mind when I tried to find out any word which would contain three **P** characters for **P**ython **P**ygame **P**layer. That reflects the fact that the software component was written in Python language using Pygame library.
