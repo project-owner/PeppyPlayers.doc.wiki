@@ -28,14 +28,13 @@ The individual **Hardware** features for each player can be found on its own wik
 * High quality audio achieved either by using external Digital-to-Analog Converter like in [**µPeppy**](https://github.com/project-owner/microPeppy.doc/wiki/Home) model or by using single-board Integrated Amplifier like in [**Peppy**](https://github.com/project-owner/Peppy.doc/wiki/Home) model.
 * The most common ways to control Peppy Players are:
     * **Infrared Remote Control**
-    * **Web Browser** running on any computer in a local network or mobile device
+    * **Web Browser** running on any computer/mobile device connected to your local network
 
 Here are the key features of the **Software** component:
 * This is application written in Python.
 * It provides Graphical User Interface for audio players running in a headless mode. Currently Peppy Players can use '**mpd**' and '**mplayer**' audio players.
 * Embedded Web Server allows to control audio playback from any Web Browser in your local network.
 * The screen resolution of the player depends on the model. [**Peppy**](https://github.com/project-owner/Peppy.doc/wiki/Home) has resolution 480*320 pixels and [**µPeppy**](https://github.com/project-owner/microPeppy.doc/wiki/Home) has resolution 320x240 pixels.
-* Currently Peppy has only Internet Radio functionality. In the future releases support for playing audio files and streams will be implemented as well.
 * By default Peppy Players have playlists containing free radio stations for English, French, German and Russian languages. Users can add their own stations to the playlists.
 
 The key features of the **Woodware** component include:
