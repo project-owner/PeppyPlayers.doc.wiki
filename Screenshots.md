@@ -1,4 +1,4 @@
-Here are several screenshots which give the idea how Peppy Player UI looks like.
+Here are several screenshots (320*240 pixels)which give the idea how Peppy Player UI looks like.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/ex-1.png|alt=ex-1]]
 </p>
