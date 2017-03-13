@@ -6,6 +6,9 @@ Here are several screenshots which give the idea how Peppy Player UI looks like.
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/ex-2.png|alt=ex-2]]
 </p>
 <p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/ex-3.png|alt=ex-3]]
+</p>
+<p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/ex-4.png|alt=ex-4]]
 </p>
 <p align="center">
