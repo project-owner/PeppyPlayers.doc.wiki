@@ -32,7 +32,7 @@ The individual **Hardware** features for each player can be found on its own wik
 
 Here are the key features of the **Software** component:
 * This is application written in Python.
-* It provides Graphical User Interface for audio players running in a headless mode. Currently Peppy Players can use '**mpd**' and '**mplayer**' audio players.
+* It provides Graphical User Interface for audio players running in a headless mode. Currently Peppy Players can use '**mpd**', '**mplayer**' and '**vlc**' audio players.
 * Embedded Web Server allows to control audio playback from any Web Browser in your local network.
 * The screen resolution of the player depends on the model. [**Peppy**](https://github.com/project-owner/Peppy.doc/wiki/Home) has resolution 480*320 pixels and [**µPeppy**](https://github.com/project-owner/microPeppy.doc/wiki/Home) has resolution 320x240 pixels.
 * By default Peppy Players have playlists containing free radio stations for English, French, German and Russian languages. Users can add their own stations to the playlists.
