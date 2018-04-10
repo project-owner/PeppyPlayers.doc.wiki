@@ -12,7 +12,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Add support for commercial radio stations (e.g. Spotify etc.)
 
-* Implement automatic radio stations update. Sometimes radio stations change the URLs/links to their station. In order to avoid manual playlists updates during next release it would be more convenient if Peppy player could connect to github, detect that the link(s) to radio station were changed and update those links locally.
+* Implement automatic radio stations update. Sometimes radio stations change their URLs/links. In order to avoid manual playlists updates during next release it would be more convenient if Peppy player could connect to github, detect that the link(s) to radio stations were changed and update those links locally.
 
 * Create Configuration Menu. Some configuration settings could be moved from properties files into Configuration menu. That would make player more user friendly.
 
