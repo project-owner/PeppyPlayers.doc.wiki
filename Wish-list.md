@@ -4,6 +4,8 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Create language plug-ins to simplify the process of adding new languages to the Peppy player.
 
+* Implement favorites for radio stations, audio files and audio books.
+
 * Display CD cover art retrieved from the web.
 
 * Implement voice search functionality. That will allow to search through file system, radio playlists and audio books using voice commands.
