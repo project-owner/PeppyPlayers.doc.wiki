@@ -1,0 +1,27 @@
+Here is the wish list for new Peppy player features. There is no any particular order and dates for implementation.
+
+* Implement automatic software updates. That could be done by pressing 'Install new version' button whenever new release is available.
+
+* Add support for commercial radio stations (e.g. Spotify etc.)
+
+* Implement automatic radio stations update. Sometimes radio stations change the URLs/links to their station. In order to avoid manual playlists updates during next release it would be more convenient if Peppy player could connect to github, detect that the link(s) to radio station were changed and update those links locally.
+
+* Create Configuration Menu. Some configuration settings could be moved from properties files into Configuration menu. That would make player more user friendly.
+
+* Implement Equalizer UI.
+
+* Add Weather Forecast screensaver.
+
+* Add Spectrum Analyzer screensaver.
+
+* Animate labels. Currently long button labels are truncated and the characters which don't fit to the button boundaries are replaced by ellipsis. The scrolling animation could be added for such button if it's selected.
+
+* Implement sliding menus. Right now arrow buttons serve the purpose of switching to the next/previous radio stations. In addition to that sliding actions could be implemented.
+
+* Create different UI layouts and color themes for the desktop and Web UIs. It should be possible to switch between layouts by changing corresponding configuration settings.
+
+* Add command line interface. Such interface will allow to control player by issuing command line commands.
+
+* Implement support for different voice assistants (e.g. Amazon Alexa etc.). Currently Peppy player supports Google Voice Assistant.
+
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screenshots)
