@@ -6,7 +6,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Display CD cover art retrieved from the web.
 
-* Implement voice search functionality. That will allow to search through file system, radio playlists, audio books using voice commands.
+* Implement voice search functionality. That will allow to search through file system, radio playlists and audio books using voice commands.
 
 * Add support for commercial radio stations (e.g. Spotify etc.)
 
