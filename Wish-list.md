@@ -2,6 +2,8 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement automatic software updates. That could be done by pressing 'Install new version' button whenever new release is available.
 
+* Create language plug-ins to simplify adding new languages to the Peppy player.
+
 * Add support for commercial radio stations (e.g. Spotify etc.)
 
 * Implement automatic radio stations update. Sometimes radio stations change the URLs/links to their station. In order to avoid manual playlists updates during next release it would be more convenient if Peppy player could connect to github, detect that the link(s) to radio station were changed and update those links locally.
