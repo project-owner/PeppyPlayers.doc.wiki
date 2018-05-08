@@ -32,4 +32,6 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement support for different voice assistants (e.g. Amazon Alexa etc.). Currently Peppy player supports Google Voice Assistant.
 
+* Provide disk images for distributing Peppy player in different configurations.
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screenshots)
