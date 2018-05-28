@@ -34,4 +34,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Provide disk images for distributing Peppy player in different configurations.
 
+* Make player completely accessible for disabled people. For example adding text-to-speech and voice search functionalities in addition to existing voice commands can make player completely accessible for visually impaired people.
+
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screenshots)
