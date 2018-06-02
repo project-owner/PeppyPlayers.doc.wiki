@@ -4,3 +4,4 @@
 * [µPeppy](https://github.com/project-owner/microPeppy.doc/wiki/Home)
 * [Screenshots](https://github.com/project-owner/PeppyPlayers.doc/wiki/Screenshots)
 * [Wish List](https://github.com/project-owner/PeppyPlayers.doc/wiki/Wish-List)
+* [Wish List](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk Images)
