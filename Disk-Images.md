@@ -3,13 +3,19 @@ Disk images simplify Peppy player installation and configuration processes. That
 ### Disk Images. Vermeer Edition
 Base Operating System: Raspbian Stretch Lite 04/18/2018
 
-The login is **pi** the password **Vermeer**. It's highly recommended to change the password after the first login using **raspi-config** utility.
-
 | Video | File Name | Zip File Size | Img File Size |
 |:------|:----------|:--------------|:--------------|
 | Headless | [vermeer-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.06.02/vermeer-headless.zip) | 1.1GB (1,094,824,651 bytes) | 3.1GB (3,054,187,008 bytes) |
 | Waveshare 3.5" LCD | [vermeer-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.06.02/vermeer-waveshare.3.5.zip) | 1.2GB (1,184,008,038 bytes) | 3.2GB (3,181,597,184 bytes) |
 | Adafruit 3.5" LCD | [vermeer-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.06.02/vermeer-adafruit.3.5.zip) | 1.3GB (1,293,541,996 bytes) | 3.4GB (3,369,251,328 bytes) |
+
+The login is **pi** the password **Vermeer**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
+### Hardware Requirements
+The following hardware is required for all disk images:
+* Any model of Raspberry Pi.
+* Micro SD flash card (4GB minimum).
+* Speaker(s) connected to 3.5mm audio jack on Raspberry Pi.
 
 ### Headless Disk Image
 This disk image has the following software and configuration:
@@ -24,14 +30,22 @@ This disk image has the following software and configuration:
 * LIRC/PyLIRC, patched for using with Python 3, configured for using with WD TV Live IR remote control, disabled in (/boot/config.txt)
 * Peppy Player Vermeer Edition, configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
+Hardware required for Headless Disk Image:
+* Any mobile device with Web Browser to control Peppy Player.
+
 ### Waveshare 3.5" Disk Image
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Waveshare 3.5" LCD driver was installed and configured.
 * libts-bin library for touchscreen calibration.
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD.
 
+Additional hardware required for Waveshare Disk Image:
+* Waveshare 3.5" LCD connected to Raspberry Pi via GPIO connector.
+
 ### Adafruit 3.5" Disk Image
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Adafruit 3.5" LCD driver was installed and configured.
 * Peppy Player was configured to work with GUI displayed in Adafruit LCD, Peppy Player splash screen was configured.
- 
+
+Additional hardware required for Adafruit Disk Image:
+* Adafruit 3.5" LCD connected to Raspberry Pi via GPIO connector.
