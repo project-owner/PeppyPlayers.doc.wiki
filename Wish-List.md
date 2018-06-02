@@ -36,5 +36,11 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Make player completely accessible for disabled people. For example adding text-to-speech and search by voice functionalities in addition to the existing voice commands can make player completely accessible for visually impaired people.
 
+* Use SVG images as the source for all icons. Pygame doesn't support SVG format directly. Therefore some library which converts vector SVG images into bitmap images should be leveraged.
+
+* Support startup and shutdown scripts. Those scripts could be launched during player startup and shutdown. Users could place any custom code to those scripts for any custom functionality.
+
+* Add support for buttons connected to GPIO connector. The buttons could serve the navigation purposes.
+
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screenshots)
