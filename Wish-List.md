@@ -41,6 +41,3 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Support startup and shutdown scripts. Those scripts could be launched during player startup and shutdown. Users could place any custom code to those scripts for any custom functionality.
 
 * Add support for buttons connected to GPIO connector. The buttons could serve the navigation purposes.
-
-
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screenshots)
