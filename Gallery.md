@@ -26,4 +26,38 @@ Here are Lyubo's comments about the project:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/b1.jpg|alt=image3]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Sketches)
+### Three portable Peppy players by Klaus (Germany)
+
+Klaus created three very attractive portable players. In addition to these nice players Klaus also provided valuable help for Peppy Player configuration and helped to improve these wiki pages.
+
+The first player has the following features:
+* Raspberry Pi Model: 2B
+* Display: Adafruit 3.5" pitft touchscreen resistive
+* Audio: X-mini Speaker connected through 3.5 mm audio jack to Raspberry Pi
+* OS: Adafruit 2016-11-08-pitft-35r
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/k1.jpg|alt=k1]]
+</p>
+
+The second player has the following features:
+* Raspberry Pi Model: 3B
+* Display: Waveshare 3.2" touchscreen resistive
+* Audio: Bluetooth JBL Go Speaker
+* OS: Adafruit 2016-11-08-pitft-35r
+
+More details about Bluetooth configuration can be found in [forum post](https://forum-raspberrypi.de/forum/thread/38115-peppy-webradio/?postID=326278#post326278) prepared by Klaus. And [here](https://forum-raspberrypi.de/forum/thread/38902-bluetooth-audio-for-headless-raspbian-jessie/?postID=330844#post330844) is his another detailed tutorial.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/k2.jpg|alt=k2]]
+</p>
+
+The third player has the following features:
+* Raspberry Pi Model: 2B
+* Display: Waveshare 2.8" touchscreen resistive
+* Audio: Bluetooth JBL Go Speaker
+* OS: Adafruit 2016-11-08-pitft-35r
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/k3.jpg|alt=k3]]
+</p>
