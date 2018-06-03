@@ -3,7 +3,7 @@ Disk images simplify Peppy player installation and configuration processes. That
 ### Disk Images. Vermeer Edition
 Base Operating System: Raspbian Stretch Lite 04/18/2018
 
-| Video | File Name | Zip File Size | Img File Size |
+| Display | File Name | Zip File Size | Img File Size |
 |:------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | [vermeer-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.06.02/vermeer-headless.zip) | 1.1GB (1,094,824,651 bytes) | 3.1GB (3,054,187,008 bytes) |
 | [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | [vermeer-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.06.02/vermeer-waveshare.3.5.zip) | 1.2GB (1,184,008,038 bytes) | 3.2GB (3,181,597,184 bytes) |
