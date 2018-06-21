@@ -43,3 +43,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Add support for buttons connected to GPIO connector. The buttons could serve the navigation purposes.
 
 * Support 2 lines 16x2 LCDs. Such LCDs usually are cheaper and occupy less space though still can be usable for minimalist projects.
+
+* Provide support for local FM radio stations by using RTL-SDR USB dongle.
