@@ -1,4 +1,4 @@
-Here is the wish list for new Peppy player features. There is no any particular order and dates for implementation.
+Here is the wish list for new Peppy player features. There is no any particular order and dates for implementation. Stroked text will indicate that the item was implemented.
 
 * Implement automatic software updates. That could be done by pressing 'Install new version' button whenever new release is available.
 
@@ -32,7 +32,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement support for different voice assistants (e.g. Amazon Alexa etc.). Currently Peppy player supports Google Voice Assistant.
 
-* Provide disk images for distributing Peppy player in different configurations.
+* <strike>Provide disk images for distributing Peppy player in different configurations</strike>.
 
 * Make player completely accessible for disabled people. For example adding text-to-speech and search by voice functionalities in addition to the existing voice commands can make player completely accessible for visually impaired people.
 
