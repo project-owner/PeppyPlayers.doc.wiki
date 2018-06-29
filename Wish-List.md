@@ -47,3 +47,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Provide support for listening local FM radio stations by using RTL-SDR USB dongle.
 
 * Add ability to connect Bluetooth speakers/headphones.
+
+* Implement Alarm Clock functionality.
