@@ -49,3 +49,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Add ability to connect Bluetooth speakers/headphones.
 
 * Implement Alarm Clock functionality.
+
+* Create 3D desktop UI using OpenGL and Web UI using WebGL.
