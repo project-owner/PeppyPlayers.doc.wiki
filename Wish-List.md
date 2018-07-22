@@ -2,11 +2,11 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement automatic software updates. That could be done by pressing 'Install new version' button whenever new release is available.
 
-* Create language plug-ins to simplify the process of adding new languages to the Peppy player.
+* <strike>Create language plug-ins to simplify the process of adding new languages to the Peppy player.</strike>
 
 * Implement favorites for radio stations, audio files and audio books.
 
-* Display CD cover art retrieved from the web.
+* <strike>Display CD cover art retrieved from the web.</strike>
 
 * Implement voice search functionality. That will allow to search through file system, radio playlists and audio books using voice commands.
 
@@ -18,7 +18,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement Equalizer UI.
 
-* Add Weather Forecast screensaver.
+* <strike>Add Weather Forecast screensaver.</strike>
 
 * Add Spectrum Analyzer screensaver.
 
@@ -46,7 +46,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Provide support for listening local FM radio stations by using RTL-SDR USB dongle.
 
-* Add ability to connect Bluetooth speakers/headphones.
+* <strike>Add ability to connect Bluetooth speakers/headphones.</strike>
 
 * Implement Alarm Clock functionality.
 
