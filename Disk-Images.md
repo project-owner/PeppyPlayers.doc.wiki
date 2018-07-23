@@ -51,7 +51,7 @@ This disk image has the following software and configuration:
 * Pygame, patched to fix touchscreen issues.
 * RPi.GPIO library, required for Rotary Encoders, python3-serial for serial interface, python3-smbus for I2C interface.
 * Tornado 4.5.3 Web Server (required for Web UI).
-* LIRC/PyLIRC, patched for using with Python 3, configured for using with WD TV Live IR remote control, disabled in (/boot/config.txt)
+* LIRC/PyLIRC, patched for using with Python 3, configured for using with WD TV Live IR remote control, disabled in /boot/config.txt
 * Peppy Player Vermeer Edition, configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
 Hardware required for Headless Disk Image:
