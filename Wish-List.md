@@ -61,3 +61,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Implement music collection catalog functionality based on some lightweight database.
 
 * Add CD ripping functionality.
+
+* Display the album of the current song for each web radio station.
