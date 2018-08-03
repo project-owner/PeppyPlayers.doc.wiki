@@ -51,3 +51,13 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Implement Alarm Clock functionality.
 
 * Create 3D desktop UI using OpenGL and Web UI using WebGL.
+
+* Add song lyrics screensaver.
+
+* Support omxplayer with control over dbus.
+
+* Provide unit testing framework which should help to detect regression bugs at earlier stage.
+
+* Implement music collection catalog functionality based on some lightweight database.
+
+* Add CD ripping functionality.
