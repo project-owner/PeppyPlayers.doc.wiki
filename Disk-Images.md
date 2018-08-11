@@ -19,8 +19,8 @@ Base Operating System: Raspbian Stretch Lite 06/27/2018
 
 | Display | File Name | Zip File Size | Img File Size |
 |:------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | rubens-headless.zip | 1.2GB (1,239,609,344 bytes) | 3.1GB (3,106,914,304 bytes) |
-| [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | [rubens-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.07.22/rubens-waveshare.3.5.zip) | 1.2GB (1,228,718,080 bytes) | 3.0GB (3,038,875,648 bytes) |
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | [rubens-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.07.22/rubens-headless.zip) | 1.2GB (1,239,479,309 bytes) | 3.1GB (3,107,340,800 bytes) |
+| [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | rubens-waveshare.3.5.zip | 1.2GB (1,228,718,080 bytes) | 3.0GB (3,038,875,648 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | [rubens-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.07.22/rubens-adafruit.3.5.zip) | 1.4GB (1,373,370,081 bytes) | 3.4GB (3,389,125,120 bytes) |
 
 The login is **pi** the password **Rubens**. It's highly recommended to change the password after the first login using **raspi-config** utility.
