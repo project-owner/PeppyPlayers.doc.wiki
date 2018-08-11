@@ -2,11 +2,11 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement automatic software updates. That could be done by pressing 'Install new version' button whenever new release is available.
 
-* <strike>Create language plug-ins to simplify the process of adding new languages to the Peppy player.</strike>
+* ~~Create language plug-ins to simplify the process of adding new languages to the Peppy player.~~
 
 * Implement favorites for radio stations, audio files and audio books.
 
-* <strike>Display CD cover art retrieved from the web.</strike>
+* ~~Display CD cover art retrieved from the web.~~
 
 * Implement voice search functionality. That will allow to search through file system, radio playlists and audio books using voice commands.
 
@@ -18,7 +18,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement Equalizer UI.
 
-* <strike>Add Weather Forecast screensaver.</strike>
+* ~~Add Weather Forecast screensaver.~~
 
 * Add Spectrum Analyzer screensaver.
 
@@ -32,7 +32,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement support for different voice assistants (e.g. Amazon Alexa etc.). Currently Peppy player supports Google Voice Assistant.
 
-* <strike>Provide disk images for distributing Peppy player in different configurations</strike>.
+* ~~Provide disk images for distributing Peppy player in different configurations.~~
 
 * Make player completely accessible for disabled people. For example adding text-to-speech and search by voice functionalities in addition to the existing voice commands can make player completely accessible for visually impaired people.
 
@@ -46,7 +46,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Provide support for listening local FM radio stations by using RTL-SDR USB dongle.
 
-* <strike>Add ability to connect Bluetooth speakers/headphones.</strike>
+* ~~Add ability to connect Bluetooth speakers/headphones.~~
 
 * Implement Alarm Clock functionality.
 
@@ -62,4 +62,8 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Add CD ripping functionality, which will get track list from freedb and album art from discogs.com.
 
-* Display the album of the current song for each web radio station.
+* Display the album art of the current song for each web radio station.
+
+* Add streaming podcasts functionality.
+
+* Implement horoscope screensaver (depends on availability of the public web service).
