@@ -68,4 +68,4 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement horoscope screensaver (depends on availability of the public web service).
 
-* Implement recursive playback - when user keeps folder icon pressed for a second or so then recursive playback can be triggered which will cause automatic playback of all files in that folder and in all sub-folders.
+* Implement recursive playback - when folder icon was kept pressed for a second or so then recursive playback can be triggered which will cause automatic playback of all files in that folder and in all sub-folders.
