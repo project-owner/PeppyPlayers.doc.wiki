@@ -14,7 +14,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement automatic radio stations update. Sometimes radio stations change their URLs/links. In order to avoid manual playlists updates during next release it would be more convenient if Peppy player could connect to github, detect that the link(s) to radio stations were changed and update those links locally.
 
-* Create Configuration Menu. Some configuration settings could be moved from properties files into Configuration menu. That would make player more user friendly.
+* Create Configuration Menu. Some configuration settings could be moved from properties files into Configuration menu. That would make player more user friendly. Because of large number of Peppy configuration settings and limited space on small displays the best place for Configuration menu is Web UI.
 
 * Implement Equalizer UI.
 
@@ -67,3 +67,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Add streaming podcasts functionality.
 
 * Implement horoscope screensaver (depends on availability of the public web service).
+
+* Implement recursive playback - when user keeps folder icon pressed for a second or so then recursive playback can be triggered which will cause automatic playback of all files in that folder and in all sub-folders.
