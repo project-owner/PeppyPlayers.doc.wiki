@@ -16,7 +16,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Create Configuration Menu. Some configuration settings could be moved from properties files into Configuration menu. That would make player more user friendly. Because of large number of Peppy configuration settings and limited space on small displays the best place for Configuration menu is Web UI.
 
-* Implement Equalizer UI.
+* ~~Implement Equalizer UI.~~
 
 * ~~Add Weather Forecast screensaver.~~
 
@@ -36,7 +36,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Make player completely accessible for disabled people. For example adding text-to-speech and search by voice functionalities in addition to the existing voice commands can make player completely accessible for visually impaired people.
 
-* Use SVG images as the source for all icons. Pygame doesn't support SVG format directly. Therefore some library which converts vector SVG images into bitmap images should be leveraged.
+* ~~Use SVG images as the source for all icons. Pygame doesn't support SVG format directly. Therefore some library which converts vector SVG images into bitmap images should be leveraged.~~
 
 * Support startup and shutdown scripts. Those scripts could be launched during player startup and shutdown. Users could place any custom code to those scripts for any custom functionality.
 
@@ -62,7 +62,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Add CD ripping functionality, which will get track list from freedb and album art from discogs.com.
 
-* Display the album art of the current song for each web radio station.
+* ~~Display the album art of the current song for each web radio station.~~
 
 * Add streaming podcasts functionality.
 
