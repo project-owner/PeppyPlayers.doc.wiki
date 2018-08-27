@@ -21,10 +21,10 @@ Base Operating System: Raspbian Stretch Lite 06/27/2018
 
 | Display | File Name | Zip File Size | Img File Size |
 |:------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | [velazquez-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.26/velazquez-headless.zip) | 1.4GB (1,396,823,266 bytes) | 3.3GB (3,319,304,704 bytes) |
-| [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | [velazquez-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.26/velazquez-waveshare.3.5.zip) | 1.2GB (1,184,008,038 bytes) | 3.4GB (3,383,243,264 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | [velazquez-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.26/vermeer-adafruit.3.5.zip) | 1.5GB (1,530,048,171 bytes) | 3.4GB (3,469,070,848 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | [velazquez-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.26/velazquez-waveshare.5.0-hdmi.zip) | 1.4GB (1,427,020,564 bytes) | 3.3GB (3,315,810,816 bytes) |
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | [velazquez-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-headless.zip) | 1.4GB (1,396,823,266 bytes) | 3.3GB (3,319,304,704 bytes) |
+| [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | [velazquez-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-waveshare.3.5.zip) | 1.2GB (1,184,008,038 bytes) | 3.4GB (3,383,243,264 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | [velazquez-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-adafruit.3.5.zip) | 1.5GB (1,530,048,171 bytes) | 3.4GB (3,469,070,848 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | [velazquez-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-waveshare.5.0-hdmi.zip) | 1.4GB (1,427,020,564 bytes) | 3.3GB (3,315,810,816 bytes) |
 
 The login is **pi** the password **Velazquez**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
