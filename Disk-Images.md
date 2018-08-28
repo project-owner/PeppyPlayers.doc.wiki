@@ -1,8 +1,6 @@
-Disk images simplify Peppy player installation and configuration processes. That can save a lot of time especially for people who are not so familiar with Linux or don't want to learn all the details involved into the configuration process. 
+Disk images simplify Peppy player installation and configuration processes. That can save a lot of time especially for people who are not so familiar with Linux or don't want to learn all the details involved into the configuration process. All software components of Peppy Player can be also installed and configured manually by following the [Expert Installation Guide](https://github.com/project-owner/Peppy.doc/wiki/Expert).
 
 To download the image just click on its file name. After downloading the file unzip it and write to your SD card [the same way you write any other OS](https://elinux.org/RPi_Easy_SD_Card_Setup). Minimum SD card size is 4GB. Insert SD card with image into your Raspberry Pi and you are ready to go. The initial startup process usually takes longer than the regular one. Please be patient.
-
-All software components of Peppy Player can be also installed and configured manually by following the [Expert Installation Guide](https://github.com/project-owner/Peppy.doc/wiki/Expert).
 
 The disk images for two releases will be always available. One disk image will be for the latest release and the other for the previous release. This way it will be possible to have access to the previous release if there are any issues  in the latest release.
 
@@ -57,10 +55,10 @@ This disk image has the following software and configuration:
 * Library **discogs_client**, required for retrieving CD album art.
 * Library **bluealsa**, required for configuring Bluetooth devices as ALSA devices.
 * Version control system **git**, required for installing software from GitHub.
-* Peppy Player Vermeer Edition, configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
+* Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
 Hardware required for Headless Disk Image:
-* Any computer or mobile device with Web Browser to control Peppy Player.
+* Any computer or mobile device with Web Browser to control Peppy Player via Web UI.
 
 ### Waveshare 3.5" Disk Image
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
