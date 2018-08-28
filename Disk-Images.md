@@ -81,7 +81,7 @@ Additional hardware required for Adafruit Disk Image:
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Waveshare 5.0" LCD driver was installed and configured.
 * libts-bin library for touchscreen calibration.
-* Peppy Player was configured to work with GUI displayed in Waveshare LCD.
+* Peppy Player was configured to work with GUI displayed in Waveshare LCD, Peppy Player splash screen was configured.
 
 Additional hardware required for Waveshare 5.0" Disk Image:
 * [Waveshare 5.0" LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) connected to Raspberry Pi via GPIO and HDMI connectors.
