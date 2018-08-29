@@ -48,7 +48,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * ~~Add ability to connect Bluetooth speakers/headphones.~~
 
-* Implement Alarm Clock functionality.
+* Implement Alarm Clock functionality. That will allow to switch the player on at particular time. The opposite functionality which will switch the player off after some period of time could be implemented as well.
 
 * Create 3D desktop UI using OpenGL and Web UI using WebGL.
 
@@ -69,3 +69,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Implement horoscope screensaver (depends on availability of the public web service).
 
 * Implement recursive playback - when folder icon was kept pressed for a second or so then recursive playback can be triggered which will cause automatic playback of all files in that folder and in all sub-folders.
+
+* Simplify the process of connecting IR remote controls.
+
+* Add Random screensaver. This screensaver can go through all screensavers defined in its configuration file in random order.
