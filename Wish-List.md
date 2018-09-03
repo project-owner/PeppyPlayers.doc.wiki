@@ -75,3 +75,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Add Random screensaver. This screensaver can go through all screensavers defined in its configuration file in random order.
 
 * Improve VU Meter functionality - make it more efficient and independent from media players and signal format.
+
+* Display embedded images (e.g. ID3 tag).
