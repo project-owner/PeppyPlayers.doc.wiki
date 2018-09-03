@@ -73,3 +73,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Simplify the process of connecting IR remote controls.
 
 * Add Random screensaver. This screensaver can go through all screensavers defined in its configuration file in random order.
+
+* Improve VU Meter functionality - make it more efficient and independent from media players and signal format.
