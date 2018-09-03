@@ -76,4 +76,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Improve VU Meter functionality - make it more efficient and independent from media players and signal format.
 
-* Display embedded images (e.g. ID3 tag).
+* Display embedded images (e.g. from ID3 tag).
+
+* Automate the process of connecting Bluetooth devices.
+
