@@ -80,3 +80,4 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Automate the process of connecting Bluetooth devices.
 
+* Provide support for different sensors connected to GPIO. For example for proximity sensor which could start/stop playback when you enter/exit the room.
