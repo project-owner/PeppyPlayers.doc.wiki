@@ -26,7 +26,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement sliding menus. Right now arrow buttons serve the purpose of switching to the next/previous radio stations. In addition to that sliding actions could be implemented.
 
-* Create different UI layouts and color themes for the desktop and Web UIs. It should be possible to switch between layouts by changing corresponding configuration settings.
+* Create different UI layouts and color themes (skins) for the desktop and Web UIs. It should be possible to switch between layouts by changing corresponding configuration settings.
 
 * Add command line interface. Such interface will allow to control player by issuing console commands.
 
@@ -81,3 +81,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Automate the process of connecting Bluetooth devices.
 
 * Provide support for different sensors connected to GPIO. For example for proximity sensor which could start/stop playback when you enter/exit the room.
+
+* Make UI adaptive - show more details depending on the resolution.
+
+* Provide functionality for connecting to hotspot. That should simplify the configuration process for car systems.
