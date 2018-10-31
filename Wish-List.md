@@ -20,7 +20,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * ~~Add Weather Forecast screensaver.~~
 
-* Add Spectrum Analyzer screensaver.
+* ~~Add Spectrum Analyzer screensaver.~~
 
 * Animate labels. Currently long button labels are truncated and the characters which don't fit to the button boundaries are replaced by ellipsis. The scrolling animation could be added for such button if it's selected.
 
@@ -68,13 +68,13 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement horoscope screensaver (depends on availability of the public web service).
 
-* Implement recursive playback - when folder icon was kept pressed for a second or so then recursive playback can be triggered which will cause automatic playback of all files in that folder and in all sub-folders.
+* ~~Implement recursive playback - when folder icon was kept pressed for a second or so then recursive playback can be triggered which will cause automatic playback of all files in that folder and in all sub-folders.~~
 
 * Simplify the process of connecting IR remote controls.
 
 * Add Random screensaver. This screensaver can go through all screensavers defined in its configuration file in random order.
 
-* Improve VU Meter functionality - make it more efficient and independent from media players and signal format.
+* ~~Improve VU Meter functionality - make it more efficient and independent from media players and signal format.~~
 
 * Display embedded images (e.g. from ID3 tag).
 
