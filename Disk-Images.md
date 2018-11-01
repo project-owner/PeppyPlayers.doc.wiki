@@ -29,7 +29,7 @@ The login is **pi** the password **Goya**. It's highly recommended to change the
 All Goya Edition disk images have the following software installed in addition to the software for Velázquez Edition:
 * ALSA Plugin **peppyalsa**, required for VU Meter and Spectrum Analyzer screensavers.
 
-### Velázquez Edition Disk Images (latest release 2018.08.26)
+### Velázquez Edition Disk Images (previous release 2018.08.26)
 Base Operating System: Raspbian Stretch Lite 06/27/2018
 
 | Display | File Name | Zip File Size | Img File Size |
