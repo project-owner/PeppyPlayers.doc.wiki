@@ -85,3 +85,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Make UI adaptive - show more details depending on the resolution.
 
 * Provide functionality for connecting to hotspot. That should simplify the configuration process for car systems.
+
+* Add support for Karaoke files in CDG/MP3 format.
