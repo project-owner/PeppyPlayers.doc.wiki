@@ -17,12 +17,12 @@ Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk
 ### Goya Edition Disk Images (latest release 2018.10.31)
 Base Operating System: Raspbian Stretch Lite 10/09/2018
 
-| Display | Interface | File Name | Zip File Size | Img File Size |
+| Display | Video Interface | File Name | Zip File Size | Img File Size |
 |:--------|:----------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | [goya-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-headless.zip) | 1.6GB (1,581,846,375 bytes) | 3.2GB (3,223,744,768 bytes) |
 | [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | SPI | [goya-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-waveshare.3.5.zip) | 1.6GB (1,603,234,329 bytes) | 3.4GB (3,387,253,248 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | [goya-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-adafruit.3.5.zip) | 1.6GB (1,555,399,216 bytes) | 3.3GB (3,342,746,112 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | SPI (touchscreen) & HDMI (video) | [goya-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-waveshare.5.0-hdmi.zip) | 1.6GB (1,590,335,995 bytes) | 3.3GB (3,320,672,768 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | [goya-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-waveshare.5.0-hdmi.zip) | 1.6GB (1,590,335,995 bytes) | 3.3GB (3,320,672,768 bytes) |
 
 The login is **pi** the password **Goya**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
@@ -32,12 +32,12 @@ All Goya Edition disk images have the following software installed in addition t
 ### Velázquez Edition Disk Images (previous release 2018.08.26)
 Base Operating System: Raspbian Stretch Lite 06/27/2018
 
-| Display | Interface | File Name | Zip File Size | Img File Size |
+| Display | Video Interface | File Name | Zip File Size | Img File Size |
 |:--------|:----------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | [velazquez-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-headless.zip) | 1.4GB (1,396,823,266 bytes) | 3.3GB (3,319,304,704 bytes) |
 | [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | SPI | [velazquez-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-waveshare.3.5.zip) | 1.2GB (1,184,008,038 bytes) | 3.4GB (3,383,243,264 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | [velazquez-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-adafruit.3.5.zip) | 1.5GB (1,530,048,171 bytes) | 3.4GB (3,469,070,848 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | SPI (touchscreen) & HDMI (video) | [velazquez-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-waveshare.5.0-hdmi.zip) | 1.4GB (1,427,020,564 bytes) | 3.3GB (3,315,810,816 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | [velazquez-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-waveshare.5.0-hdmi.zip) | 1.4GB (1,427,020,564 bytes) | 3.3GB (3,315,810,816 bytes) |
 
 The login is **pi** the password **Velazquez**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
