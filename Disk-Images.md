@@ -14,6 +14,9 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
+### El Greco Edition Disk Images (release 2019.01.01)
+Work in progress
+
 ### Goya Edition Disk Images (latest release 2018.10.31)
 Base Operating System: Raspbian Stretch Lite 10/09/2018
 
