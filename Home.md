@@ -42,3 +42,7 @@ The key features of the **Woodware** component include:
 * Made of solid wood. Cherry and Walnut used for [**Peppy**](https://github.com/project-owner/Peppy.doc/wiki/Home) and Sapele was used for [**µPeppy**](https://github.com/project-owner/microPeppy.doc/wiki/Home).
 * Natural finish - the variation of [French polish](https://en.wikipedia.org/wiki/French_polish).
 
+### Powered by
+Peppy player powered by the following software and services:
+
+[[https://github.com/project-owner/PeppyPlayers.doc/blob/master/powered.png|alt=powered]]
