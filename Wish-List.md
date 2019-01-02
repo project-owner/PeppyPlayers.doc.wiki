@@ -4,7 +4,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * ~~Create language plug-ins to simplify the process of adding new languages to the Peppy player.~~
 
-* Implement favorites for radio stations, audio files and audio books.
+* ~~Implement favorites for radio stations.~~
 
 * ~~Display CD cover art retrieved from the web.~~
 
@@ -48,11 +48,11 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * ~~Add ability to connect Bluetooth speakers/headphones.~~
 
-* Implement Alarm Clock functionality. That will allow to switch the player on at particular time. The opposite functionality which will switch the player off after some period of time could be implemented as well.
+* ~~Implement Alarm Clock functionality. That will allow to switch the player on at particular time. The opposite functionality which will switch the player off after some period of time could be implemented as well.~~
 
 * Create 3D desktop UI using OpenGL and Web UI using WebGL.
 
-* Add song lyrics screensaver.
+* ~~Add song lyrics screensaver.~~
 
 * Support omxplayer with control over dbus.
 
@@ -72,7 +72,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Simplify the process of connecting IR remote controls.
 
-* Add Random screensaver. This screensaver can go through all screensavers defined in its configuration file in random order.
+* ~~Add Random screensaver. This screensaver can go through all screensavers defined in its configuration file in random order.~~
 
 * ~~Improve VU Meter functionality - make it more efficient and independent from media players and signal format.~~
 
@@ -82,8 +82,8 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Provide support for different sensors connected to GPIO. For example for proximity sensor which could start/stop playback when you enter/exit the room.
 
-* Make UI adaptive - show more details depending on the resolution.
+* Make UI adaptive - show more or less details depending on the resolution.
 
 * Provide functionality for connecting to hotspot. That should simplify the configuration process for car systems.
 
-* Add support for Karaoke files in CDG/MP3 format.
+* Add support for Karaoke files in CDG/MP3G format.
