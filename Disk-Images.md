@@ -14,10 +14,20 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### El Greco Edition Disk Images (release 2019.01.01)
-Work in progress
+### El Greco Edition Disk Images (latest release 2019.01.01)
+Base Operating System: Raspbian Stretch Lite 10/09/2018
 
-### Goya Edition Disk Images (latest release 2018.10.31)
+| Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
+|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [goya-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-headless.zip) | 1.6GB (1,641,129,714 bytes) | 3.3GB (3,334,685,184 bytes) |
+| [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [elgreco-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.2.8.zip) | 1.6GB (1,632,868,890 bytes) | 3.4GB (3,367,760,384 bytes) |
+| [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | SPI | 480*320 | [elgreco-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.3.5.zip) | 1.6GB (1,646,887,692 bytes) | 3.4GB (3,371,377,152 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [elgreco-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-adafruit-3.5.zip) | 1.6GB (1,637,887,310 bytes) | 3.4GB (3,353,805,312 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [elgreco-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.5.0-hdmi.zip) | 1.6GB (1,636,651,457 bytes) | 3.4GB (3,437,039,616 bytes) |
+
+The login is **pi** the password **ElGreco**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
+### Goya Edition Disk Images (previous release 2018.10.31)
 Base Operating System: Raspbian Stretch Lite 10/09/2018
 
 | Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
@@ -29,21 +39,6 @@ Base Operating System: Raspbian Stretch Lite 10/09/2018
 
 The login is **pi** the password **Goya**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
-All Goya Edition disk images have the following software installed in addition to the software for Velázquez Edition:
-* ALSA Plugin **peppyalsa**, required for VU Meter and Spectrum Analyzer screensavers.
-
-### Velázquez Edition Disk Images (previous release 2018.08.26)
-Base Operating System: Raspbian Stretch Lite 06/27/2018
-
-| Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [velazquez-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-headless.zip) | 1.4GB (1,396,823,266 bytes) | 3.3GB (3,319,304,704 bytes) |
-| [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | SPI | 480*320 | [velazquez-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-waveshare.3.5.zip) | 1.2GB (1,184,008,038 bytes) | 3.4GB (3,383,243,264 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [velazquez-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-adafruit.3.5.zip) | 1.5GB (1,530,048,171 bytes) | 3.4GB (3,469,070,848 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [velazquez-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2018.08.27/velazquez-waveshare.5.0-hdmi.zip) | 1.4GB (1,427,020,564 bytes) | 3.3GB (3,315,810,816 bytes) |
-
-The login is **pi** the password **Velazquez**. It's highly recommended to change the password after the first login using **raspi-config** utility.
-
 ### Headless Disk Image
 This disk image has the following software and configuration:
 * Raspbian Stretch Lite (release date depends on player release)
@@ -54,6 +49,7 @@ This disk image has the following software and configuration:
 * Pygame, patched to fix touchscreen issues.
 * RPi.GPIO library, required for Rotary Encoders, python3-serial for serial interface, python3-smbus for I2C interface.
 * Tornado 4.5.3 Web Server (required for Web UI).
+* ALSA Plugin **peppyalsa**, required for VU Meter and Spectrum Analyzer screensavers.
 * LIRC/PyLIRC, patched for using with Python 3, configured for using with WD TV Live IR remote control, disabled in /boot/config.txt
 * Library **discogs_client**, required for retrieving CD album art.
 * Library **bluealsa**, required for configuring Bluetooth devices as ALSA devices.
@@ -64,6 +60,15 @@ This disk image has the following software and configuration:
 
 Hardware required for Headless Disk Image:
 * Any computer or mobile device with Web Browser to control Peppy Player via Web UI.
+
+### Waveshare 2.8" Disk Image
+This disk image is based on the Headless Disk Image and has the following additional software and configuration:
+* Waveshare 2.8" LCD driver was installed and configured.
+* libts-bin library for touchscreen calibration.
+* Peppy Player was configured to work with GUI displayed in Waveshare LCD.
+
+Additional hardware required for Waveshare 2.8" Disk Image:
+* [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) connected to Raspberry Pi via GPIO connector.
 
 ### Waveshare 3.5" Disk Image
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
