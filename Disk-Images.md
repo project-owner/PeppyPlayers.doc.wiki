@@ -21,11 +21,13 @@ Base Operating System: Raspbian Stretch Lite 10/09/2018
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [goya-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-headless.zip) | 1.6GB (1,641,129,714 bytes) | 3.3GB (3,334,685,184 bytes) |
 | [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [elgreco-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.2.8.zip) | 1.6GB (1,632,868,890 bytes) | 3.4GB (3,367,760,384 bytes) |
-| [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) | SPI | 480*320 | [elgreco-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.3.5.zip) | 1.6GB (1,646,887,692 bytes) | 3.4GB (3,371,377,152 bytes) |
+| [Waveshare 3.5" LCD (B)*](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) | SPI | 480*320 | [elgreco-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.3.5.zip) | 1.6GB (1,646,887,692 bytes) | 3.4GB (3,371,377,152 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [elgreco-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-adafruit-3.5.zip) | 1.6GB (1,637,887,310 bytes) | 3.4GB (3,353,805,312 bytes) |
 | [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [elgreco-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.5.0-hdmi.zip) | 1.6GB (1,636,651,457 bytes) | 3.4GB (3,437,039,616 bytes) |
 
 The login is **pi** the password **ElGreco**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
+* Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have different model you need to install the Headless image first and then install the driver for the display model which you have. Make sure that you install the driver for the Raspbian Stretch Lite (console mode).
 
 ### Goya Edition Disk Images (previous release 2018.10.31)
 Base Operating System: Raspbian Stretch Lite 10/09/2018
@@ -77,7 +79,7 @@ This disk image is based on the Headless Disk Image and has the following additi
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD.
 
 Additional hardware required for Waveshare 3.5" Disk Image:
-* [Waveshare 3.5" LCD](https://www.amazon.com/Designed-Raspberry-Supports-revision-directly-pluggable/dp/B071RGXRDK) connected to Raspberry Pi via GPIO connector.
+* [Waveshare 3.5" LCD](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) connected to Raspberry Pi via GPIO connector.
 
 ### Adafruit 3.5" Disk Image
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
