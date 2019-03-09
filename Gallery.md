@@ -61,3 +61,27 @@ The third player has the following features:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/k3.jpg|alt=k3]]
 </p>
+
+### NixiePeppy by Tobias (Germany)
+
+I'm very excited to present the amazing project implemented by Tobias. This project was the driving force for several new features in the Peppy Player software. Here is the Tobias' description of the project:
+
+> Inspired by PEPPY I decided to build my own internet radio. As I like old Nixie tubes a lot, they should be part of the player. In addition, my family demands CD playback, so it is necessary as well (Thanks "project-owner" for the seamless integration). If you would like to see the radio operating, follow this link to Youtube: [NixiePeppy on youtube](https://youtu.be/Qb_7MUZivbU)
+
+Here is the result:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t1.jpg|alt=t1]]
+</p>
+
+NixiePeppy combines Nixie tubes as clock and VU-meter with the functionality of PEPPY:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t2.jpg|alt=t2]]
+</p>
+
+Beside a lot of commercial electronics some soldering was necessary to implement all features:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t3.jpg|alt=t3]]
+</p>
+
+The heart of the player is a Raspberry Pi 3. It is connected to an Arduino Mini Clone driving all nixie tubes.
+
