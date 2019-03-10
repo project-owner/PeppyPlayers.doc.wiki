@@ -14,7 +14,22 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### El Greco Edition Disk Images (latest release 2019.01.01)
+
+### Dürer Edition Disk Images (latest release 2019.03.08)
+Base Operating System: Raspbian Stretch Lite 10/09/2018
+
+| Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
+|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [durer-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-headless.zip) | 1.6GB (1,642,329,262 bytes) | 3.3GB (3,338,338,816 bytes) |
+| [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [durer-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.2.8.zip) | 1.6GB (1,646,832,888 bytes) | 3.4GB (3,371,196,928 bytes) |
+| [Waveshare 3.5" LCD (B)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) | SPI | 480*320 | [durer-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.3.5.zip) | 1.6GB (1,648,621,091 bytes) | 3.4GB (3,375,030,784 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [durer-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-adafruit-3.5.zip) | 1.6GB (1,582,916,175 bytes) | 3.4GB (3,358,163,456 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [durer-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.5.0-hdmi.zip) | 1.6GB (1,653,858,883 bytes) | 3.4GB (3,440,579,072 bytes) |
+
+The login is **pi** the password **Durer**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
+
+### El Greco Edition Disk Images (previous release 2019.01.01)
 Base Operating System: Raspbian Stretch Lite 10/09/2018
 
 | Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
@@ -26,18 +41,6 @@ Base Operating System: Raspbian Stretch Lite 10/09/2018
 | [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [elgreco-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.5.0-hdmi.zip) | 1.6GB (1,636,651,457 bytes) | 3.4GB (3,437,039,616 bytes) |
 
 The login is **pi** the password **ElGreco**. It's highly recommended to change the password after the first login using **raspi-config** utility.
-
-### Goya Edition Disk Images (previous release 2018.10.31)
-Base Operating System: Raspbian Stretch Lite 10/09/2018
-
-| Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [goya-headless.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-headless.zip) | 1.6GB (1,581,846,375 bytes) | 3.2GB (3,223,744,768 bytes) |
-| [Waveshare 3.5" LCD (B)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) | SPI | 480*320 | [goya-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-waveshare.3.5.zip) | 1.6GB (1,603,234,329 bytes) | 3.4GB (3,387,253,248 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [goya-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-adafruit.3.5.zip) | 1.6GB (1,555,399,216 bytes) | 3.3GB (3,342,746,112 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [goya-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2018.10.31/goya-waveshare.5.0-hdmi.zip) | 1.6GB (1,590,335,995 bytes) | 3.3GB (3,320,672,768 bytes) |
-
-The login is **pi** the password **Goya**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 ### Headless Disk Image
 This disk image has the following software and configuration:
@@ -55,6 +58,8 @@ This disk image has the following software and configuration:
 * Library **bluealsa**, required for configuring Bluetooth devices as ALSA devices.
 * Library **pynanosvg**, required for displaying SVG vector images.
 * Library **libasound2-plugin-equal**, required for Equalizer functionality.
+* Library **oath2**, required for signing HTTP requests for Yahoo!Weather web service.
+* Library **feedparser**, required for parsing podcasts feeds.
 * Version control system **git**, required for installing software from GitHub.
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
