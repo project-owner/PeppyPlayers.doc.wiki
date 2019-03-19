@@ -87,3 +87,6 @@ Here is the wish list for new Peppy player features. There is no any particular 
 * Provide functionality for connecting to hotspot. That should simplify the configuration process for car systems.
 
 * Add support for Karaoke files in CDG/MP3G format.
+
+* Implement UI for selecting WiFi network and entering password for WiFi network. This UI could help to configure player for WiFi network without logging into the Pi.
+
