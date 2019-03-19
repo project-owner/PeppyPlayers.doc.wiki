@@ -88,5 +88,5 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Add support for Karaoke files in CDG/MP3G format.
 
-* Implement UI for selecting WiFi network and entering password for WiFi network. This UI could help to configure player for WiFi network without logging into the Pi.
+* Implement UI for selecting WiFi network and entering password for WiFi network. This UI could help to configure player for WiFi network without login into Pi.
 
