@@ -85,3 +85,18 @@ Beside a lot of commercial electronics some soldering was necessary to implement
 
 The heart of the player is a Raspberry Pi 3. It is connected to an Arduino Mini Clone driving all nixie tubes.
 
+### Player with the official 7" Raspberry Pi Touch Display by Koepisch (Germany)
+
+Koepisch made several code modification in order to make Peppy software working with the official 7" touchscreen. I hope to integrate those changes into one of the next Peppy software releases and prepare new disk image for the display.
+
+Here is the author's description of the project:
+
+> The project took several months and became the music player for my daughter. I had to make some software adjustments. The standard Pygame event processing had to be switched to the MultiTouch driver. The colors were changed too.
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/ko1.jpg|alt=ko1]]
+</p>
+
+> In terms of hardware, I installed the display without rotation. A HifiBerry DAC+ Card didn't have onboard connectors and used an extra audio output socket instead. A 2-pin power switch has the LED which switches between red (off) and green (on). The power supply was wired via an extra connector.
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/ko2.jpg|alt=ko2]]
+</p>
