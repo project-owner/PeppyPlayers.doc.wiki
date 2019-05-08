@@ -54,7 +54,7 @@ More details about Bluetooth configuration can be found in [forum post](https://
 
 The third player has the following features:
 * Raspberry Pi Model: 2B
-* Display: Waveshare 2.8" touchscreen resistive
+* Display: Watterott 2.8" touchscreen resistive
 * Audio: Bluetooth JBL Go Speaker
 * OS: Adafruit 2016-11-08-pitft-35r
 
