@@ -14,7 +14,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement automatic radio stations update. Sometimes radio stations change their URLs/links. In order to avoid manual playlists updates during next release it would be more convenient if Peppy player could connect to github, detect that the link(s) to radio stations were changed and update those links locally.
 
-* Create Configuration Menu. Some configuration settings could be moved from properties files into Configuration menu. That would make player more user friendly. Because of large number of Peppy configuration settings and limited space on small displays the best place for Configuration menu is Web UI.
+* ~~Create Configuration Menu. Some configuration settings could be moved from properties files into Configuration menu. That would make player more user friendly. Because of large number of Peppy configuration settings and limited space on small displays the best place for Configuration menu is Web UI.~~
 
 * ~~Implement Equalizer UI.~~
 
@@ -84,9 +84,9 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Make UI adaptive - show more or less details depending on the resolution.
 
-* Provide functionality for connecting to hotspot. That should simplify the configuration process for car systems.
+* ~~Provide functionality for connecting to hotspot. That should simplify the configuration process for car systems.~~
 
 * Add support for Karaoke files in CDG/MP3G format.
 
-* Implement UI for selecting WiFi network and entering password for WiFi network. This UI could help to configure player for WiFi network without login into Pi.
+* ~~Implement UI for selecting WiFi network and entering password for WiFi network. This UI could help to configure player for WiFi network without login into Pi.~~
 
