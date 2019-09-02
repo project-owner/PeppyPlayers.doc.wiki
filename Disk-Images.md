@@ -14,8 +14,21 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
+### Holbein Edition Disk Images (latest release 2019.09.01)
+Base Operating System: Raspbian Buster Lite 07/10/2019
 
-### Dürer Edition Disk Images (latest release 2019.03.08)
+| Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
+|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [holbein-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-headless.zip) | 1.5GB (1,480,950,361 bytes) | 3.6GB (3,573,785,088 bytes) |
+| [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [holbein-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-waveshare.2.8.zip) | 1.5GB (1,483,949,128 bytes) | 3.6GB (3,606,536,704 bytes) |
+| [Waveshare 3.5" LCD (B)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) | SPI | 480*320 | [holbein-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-waveshare.3.5.zip) | 1.5GB (1,466,698,484 bytes) | 3.6GB (3,640,181,248 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [holbein-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-adafruit.3.5.zip) | 1.5GB (1,471,537,041 bytes) | 3.7GB (3,738,513,920 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [holbein-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-waveshare.5.0-hdmi.zip) | 1.5GB (1,467,302,828 bytes) | 3.7GB (3,705,569,792 bytes) |
+| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [holbein-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-official.7.0.zip) | 1.5GB (1,466,458,163 bytes) | 3.6GB (3.639,898,624 bytes) |
+
+The login is **pi** the password **Holbein**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
+### Dürer Edition Disk Images (previous release 2019.03.08)
 Base Operating System: Raspbian Stretch Lite 10/09/2018
 
 | Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
@@ -28,20 +41,6 @@ Base Operating System: Raspbian Stretch Lite 10/09/2018
 
 The login is **pi** the password **Durer**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
-
-### El Greco Edition Disk Images (previous release 2019.01.01)
-Base Operating System: Raspbian Stretch Lite 10/09/2018
-
-| Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [elgreco-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-headless.zip) | 1.6GB (1,641,129,714 bytes) | 3.3GB (3,334,685,184 bytes) |
-| [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [elgreco-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.2.8.zip) | 1.6GB (1,632,868,890 bytes) | 3.4GB (3,367,760,384 bytes) |
-| [Waveshare 3.5" LCD (B)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) | SPI | 480*320 | [elgreco-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.3.5.zip) | 1.6GB (1,646,887,692 bytes) | 3.4GB (3,371,377,152 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [elgreco-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-adafruit-3.5.zip) | 1.6GB (1,637,887,310 bytes) | 3.4GB (3,353,805,312 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [elgreco-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.01.01/elgreco-waveshare.5.0-hdmi.zip) | 1.6GB (1,636,651,457 bytes) | 3.4GB (3,437,039,616 bytes) |
-
-The login is **pi** the password **ElGreco**. It's highly recommended to change the password after the first login using **raspi-config** utility.
-
 ### Headless Disk Image
 This disk image has the following software and configuration:
 * Raspbian Stretch Lite (release date depends on player release)
@@ -49,9 +48,9 @@ This disk image has the following software and configuration:
 * Eject Linux utility, required for CD Player.
 * Audio signal level set to 90% using **amixer**.
 * Media Players: mpd/mpc (version 20.18 configured for **pi** user), vlc and mplayer. vlc is the default player (configured in players.txt).
-* Pygame, patched to fix touchscreen issues.
+* Patched libsdl1.2 to fix touchscreen issues.
 * RPi.GPIO library, required for Rotary Encoders, python3-serial for serial interface, python3-smbus for I2C interface.
-* Tornado 4.5.3 Web Server (required for Web UI).
+* Tornado 4.5.3 Web Server (required for Web UI). Web Server enabled by default.
 * ALSA Plugin **peppyalsa**, required for VU Meter and Spectrum Analyzer screensavers.
 * LIRC/PyLIRC, patched for using with Python 3, configured for using with WD TV Live IR remote control, disabled in /boot/config.txt
 * Library **discogs_client**, required for retrieving CD album art.
@@ -104,3 +103,10 @@ Additional hardware required for Waveshare 5.0" Disk Image:
 * [Waveshare 5.0" LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) connected to Raspberry Pi via GPIO and HDMI connectors.
 
 Waveshare has several [versions of 5" display](https://www.waveshare.com/wiki/Main_Page#Raspberry_Pi). Despite the statement on their web site that all displays shipped after 2016 should have firmware version 2.1 I received display with firmware version 1.1. In this case driver installation is required. If you have display with firmware version 2.1 then more likely the touchscreen functionality will not be available with this disk image. Unfortunately it's not so easy to define the firmware version number for the particular display. The only way is to ask seller or switch the display on.
+
+### Official 7.0" Touchscreen Disk Image
+This disk image is based on the Headless Disk Image and has the following additional software and configuration:
+* Multi-touch driver was installed and configured.
+* Screen was rotated (lcd_rotate=2 in /boot/config.txt).
+* Rainbow splash disabled (disable_splash=1 in /boot/config.txt)
+* Peppy Player was configured to work with GUI displayed in LCD, Peppy Player splash screen was configured.
