@@ -41,6 +41,12 @@ Base Operating System: Raspbian Stretch Lite 10/09/2018
 
 The login is **pi** the password **Durer**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
+### Displays
+The following image shows the relative sizes of all displays for which disk images were provided.
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/displays.jpg|alt=displays]]
+</p>
+
 ### Headless Disk Image
 This disk image has the following software and configuration:
 * Raspbian Lite OS (release date depends on player release)
