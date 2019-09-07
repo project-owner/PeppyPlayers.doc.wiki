@@ -60,6 +60,10 @@ This disk image has the following software and configuration:
 * Library **oath2**, required for signing HTTP requests for Yahoo!Weather web service.
 * Library **feedparser**, required for parsing podcasts feeds.
 * Version control system **git**, required for installing software from GitHub.
+* The following media players were installed and configured:
+  * **vlc** - VLC media player 3.0.8 Vetinari (revision 3.0.8-0-gf350b6b5a7)
+  * **mpd** - Music Player Daemon 0.21.5 (0.21.5)
+  * **mplayer** - MPlayer 1.3.0 (Debian), built with gcc-8 (C) 2000-2016 MPlayer Team
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
 Hardware required for Headless Disk Image:
