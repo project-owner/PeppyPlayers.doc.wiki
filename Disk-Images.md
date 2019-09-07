@@ -43,7 +43,7 @@ The login is **pi** the password **Durer**. It's highly recommended to change th
 
 ### Headless Disk Image
 This disk image has the following software and configuration:
-* Raspbian Stretch Lite (release date depends on player release)
+* Raspbian Lite OS (release date depends on player release)
 * pip3 Python3 package management utility.
 * Eject Linux utility, required for CD Player.
 * Audio signal level set to 90% using **amixer**.
