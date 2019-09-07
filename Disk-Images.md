@@ -47,7 +47,7 @@ This disk image has the following software and configuration:
 * pip3 Python3 package management utility.
 * Eject Linux utility, required for CD Player.
 * Audio signal level set to 80% using **amixer**.
-* Media Players: mpd/mpc (version 20.18 configured for **pi** user), vlc and mplayer. vlc is the default player (configured in players.txt).
+* **Pygame** library, required for UI.
 * Patched libsdl1.2 to fix touchscreen issues.
 * RPi.GPIO library, required for Rotary Encoders, python3-serial for serial interface, python3-smbus for I2C interface.
 * Tornado 4.5.3 Web Server (required for Web UI). Web Server enabled by default.
@@ -61,9 +61,9 @@ This disk image has the following software and configuration:
 * Library **feedparser**, required for parsing podcasts feeds.
 * Version control system **git**, required for installing software from GitHub.
 * The following media players were installed and configured:
-  * **vlc** - VLC media player 3.0.8 Vetinari (revision 3.0.8-0-gf350b6b5a7)
-  * **mpd** - Music Player Daemon 0.21.5 (0.21.5)
-  * **mplayer** - MPlayer 1.3.0 (Debian), built with gcc-8 (C) 2000-2016 MPlayer Team
+  * **vlc** - VLC media player 3.0.8 Vetinari. This is the default player.
+  * **mpd** - Music Player Daemon 0.21.5. Configured for **pi** user.
+  * **mplayer** - MPlayer 1.3.0 (Debian).
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
 Hardware required for Headless Disk Image:
