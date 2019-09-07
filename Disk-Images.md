@@ -46,7 +46,7 @@ This disk image has the following software and configuration:
 * Raspbian Lite OS (release date depends on player release)
 * pip3 Python3 package management utility.
 * Eject Linux utility, required for CD Player.
-* Audio signal level set to 90% using **amixer**.
+* Audio signal level set to 80% using **amixer**.
 * Media Players: mpd/mpc (version 20.18 configured for **pi** user), vlc and mplayer. vlc is the default player (configured in players.txt).
 * Patched libsdl1.2 to fix touchscreen issues.
 * RPi.GPIO library, required for Rotary Encoders, python3-serial for serial interface, python3-smbus for I2C interface.
