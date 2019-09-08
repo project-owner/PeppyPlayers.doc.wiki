@@ -72,7 +72,7 @@ This disk image has the following software and configuration:
   * **mplayer** - MPlayer 1.3.0 (Debian).
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
-Hardware required for Headless Disk Image:
+Hardware required for the Headless Disk Image:
 * Any computer or mobile device with Web Browser to control Peppy Player via Web UI.
 
 ### Waveshare 2.8" Disk Image
@@ -81,7 +81,7 @@ This disk image is based on the Headless Disk Image and has the following additi
 * libts-bin library for touchscreen calibration.
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD.
 
-Additional hardware required for Waveshare 2.8" Disk Image:
+Additional hardware required for the Waveshare 2.8" Disk Image:
 * [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) connected to Raspberry Pi via GPIO connector.
 
 ### Waveshare 3.5" Disk Image
@@ -90,7 +90,7 @@ This disk image is based on the Headless Disk Image and has the following additi
 * libts-bin library for touchscreen calibration.
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD.
 
-Additional hardware required for Waveshare 3.5" Disk Image:
+Additional hardware required for the Waveshare 3.5" Disk Image:
 * [Waveshare 3.5" LCD](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) connected to Raspberry Pi via GPIO connector.
 
 Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have different model you need to install the Headless image first and then install the driver for the display model which you have. Make sure that you install the driver for the Raspbian Stretch Lite (console mode).
@@ -100,7 +100,7 @@ This disk image is based on the Headless Disk Image and has the following additi
 * Adafruit 3.5" LCD driver was installed and configured.
 * Peppy Player was configured to work with GUI displayed in Adafruit LCD, Peppy Player splash screen was configured.
 
-Additional hardware required for Adafruit Disk Image:
+Additional hardware required for the Adafruit Disk Image:
 * [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) connected to Raspberry Pi via GPIO connector.
 
 ### Waveshare 5.0" Disk Image
@@ -109,7 +109,7 @@ This disk image is based on the Headless Disk Image and has the following additi
 * libts-bin library for touchscreen calibration.
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD, Peppy Player splash screen was configured.
 
-Additional hardware required for Waveshare 5.0" Disk Image:
+Additional hardware required for the Waveshare 5.0" Disk Image:
 * [Waveshare 5.0" LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) connected to Raspberry Pi via GPIO and HDMI connectors.
 
 Waveshare has several [versions of 5" display](https://www.waveshare.com/wiki/Main_Page#Raspberry_Pi). Despite the statement on their web site that all displays shipped after 2016 should have firmware version 2.1 I received display with firmware version 1.1. In this case driver installation is required. If you have display with firmware version 2.1 then more likely the touchscreen functionality will not be available with this disk image. Unfortunately it's not so easy to define the firmware version number for the particular display. The only way is to ask seller or switch the display on.
@@ -120,3 +120,6 @@ This disk image is based on the Headless Disk Image and has the following additi
 * Screen was rotated (lcd_rotate=2 in /boot/config.txt).
 * Rainbow splash disabled (disable_splash=1 in /boot/config.txt)
 * Peppy Player was configured to work with GUI displayed in LCD, Peppy Player splash screen was configured.
+
+Additional hardware required for the Official 7.0" Disk Image:
+* [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) connected to Raspberry Pi via DSI and GPIO connectors.
