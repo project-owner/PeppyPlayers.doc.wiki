@@ -21,7 +21,7 @@ Base Operating System: Raspbian Buster Lite 07/10/2019
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [holbein-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-headless.zip) | 1.5GB (1,480,950,361 bytes) | 3.6GB (3,573,785,088 bytes) |
 | [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [holbein-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-waveshare.2.8.zip) | 1.5GB (1,483,949,128 bytes) | 3.6GB (3,606,536,704 bytes) |
-| [Waveshare 3.5" LCD (B)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) | SPI | 480*320 | [holbein-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-waveshare.3.5.zip) | 1.5GB (1,466,698,484 bytes) | 3.6GB (3,640,181,248 bytes) |
+| [Waveshare 3.5" LCD (B)](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [holbein-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-waveshare.3.5.zip) | 1.5GB (1,466,698,484 bytes) | 3.6GB (3,640,181,248 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [holbein-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-adafruit.3.5.zip) | 1.5GB (1,471,537,041 bytes) | 3.7GB (3,738,513,920 bytes) |
 | [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [holbein-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-waveshare.5.0-hdmi.zip) | 1.5GB (1,467,302,828 bytes) | 3.7GB (3,705,569,792 bytes) |
 | [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [holbein-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-official.7.0.zip) | 1.5GB (1,466,458,163 bytes) | 3.6GB (3.639,898,624 bytes) |
@@ -35,7 +35,7 @@ Base Operating System: Raspbian Stretch Lite 10/09/2018
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [durer-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-headless.zip) | 1.6GB (1,642,329,262 bytes) | 3.3GB (3,338,338,816 bytes) |
 | [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [durer-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.2.8.zip) | 1.6GB (1,646,832,888 bytes) | 3.4GB (3,371,196,928 bytes) |
-| [Waveshare 3.5" LCD (B)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) | SPI | 480*320 | [durer-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.3.5.zip) | 1.6GB (1,648,621,091 bytes) | 3.4GB (3,375,030,784 bytes) |
+| [Waveshare 3.5" LCD (B)](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [durer-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.3.5.zip) | 1.6GB (1,648,621,091 bytes) | 3.4GB (3,375,030,784 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [durer-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-adafruit-3.5.zip) | 1.6GB (1,582,916,175 bytes) | 3.4GB (3,358,163,456 bytes) |
 | [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [durer-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.5.0-hdmi.zip) | 1.6GB (1,653,858,883 bytes) | 3.4GB (3,440,579,072 bytes) |
 
@@ -91,7 +91,7 @@ This disk image is based on the Headless Disk Image and has the following additi
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD.
 
 Additional hardware required for the Waveshare 3.5" Disk Image:
-* [Waveshare 3.5" LCD](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)) connected to Raspberry Pi via GPIO connector.
+* [Waveshare 3.5" LCD](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) connected to Raspberry Pi via GPIO connector.
 
 Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have different model you need to install the Headless image first and then install the driver for the display model which you have. Make sure that you install the driver for the Raspbian Stretch Lite (console mode).
 
