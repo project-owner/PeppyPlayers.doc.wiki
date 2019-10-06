@@ -10,7 +10,7 @@ The new features for each release can be found in the [Release Notes](https://gi
 The following hardware is required for all disk images:
 * Any model of Raspberry Pi.
 * Micro SD flash card (4GB minimum).
-* Speaker(s) connected to 3.5mm audio jack on Raspberry Pi.
+* Powered Speaker(s) connected to 3.5mm audio jack on Raspberry Pi.
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
