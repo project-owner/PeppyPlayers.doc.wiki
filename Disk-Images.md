@@ -42,7 +42,7 @@ Base Operating System: Raspbian Stretch Lite 10/09/2018
 The login is **pi** the password **Durer**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 ### Displays/Touchscreens
-The following image shows all displays for which disk images were provided.
+The following image shows all displays for which the disk images were provided.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/displays.jpg|alt=displays]]
 </p>
