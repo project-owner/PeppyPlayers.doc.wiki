@@ -123,7 +123,7 @@ The player consists of the following hardware components:
 Here is Herbert's feedback about Peppy software: 
 > The radio gives me and my sweetheart a lot of joy. Thanks to your super work! I'm having a great time with this radio.
 
-This Kitchen Radio project included electronics and woodworking. Herbert made the very good looking case from a birch plywood. The finish included:
+This Kitchen Radio project included electronics and woodworking. Herbert made very good looking case from a birch plywood. The finish included:
 * Walnut stain
 * Inside and outside priming using Clou Schnellschleifgrund 
 * Two layers of Clou boat and yacht lacquer applied outside.
