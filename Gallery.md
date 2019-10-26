@@ -100,3 +100,49 @@ Here is the author's description of the project:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/ko2.jpg|alt=ko2]]
 </p>
+
+### Portable player by Francesco (Italy)
+
+This is the first project in the Gallery which is using 5" touchscreen. For this project Francesco localized all UI labels and prepared radio playlists containing the links to Italian radio stations. On his permission I'll include all that stuff into the next player release.
+
+The player consists of the following hardware components:
+* Raspberry Pi 2B
+* SD Card 32 Gb
+* USB WiFi Dongle
+* USB Sound Card
+* Waveshare 5" HDMI Touch Screen (resolution 800*480) in Bi-color Case
+* Powered 3W Speakers
+* Battery Pack Powerbanch 10000 mAh
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/fr1.jpg|alt=fr1]]
+</p>
+
+### Herbert's Küchenradio (Germany)
+
+Here is Herbert's feedback about Peppy software: 
+> The radio gives me and my sweetheart a lot of joy. Thanks to your super work! I'm having a great time with this radio.
+
+This Kitchen Radio project included electronics and woodworking. Herbert made the very good looking case from a birch plywood. The finish included:
+* Walnut stain
+* Inside and outside priming using Clou Schnellschleifgrund 
+* Two layers of Clou boat and yacht lacquer applied outside.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/h1.jpg|alt=h1]]
+</p>
+
+The hardware included the following components:
+* Raspberry Pi 2
+* 2 power supplies: +12V and +5V
+* 35W Amplifier from Conrad https://www.conrad.de/de/p/conrad-components-stereo-verstaerker-bausatz-9-v-dc-12-v-dc-18-v-dc-35-w-2-1216582.html
+* USB Hub
+* Waveshare 3.5" touchscreen (480*320)
+* Rotary Encoders
+* Extension for the Micro SD Card
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/h2.jpg|alt=h1]]
+</p>
+
+
