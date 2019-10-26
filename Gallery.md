@@ -135,7 +135,7 @@ This Kitchen Radio project included electronics and woodworking. Herbert made th
 The hardware included the following components:
 * Raspberry Pi 2
 * 2 power supplies: +12V and +5V
-* 35W Amplifier from Conrad https://www.conrad.de/de/p/conrad-components-stereo-verstaerker-bausatz-9-v-dc-12-v-dc-18-v-dc-35-w-2-1216582.html
+* [35W Amplifier from Conrad](https://www.conrad.de/de/p/conrad-components-stereo-verstaerker-bausatz-9-v-dc-12-v-dc-18-v-dc-35-w-2-1216582.html)
 * USB Hub
 * Waveshare 3.5" touchscreen (480*320)
 * Rotary Encoders
