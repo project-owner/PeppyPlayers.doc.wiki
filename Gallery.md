@@ -111,7 +111,7 @@ The player consists of the following hardware components:
 * USB WiFi Dongle
 * USB Sound Card
 * Waveshare 5" HDMI Touch Screen (resolution 800*480) in Bi-color Case
-* Powered 3W Speakers
+* Powered 3W Bluetooth Speaker
 * Battery Pack Powerbanch 10000 mAh
 
 <p align="center">
