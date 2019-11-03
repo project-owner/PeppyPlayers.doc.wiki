@@ -146,4 +146,27 @@ The hardware included the following components:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/h2.jpg|alt=h1]]
 </p>
 
+### Shoebox Player by Dee (USA)
 
+Here is the project placed in a very original enclosure - shoebox. Here is what Dee said about the project:
+
+> It's in a shoebox, because I had one. I’m about to take it apart to add knobs and put it into a wooden case. More pictures when that's accomplished. Thanks for your continuing work on this project.  I’ve certainly enjoyed using the radio I have.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d1.jpg|alt=d1]]
+</p>
+
+The hardware includes the following components:
+* Raspberry Pi 2 Model B 
+* Adafruit PiTFT Plus 480x320 3.5" TFT Touchscreen 
+* HiFiBerry Amp2 
+* CanaKit Raspberry Pi WiFi Wireless Adapter 
+* 18 V power supply from a laptop
+* 32G micro SDHC
+* Single 5" speaker
+
+A box of screws was added to the box for weight.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d2.jpg|alt=d1]]
+</p>
