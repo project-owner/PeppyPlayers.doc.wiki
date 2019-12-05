@@ -10,7 +10,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement voice search functionality. That will allow to search through file system, radio playlists and audio books using voice commands.
 
-* Add support for commercial radio stations (e.g. Spotify etc.)
+* ~~Add support for commercial radio stations (e.g. Spotify etc.)~~
 
 * Implement automatic radio stations update. Sometimes radio stations change their URLs/links. In order to avoid manual playlists updates during next release it would be more convenient if Peppy player could connect to github, detect that the link(s) to radio stations were changed and update those links locally.
 
@@ -76,7 +76,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * ~~Improve VU Meter functionality - make it more efficient and independent from media players and signal format.~~
 
-* Display embedded images (e.g. from ID3 tag).
+* ~~Display embedded images (e.g. from ID3 tag).~~
 
 * Automate the process of connecting Bluetooth devices.
 
