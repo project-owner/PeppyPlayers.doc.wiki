@@ -14,7 +14,21 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Holbein Edition Disk Images (latest release 2019.09.01)
+### Cranach Edition Disk Images (latest release 2019.12.04)
+Base Operating System: Raspbian Buster Lite 09/26/2019
+
+| Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
+|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [cranach-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-headless.zip) | 1.7GB (1,696,706,220 bytes) | 3.8GB (3,801,956,864 bytes) |
+| [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [cranach-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.2.8.zip) | 1.8GB (1,753,429,980 bytes) | 3.8GB (3,834,941,952 bytes) |
+| [Waveshare 3.5" LCD (B)](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [cranach-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.3.5.zip) | 1.8GB (1,780,430,169 bytes) | 3.9GB (3,868,287,488 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [cranach-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-adafruit.3.5.zip) | 1.8GB (1,835,948,107 bytes) | 4GB (3,966,829,056 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [cranach-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.5.0.zip) | 1.8GB (1,780,430,169 bytes) | 3.9GB (3,868,287,488 bytes) |
+| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [cranach-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-official.7.0.zip) | 1.8GB (1,783,976,165 bytes) | 3.9GB (3,867,955,712 bytes) |
+
+The login is **pi** the password **Cranach**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
+### Holbein Edition Disk Images (previous release 2019.09.01)
 Base Operating System: Raspbian Buster Lite 07/10/2019
 
 | Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
@@ -27,19 +41,6 @@ Base Operating System: Raspbian Buster Lite 07/10/2019
 | [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [holbein-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2019.09.01/holbein-official.7.0.zip) | 1.5GB (1,466,458,163 bytes) | 3.6GB (3.639,898,624 bytes) |
 
 The login is **pi** the password **Holbein**. It's highly recommended to change the password after the first login using **raspi-config** utility.
-
-### Dürer Edition Disk Images (previous release 2019.03.08)
-Base Operating System: Raspbian Stretch Lite 10/09/2018
-
-| Display | Video Interface | Native Resolution | File Name | Zip File Size | Img File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [durer-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-headless.zip) | 1.6GB (1,642,329,262 bytes) | 3.3GB (3,338,338,816 bytes) |
-| [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | [durer-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.2.8.zip) | 1.6GB (1,646,832,888 bytes) | 3.4GB (3,371,196,928 bytes) |
-| [Waveshare 3.5" LCD (B)](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [durer-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.3.5.zip) | 1.6GB (1,648,621,091 bytes) | 3.4GB (3,375,030,784 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [durer-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-adafruit-3.5.zip) | 1.6GB (1,582,916,175 bytes) | 3.4GB (3,358,163,456 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [durer-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.03.08/durer-waveshare.5.0-hdmi.zip) | 1.6GB (1,653,858,883 bytes) | 3.4GB (3,440,579,072 bytes) |
-
-The login is **pi** the password **Durer**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 ### Displays/Touchscreens
 The following image shows all displays for which the disk images were provided.
@@ -70,6 +71,8 @@ This disk image has the following software and configuration:
   * **vlc** - VLC media player 3.0.8 Vetinari. This is the default player.
   * **mpd** - Music Player Daemon 0.21.5. Configured for **pi** user.
   * **mplayer** - MPlayer 1.3.0 (Debian).
+* **shairport-sync**, required to support streaming via AirPlay.
+* **raspotify**, required to support streaming via Spotify Connect.
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
 Hardware required for the Headless Disk Image:
