@@ -96,7 +96,7 @@ This disk image is based on the Headless Disk Image and has the following additi
 Additional hardware required for the Waveshare 3.5" Disk Image:
 * [Waveshare 3.5" LCD](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) connected to Raspberry Pi via GPIO connector.
 
-Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have different model you need to install the Headless image first and then install the driver for the display model which you have. Make sure that you install the driver for the Raspbian Stretch Lite (console mode).
+Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have different model you need to install the Headless image first and then install the driver for the display model which you have. Make sure that you install the driver for the Raspbian Lite (console mode).
 
 ### Adafruit 3.5" Disk Image
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
