@@ -40,7 +40,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * ~~Support startup and shutdown scripts. Those scripts could be launched during player startup and shutdown. Users could place any custom code to those scripts for any custom functionality.~~
 
-* Add support for buttons connected to GPIO connector. The buttons could serve the navigation purposes.
+* ~~Add support for buttons connected to GPIO connector. The buttons could serve the navigation purposes.~~
 
 * Support 2 lines 16x2 LCDs. Such LCDs usually are cheaper and occupy less space though still can be usable for minimalist projects.
 
@@ -58,7 +58,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Provide unit testing framework which should help to detect regression bugs at earlier stage.
 
-* Implement music collection catalog functionality based on some lightweight database.
+* ~~Implement music collection catalog functionality based on some lightweight database.~~
 
 * Add CD ripping functionality, which will get track list from freedb and album art from discogs.com.
 
@@ -78,7 +78,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * ~~Display embedded images (e.g. from ID3 tag).~~
 
-* Automate the process of connecting Bluetooth devices.
+* ~~Automate the process of connecting Bluetooth devices.~~
 
 * Provide support for different sensors connected to GPIO. For example for proximity sensor which could start/stop playback when you enter/exit the room.
 
