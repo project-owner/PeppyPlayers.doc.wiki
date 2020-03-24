@@ -170,3 +170,20 @@ A box of screws was added to the box for weight.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d2.jpg|alt=d1]]
 </p>
+
+### New player by Dee (USA)
+
+This time Dee again created very original enclosure - gorgeous wooden case with very warm maple finish. The hardware is almost the same as in the previous Shoebox version except two rotary encoders the speakers. Two Pioneer bookshelf speakers have been used in this player version instead of one 5" speaker.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d3.jpg|alt=d1]]
+</p>
+
+Here is what Dee said about the project:
+
+> The sound is surprisingly good for 3” speakers (the cabinets are a bass-reflex design), and it’s good to have stereo.  I like having a visual equalizer built in to Peppy’s UI – that’s so much easier than changing the configuration files manually.
+
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d4.jpg|alt=d1]]
+</p>
