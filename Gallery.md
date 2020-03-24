@@ -173,7 +173,7 @@ A box of screws was added to the box for weight.
 
 ### New player by Dee (USA)
 
-This time Dee again created very original enclosure - gorgeous wooden case with very warm maple finish. The hardware is almost the same as in the previous Shoebox version except two rotary encoders the speakers. Two Pioneer bookshelf speakers have been used in this player version instead of one 5" speaker.
+This time Dee again created very original enclosure - gorgeous wooden case with very warm maple finish. The hardware is almost the same as in the previous Shoebox version except two rotary encoders and speakers. Two Pioneer bookshelf speakers have been used in this player version instead of one 5" speaker.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d3.jpg|alt=d1]]
