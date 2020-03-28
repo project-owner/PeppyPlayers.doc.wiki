@@ -17,6 +17,8 @@ Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk
 ### Hogarth Edition Disk Images (latest release 2020.02.23)
 Base Operating System: Raspbian Buster Lite 02/13/2020
 
+**IMPORTANT** The latest Raspbian Buster OS needs explicit Country parameter in the Wi-Fi configuration file. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
+
 | Display | Video Interface | Hardware Resolution | File Name | Zip File Size | Img File Size |
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [hogarth-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-headless.zip) | 1.7 GB (1,736,916,167 bytes) | 3.9 GB (3,859,862,016 bytes) |
