@@ -17,7 +17,7 @@ Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk
 ### Hogarth Edition Disk Images (latest release 2020.02.23)
 Base Operating System: Raspbian Buster Lite 02/13/2020
 
-**IMPORTANT** The latest Raspbian Buster OS needs explicit Country parameter in the Wi-Fi configuration file fpr Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
+**IMPORTANT** The latest Raspbian Buster OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
 | Display | Video Interface | Hardware Resolution | File Name | Zip File Size | Img File Size |
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
