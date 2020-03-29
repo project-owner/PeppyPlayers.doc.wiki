@@ -184,6 +184,24 @@ Here is what Dee said about the project:
 > The sound is surprisingly good for 3” speakers (the cabinets are a bass-reflex design), and it’s good to have stereo.  I like having a visual equalizer built in to Peppy’s UI – that’s so much easier than changing the configuration files manually.
 
 
+### Peppy Coffee Grinder by Ingo (Germany)
+
+Ingo placed the player in a very original enclosure - old coffee grinder :) Another original feature of his project - the volume control. The volume can be adjusted by the crank on the top of the grinder :)
+
+Here is what Ingo said about the project:
+> I built a somewhat funny project for a friend for a birthday. He wanted an old coffee grinder to be converted into a media player. My friend built a couple of speakers to go with it. It is the building proposal CT242 from the magazine Klang & Ton.
+
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d4.jpg|alt=d1]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/i1.jpg|alt=i1]]
+</p>
+
+The hardware used in the player:
+* Raspberry Pi Zero
+* HiFiBerry Miniamp
+* 3.5 inch touchscreen
+
+The software was based on PipaOS 7.0 and Peppy player.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/i2.jpg|alt=i2]]
 </p>
