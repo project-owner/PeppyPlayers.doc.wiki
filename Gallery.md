@@ -205,3 +205,22 @@ The software was based on PipaOS 7.0 and Peppy player.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/i2.jpg|alt=i2]]
 </p>
+
+### Upgraded Bose Radio by Peter (Germany)
+
+Peter revitalized his broken kitchen Bose Radio by using its enclosure and speakers for the project based on the Peppy Player software. The enclosure was painted in white and black to refresh the look.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/p1.jpg|alt=p1]]
+</p>
+
+Here are the main components which have been used for the project:
+- Raspberry Pi Zero W. It was overclocked about 6-7% to 1065MHz, memory to 520MHz
+- Waveshare 3.2" touchscreen
+- JustBoom Amp Zero pHAT
+- Original Bose speakers
+- External 3A power supply
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/p2.jpg|alt=p2]]
+</p>
