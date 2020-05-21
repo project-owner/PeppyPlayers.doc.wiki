@@ -224,3 +224,26 @@ Here are the main components which have been used for the project:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/p2.jpg|alt=p2]]
 </p>
+
+### Player in the Vintage Enclosure by Ingo (Germany)
+
+This time Ingo used the enclosure from the vintage tube radio. The project shows Ingo's craftsmanship one more time.
+
+Here are Ingo's comments about the project:
+> I rebuilt an old tube radio from 1937. The device was defective and should be scrapped. I used PipaOS with Peppy Hogarth again. Although the radio can only play mono signals, the sound is amazingly good. In the meantime I have given the device back to the person who wanted to throw it away. I gave the person great pleasure because the old radio from grandfather has found a meaningful use again.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/i3.jpg|alt=i3]]
+</p>
+
+Here is the list of the main hardware components:
+- Raspberry Pi 3
+- [DAC PCM5102 I2S 32bit/384kHz Raspberry PI](https://www.audiophonics.fr/en/dac-and-interfaces-for-raspberry-pi/dac-pcm5102mk-i2s-p-10551.html)
+- [Amplifier DC8-24V TPA3118](https://de.aliexpress.com/item/32817219526.html)
+- Bass reflex box with a 13 cm full range speaker
+- HDMI 10" display with 1024x600 resolution (no touch functionality)
+- Self-built relay card which switches all components on/off and provides graceful Raspberry Pi shutdown.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/i4.jpg|alt=i4]]
+</p>
