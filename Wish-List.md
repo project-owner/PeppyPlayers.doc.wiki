@@ -26,7 +26,7 @@ Here is the wish list for new Peppy player features. There is no any particular 
 
 * Implement sliding menus. Right now arrow buttons serve the purpose of switching to the next/previous radio stations. In addition to that sliding actions could be implemented.
 
-* Create different UI layouts and color themes (skins) for the desktop and Web UIs. It should be possible to switch between layouts by changing corresponding configuration settings.
+* ~~Create different UI layouts and color themes (skins) for the desktop and Web UIs. It should be possible to switch between layouts by changing corresponding configuration settings.~~
 
 * Add command line interface. Such interface will allow to control player by issuing console commands.
 
