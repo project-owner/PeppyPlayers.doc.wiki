@@ -14,7 +14,23 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Hogarth Edition Disk Images (latest release 2020.02.23)
+### Turner Edition Disk Images (latest release 2020.06.06)
+Base Operating System: Raspberry Pi OS (32-bit) Lite 05/27/2020
+
+**IMPORTANT** The latest OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
+
+| Display | Video Interface | Hardware Resolution | File Name | Zip File Size | Img File Size |
+|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [turner-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-headless.zip) | 1.7 GB (1,828,752,660 bytes) | 3.67 GB (3,945,316,864 bytes) |
+| [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [turner-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.2.8.zip) | 1.70 GB (1,834,068,274 bytes) | 3.68 GB (3,959,161,344 bytes) |
+| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [turner-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.3.5.zip) | 1.69 GB (1,815,588,141 bytes) | 3.59 GB (3,861,422,592 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [turner-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-adafruit.3.5.zip) | 1.63 GB (1,752,048,022 bytes) | 3.70 GB (3,979,190,784 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [turner-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.5.0.zip) | 1.70 GB (1,826,914,442 bytes) | 3.65 GB (3,926,987,264 bytes) |
+| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [turner-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-official.7.0.zip) | 1.70 GB (1,828,767,386 bytes) | 3.61 GB (3,880,169,984 bytes) |
+
+The login is **pi** the password **Turner**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
+### Hogarth Edition Disk Images (previous release 2020.02.23)
 Base Operating System: Raspbian Buster Lite 02/13/2020
 
 **IMPORTANT** The latest Raspbian Buster OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
@@ -29,20 +45,6 @@ Base Operating System: Raspbian Buster Lite 02/13/2020
 | [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [hogarth-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-official.7.0.zip) | 1.7 GB (1,701,256,748 bytes) | 3.8 GB (3,794,248,192 bytes) |
 
 The login is **pi** the password **Hogarth**. It's highly recommended to change the password after the first login using **raspi-config** utility.
-
-### Cranach Edition Disk Images (previous release 2019.12.04)
-Base Operating System: Raspbian Buster Lite 09/26/2019
-
-| Display | Video Interface | Hardware Resolution | File Name | Zip File Size | Img File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [cranach-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-headless.zip) | 1.7GB (1,696,706,220 bytes) | 3.8GB (3,801,956,864 bytes) |
-| [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [cranach-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.2.8.zip) | 1.8GB (1,753,429,980 bytes) | 3.8GB (3,834,941,952 bytes) |
-| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [cranach-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.3.5.zip) | 1.8GB (1,780,430,169 bytes) | 3.9GB (3,868,287,488 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [cranach-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-adafruit.3.5.zip) | 1.8GB (1,835,948,107 bytes) | 4GB (3,966,829,056 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [cranach-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.5.0.zip) | 1.8GB (1,780,430,169 bytes) | 3.9GB (3,868,287,488 bytes) |
-| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [cranach-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-official.7.0.zip) | 1.8GB (1,783,976,165 bytes) | 3.9GB (3,867,955,712 bytes) |
-
-The login is **pi** the password **Cranach**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 ### Displays/Touchscreens
 The following image shows all displays for which the disk images were provided.
