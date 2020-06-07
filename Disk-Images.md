@@ -103,7 +103,10 @@ This disk image is based on the Headless Disk Image and has the following additi
 Additional hardware required for the Waveshare 3.5" Disk Image:
 * [Waveshare 3.5" LCD](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) connected to Raspberry Pi via GPIO connector.
 
-Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have Rev2.0 display you can install this image for model B and then install Rev2.0 driver by following the instructions in the chapter **Method 1. Driver installation** [on this page](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_%28B%29).
+Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have Rev2.0 display you can install this image for model B and then install Rev2.0 driver by following the instructions in the chapter **Method 1. Driver installation** [on this page](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_%28B%29). Then either comment out or remove three last lines in file **/etc/rc.local** starting from the line **fbcp &**. After that in the same file add the line which will start the player:
+```
+su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
+```
 
 ### Adafruit 3.5" Disk Image
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
