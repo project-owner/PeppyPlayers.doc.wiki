@@ -23,7 +23,7 @@ Base Operating System: Raspbian Buster Lite 02/13/2020
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [hogarth-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-headless.zip) | 1.7 GB (1,736,916,167 bytes) | 3.9 GB (3,859,862,016 bytes) |
 | [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [hogarth-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-waveshare.2.8.zip) | 1.8 GB (1,769,792,104 bytes) | 3.9 GB (3,892,457,984 bytes) |
-| [Waveshare 3.5" LCD (B)](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [hogarth-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-waveshare.3.5.zip) | 1.5GB (1,466,698,484 bytes) | 3.6GB (3,640,181,248 bytes) |
+| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [hogarth-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-waveshare.3.5.zip) | 1.5GB (1,466,698,484 bytes) | 3.6GB (3,640,181,248 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [hogarth-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-adafruit.3.5.zip) | 1.8 GB (1,786,660,329 bytes) | 3.9 GB (3,893,137,920 bytes) |
 | [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [hogarth-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-waveshare.5.0.zip) | 1.8 GB (1,754,448,296 bytes) | 3.9 GB (3,860,214,272 bytes) |
 | [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [hogarth-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-official.7.0.zip) | 1.7 GB (1,701,256,748 bytes) | 3.8 GB (3,794,248,192 bytes) |
@@ -37,7 +37,7 @@ Base Operating System: Raspbian Buster Lite 09/26/2019
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
 | [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [cranach-headless.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-headless.zip) | 1.7GB (1,696,706,220 bytes) | 3.8GB (3,801,956,864 bytes) |
 | [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [cranach-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.2.8.zip) | 1.8GB (1,753,429,980 bytes) | 3.8GB (3,834,941,952 bytes) |
-| [Waveshare 3.5" LCD (B)](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [cranach-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.3.5.zip) | 1.8GB (1,780,430,169 bytes) | 3.9GB (3,868,287,488 bytes) |
+| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [cranach-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.3.5.zip) | 1.8GB (1,780,430,169 bytes) | 3.9GB (3,868,287,488 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [cranach-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-adafruit.3.5.zip) | 1.8GB (1,835,948,107 bytes) | 4GB (3,966,829,056 bytes) |
 | [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [cranach-waveshare.5.0-hdmi.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-waveshare.5.0.zip) | 1.8GB (1,780,430,169 bytes) | 3.9GB (3,868,287,488 bytes) |
 | [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [cranach-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2019.12.04/cranach-official.7.0.zip) | 1.8GB (1,783,976,165 bytes) | 3.9GB (3,867,955,712 bytes) |
@@ -79,6 +79,7 @@ This disk image has the following software and configuration:
 * **shairport-sync**, required to support streaming via AirPlay.
 * **raspotify**, required to support streaming via Spotify Connect.
 * **sqlite3** - command line tool for SQLite database.
+* **rpi-backlight** - this library allows to control DSI Display Backlight.
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
 Hardware required for the Headless Disk Image:
@@ -102,7 +103,7 @@ This disk image is based on the Headless Disk Image and has the following additi
 Additional hardware required for the Waveshare 3.5" Disk Image:
 * [Waveshare 3.5" LCD](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) connected to Raspberry Pi via GPIO connector.
 
-Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have different model you need to install the Headless image first and then install the driver for the display model which you have. Make sure that you install the driver for the Raspbian Lite (console mode).
+Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have Rev2.0 display you can install this image for model B and then install Rev2.0 driver by following the instructions in the chapter **Method 1. Driver installation** [on this page](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_%28B%29).
 
 ### Adafruit 3.5" Disk Image
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
