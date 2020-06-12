@@ -21,7 +21,7 @@ Base Operating System: Raspberry Pi OS (32-bit) Lite 05/27/2020
 
 | Display | Video Interface | Hardware Resolution | File Name | Zip File Size | Img File Size |
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [turner-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-headless.zip) | 1.7 GB (1,828,752,660 bytes) | 3.67 GB (3,945,316,864 bytes) |
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [turner-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-headless.zip) | 1.70 GB (1,828,666,405 bytes) | 3.67 GB (3,945,976,320 bytes) |
 | [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [turner-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.2.8.zip) | 1.70 GB (1,834,068,274 bytes) | 3.68 GB (3,959,161,344 bytes) |
 | [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [turner-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.3.5.zip) | 1.69 GB (1,815,588,141 bytes) | 3.59 GB (3,861,422,592 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [turner-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-adafruit.3.5.zip) | 1.63 GB (1,752,048,022 bytes) | 3.70 GB (3,979,190,784 bytes) |
