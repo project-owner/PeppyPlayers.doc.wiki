@@ -26,7 +26,7 @@ Base Operating System: Raspberry Pi OS (32-bit) Lite 05/27/2020
 | [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [turner-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.3.5.zip) | 1.69 GB (1,815,588,141 bytes) | 3.59 GB (3,861,422,592 bytes) |
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [turner-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-adafruit.3.5.zip) | 1.63 GB (1,752,048,022 bytes) | 3.70 GB (3,979,190,784 bytes) |
 | [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [turner-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.5.0.zip) | 1.70 GB (1,826,914,442 bytes) | 3.65 GB (3,926,987,264 bytes) |
-| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [turner-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-official.7.0.zip) | 1.70 GB (1,828,767,386 bytes) | 3.61 GB (3,880,169,984 bytes) |
+| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [turner-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-official.7.0.zip) | 1.70 GB (1,828,630,994 bytes)) | 3.61 GB (3,880,624,640 bytes) |
 
 The login is **pi** the password **Turner**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
