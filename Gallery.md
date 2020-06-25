@@ -247,3 +247,28 @@ Here is the list of the main hardware components:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/i4.jpg|alt=i4]]
 </p>
+
+### NixiePeppy Brother by Tobias (Germany)
+
+Here is what Tobias said about the project:
+> The little box is running very well and will be a present this weekend. Many thanks to the Peppy author for the awesome work and the great support of my ideas realizing an external VU meter.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t4.jpg|alt=t4]]
+</p>
+
+The self-made plywood housing consists of:
+- Raspberry Pi 3 A+
+- Kuman 3.5" 320x480 Touchscreen
+- Turner Edition Disk Image for Waveshare 3.5'' (/boot/config.txt changed to dtoverlay=waveshare35a)
+- 5V/11A Power Supply from Pollin (too much power, but it was at a good price)
+- USB Sound Card
+- Logitech Z200 speakers (disassembled, amplifier switched on by a relay card to avoid strange noises)
+- IN-9 Bargraph tubes
+- 150V DC supply (self made PCB, using Z-diodes powered by DC-rail of the power supply)
+- PWM-power stage like here: [PWM-VU-Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/PWM-VU-Meter)
+- Rotary-Encoder for volume
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t5.jpg|alt=t5]]
+</p>
