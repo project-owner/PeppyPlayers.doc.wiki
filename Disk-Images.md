@@ -61,7 +61,7 @@ This disk image has the following software and configuration:
 * **Pygame** library, required for UI.
 * Patched libsdl1.2 to fix touchscreen issues.
 * RPi.GPIO library, required for Rotary Encoders, python3-serial for serial interface, python3-smbus for I2C interface.
-* Tornado 4.5.3 Web Server (required for Web UI). Web Server enabled by default.
+* Tornado Web Server (required for Web UI). Web Server enabled by default.
 * ALSA Plugin **peppyalsa**, required for VU Meter and Spectrum Analyzer screensavers.
 * LIRC/PyLIRC, patched for using with Python 3, configured for using with WD TV Live IR remote control, disabled in /boot/config.txt
 * Library **discogs_client**, required for retrieving CD album art.
