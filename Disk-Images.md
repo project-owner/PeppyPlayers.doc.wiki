@@ -2,7 +2,7 @@ Disk images simplify Peppy player installation and configuration processes. That
 
 To download the image just click on its file name. After downloading the file unzip it and write to your SD card [the same way you write any other OS](https://elinux.org/RPi_Easy_SD_Card_Setup). Minimum SD card size is 4GB. Insert SD card with image into your Raspberry Pi and you are ready to go. The initial startup process usually takes longer than the regular one. Please be patient.
 
-The disk images for two releases will be always available. One disk image will be for the latest release and the other for the previous release. This way it will be possible to have access to the previous release if there are any issues  in the latest release.
+The disk images for the previous releases can be found [here](https://github.com/project-owner/Peppy/releases). The username for each release is **pi** and the password is the name of the edition e.g. **Turner**.
 
 The new features for each release can be found in the [Release Notes](https://github.com/project-owner/Peppy).
 
@@ -14,37 +14,21 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Turner Edition Disk Images (latest release 2020.06.06)
+### Constable Edition Disk Images (latest release 2020.08.22)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 05/27/2020
 
 **IMPORTANT** The latest OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
 | Display | Video Interface | Hardware Resolution | File Name | Zip File Size | Img File Size |
 |:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [turner-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-headless.zip) | 1.70 GB (1,828,666,405 bytes) | 3.67 GB (3,945,976,320 bytes) |
-| [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [turner-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.2.8.zip) | 1.70 GB (1,834,068,274 bytes) | 3.68 GB (3,959,161,344 bytes) |
-| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [turner-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.3.5.zip) | 1.69 GB (1,816,145,528 bytes) | 3.59 GB (3,862,041,088 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [turner-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-adafruit.3.5.zip) | 1.63 GB (1,752,522,220 bytes) | 3.70 GB (3,978,981,888 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [turner-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-waveshare.5.0.zip) | 1.70 GB (1,826,412,775 bytes) | 3.65 GB (3,927,339,520 bytes) |
-| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [turner-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.06.06/turner-official.7.0.zip) | 1.70 GB (1,828,630,994 bytes)) | 3.61 GB (3,880,624,640 bytes) |
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [constable-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-headless.zip) | 1.78 GB (1,920,841,617 bytes) | 3.70 GB (3,979,952,640 bytes) |
+| [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [constable-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-waveshare.2.8.zip) | 1.71 GB (1,841,225,217 bytes) | 3.69 GB (3,964,289,536 bytes) |
+| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [constable-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-waveshare.3.5.zip) | 1.69 GB (1,818,601,691 bytes) | 3.59 GB (3,865,793,024 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [constable-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-adafruit.3.5.zip) | 1.79 GB (1,932,817,922 bytes) | 3.73 GB (4,014,100,992 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [constable-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-waveshare.5.0.zip) | 1.76 GB (1,897,135,946 bytes) | 3.70 GB (3,981,550,080 bytes) |
+| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [constable-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-official.7.0.zip) | 1.73 GB (1,859,680,658 bytes) | 3.64 GB (3,916,878,336 bytes) |
 
-The login is **pi** the password **Turner**. It's highly recommended to change the password after the first login using **raspi-config** utility.
-
-### Hogarth Edition Disk Images (previous release 2020.02.23)
-Base Operating System: Raspbian Buster Lite 02/13/2020
-
-**IMPORTANT** The latest Raspbian Buster OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
-
-| Display | Video Interface | Hardware Resolution | File Name | Zip File Size | Img File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [hogarth-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-headless.zip) | 1.7 GB (1,736,916,167 bytes) | 3.9 GB (3,859,862,016 bytes) |
-| [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [hogarth-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-waveshare.2.8.zip) | 1.8 GB (1,769,792,104 bytes) | 3.9 GB (3,892,457,984 bytes) |
-| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [hogarth-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-waveshare.3.5.zip) | 1.5GB (1,466,698,484 bytes) | 3.6GB (3,640,181,248 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [hogarth-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-adafruit.3.5.zip) | 1.8 GB (1,786,660,329 bytes) | 3.9 GB (3,893,137,920 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [hogarth-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-waveshare.5.0.zip) | 1.8 GB (1,754,448,296 bytes) | 3.9 GB (3,860,214,272 bytes) |
-| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [hogarth-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.02.23/hogarth-official.7.0.zip) | 1.7 GB (1,701,256,748 bytes) | 3.8 GB (3,794,248,192 bytes) |
-
-The login is **pi** the password **Hogarth**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **Constable**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 ### Displays/Touchscreens
 The following image shows all displays for which the disk images were provided.
