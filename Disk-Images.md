@@ -60,12 +60,12 @@ This disk image has the following software and configuration:
 * The following media players were installed and configured:
   * **vlc** - VLC media player 3.0.8 Vetinari. This is the default player.
   * **mpd** - Music Player Daemon 0.21.5. Configured for **pi** user.
-  * **mplayer** - MPlayer 1.3.0 (Debian).
   * **mpv** - mpv 0.29.1
 * **shairport-sync**, required to support streaming via AirPlay.
 * **raspotify**, required to support streaming via Spotify Connect.
 * **sqlite3** - command line tool for SQLite database.
 * **rpi-backlight** - this library allows to control DSI Display Backlight.
+* The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
 Hardware required for the Headless Disk Image:
