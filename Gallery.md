@@ -272,3 +272,21 @@ The self-made plywood housing consists of:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t5.jpg|alt=t5]]
 </p>
+
+### BoomBox by Zippo (Germany)
+
+Here is very interesting project in the original vintage enclosure. The base of the project is the ghetto blaster which is about 25 years old. It was available for a low price as the cassette player didn't work. Zippo preserved the radio functionality and replaced the cassette player by the Raspberry Pi and display. He connected the audio output of the Raspberry Pi to the magnetic reading head through the low-pass RC filter. That allowed to re-use the original amplifier and speakers. The original volume control can be used as well. The mp3 files can be placed on a separate partition of the USB drive which is automatically mounted via the fstab during booting process.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/z1.jpg|alt=z1]]
+</p>
+
+Here are the components used for the project:
+- Raspberry Pi 3B bootable from USB flash drive. The connection to the Ethernet and USB drive is available in the battery compartment
+- Display is a waveshare clone where you have to invert the contrasts
+- Stop, backward, forward and play buttons connected to the Raspberry Pi GPIO connector
+- 5V 3A power supply
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/z2.jpg|alt=z2]]
+</p>
