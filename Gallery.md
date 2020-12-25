@@ -290,3 +290,35 @@ Here are the components used for the project:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/z2.jpg|alt=z2]]
 </p>
+
+### Woodstock Edition by Herbert (Germany)
+
+Here is the second project from Herbert. This time it's the headless player. This is the first headless Peppy player in the Gallery.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/h3.jpg|alt=h3]]
+</p>
+
+Here is what Herbert said about the project:
+> First thing in the morning I sit in the relaxation armchair and check the Internet with the help of my tablet. The only thing missing was the background music. I thought that I could do something there. So I searched through my boxes and put the following aside:
+
+- Raspberry Pi Zero W
+- USB-Hub
+- USB sound card
+- USB wireless stick
+- USB Flash memory 128GB for music collection
+- 2 full range speakers Panasonic 3” 5/10W, 6 Ohm
+- PAM8403 Stereo amplifier 2x3W
+- Power supply 5V 2A
+- 18mm spruce boards, 8mm plywood
+- Linseed oil
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/h4.jpg|alt=h4]]
+</p>
+
+> I supplied the Raspberry Pi Zero W with the Peppy Player headless image.
+And surprisingly, this box has a great sound, and can be significantly louder than I need.
+I am very pleased.
+Maybe I'll rebuild the box "beautifully" one day, with no visible screws.
+If the hardware stores ever open again.
