@@ -4,6 +4,8 @@
 |:--------|:----------------|:------------------|:----------|:--------------|
 | [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [hokusai-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-official.7.0.zip) | 1.70 GB (1,826,209,276 bytes) |
 
+The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
 ### Dsik Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
