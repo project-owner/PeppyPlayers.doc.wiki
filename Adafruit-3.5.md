@@ -4,6 +4,8 @@
 |:--------|:----------------|:------------------|:----------|:--------------|
 | [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [hokusai-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-adafruit.3.5.zip) | 1.75 GB (1,886,705,511 bytes) |
 
+The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
 ### Dsik Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
