@@ -4,6 +4,8 @@
 |:--------|:----------------|:------------------|:----------|:--------------|
 | [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [hokusai-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.5.0.zip) | 1.74 GB (1,869,569,298 bytes) |
 
+The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
 ### Dsik Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
