@@ -1,0 +1,437 @@
+### Overview
+
+| Hardware Resolution | File Name | Zip File Size |
+|:--------------------|:----------|:--------------|
+| 480*320 (default) | [hokusai-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-headless.zip) | 1.78 GB (1,913,815,641 bytes) |
+
+### Dsik Image Content
+
+This disk image has the following software and configuration:
+* Raspbian Lite OS (release date depends on player release)
+* pip3 Python3 package management utility.
+* Eject Linux utility, required for CD Player.
+* Audio signal level set to 80% using **amixer**.
+* **Pygame** library, required for UI.
+* Patched libsdl1.2 to fix touchscreen issues.
+* RPi.GPIO library, required for Rotary Encoders, python3-serial for serial interface, python3-smbus for I2C interface.
+* Tornado Web Server (required for Web UI). Web Server enabled by default.
+* ALSA Plugin **peppyalsa**, required for VU Meter and Spectrum Analyzer screensavers.
+* LIRC/PyLIRC, patched for using with Python 3, configured for using with WD TV Live IR remote control, disabled in /boot/config.txt
+* Library **discogs_client**, required for retrieving CD album art.
+* Library **bluealsa**, required for configuring Bluetooth devices as ALSA devices.
+* Library **pynanosvg**, required for displaying SVG vector images.
+* Library **libasound2-plugin-equal**, required for Equalizer functionality.
+* Library **oath2**, required for signing HTTP requests for Yahoo!Weather web service.
+* Library **feedparser**, required for parsing podcasts feeds.
+* Library **pexpect**, required for connecting Bluetooth devices.
+* Library **Pillow**, required for image manipulations.
+* Version control system **git**, required for installing software from GitHub.
+* The following media players were installed and configured:
+  * **vlc** - VLC media player 3.0.8 Vetinari. This is the default player.
+  * **mpd** - Music Player Daemon 0.21.5. Configured for **pi** user.
+  * **mpv** - mpv 0.29.1
+* **shairport-sync**, required to support streaming via AirPlay.
+* **raspotify**, required to support streaming via Spotify Connect.
+* **sqlite3** - command line tool for SQLite database.
+* **rpi-backlight** - this library allows to control DSI Display Backlight.
+* The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
+* Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
+
+### Hardware
+
+Hardware required for the Headless Disk Image:
+* Any computer or mobile device with Web Browser to control Peppy Player via Web UI.
+
+### Installation and Configuration
+
+Here are the steps which were used to create the Headless Disk Image.
+
+#### Prepare MicroSD Card
+
+- Download the latest Raspberry Pi OS Lite disk image from the [Raspberry Pi web site](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit).
+- Write downloaded disk image to 8GB MicroSD card.
+- Copy empty file 'ssh' to the root of the boot folder.
+- Insert a MicroSD card to a Raspberry Pi, power on, login using **putty** (user: pi, password: raspberry)
+
+#### Raspberry Pi Configuration
+
+Run commands:
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo reboot
+```
+Run raspi-config utility:
+```
+sudo raspi-config
+```
+Select and configure the following options (can be different location/wording):<br />
+- System Options / Password
+- System Options / Boot/Auto Login / Console Autologin
+- System Options / Network at Boot
+- Advanced Options/ Expand Filesystem
+<br />reboot
+
+#### On-board Audio Configuration
+
+- Run 'alsamixer'
+- Set Headphone to 20
+- Connect powered speakers to audio output (3.5mm connector)
+- Run command:
+```
+speaker-test -t wav
+```
+or
+```
+aplay -D hw /usr/share/sounds/alsa/Side_Left.wav
+aplay -D hw /usr/share/sounds/alsa/Side_Right.wav
+```
+
+#### Patch ALSA library
+
+This step is required to fix the bug in the ALSA library. Without this fix there is about 40 seconds delay between stations when peppyalsa plugin is in use. More details can be found [here](https://www.diyaudio.com/forums/pc-based/291010-peppymeter-32.html). The bug will be fixed in ALSA version 2.1.
+
+Run the following command to define the ALSA version:
+```
+$ aplay --version
+aplay: version 1.1.8 by Jaroslav Kysela <perex@perex.cz>
+```
+Run the following commands for ALSA 1.8 to setup ALSA project:
+```
+sudo apt-get install libasound2-dev libncursesw5-dev -y
+wget ftp://ftp.alsa-project.org/pub/utils/alsa-utils-1.1.8.tar.bz2
+tar xvjf alsa-utils-1.1.8.tar.bz2
+cd alsa-utils-1.1.8
+./configure --disable-alsaconf --disable-bat --disable-xmlto --with-curses=ncursesw
+make && sudo make install
+wget ftp://ftp.alsa-project.org/pub/lib/alsa-lib-1.1.8.tar.bz2
+tar xvjf alsa-lib-1.1.8.tar.bz2
+cd alsa-lib-1.1.8
+./configure
+```
+Change the lines starting at line#1101 in file src/pcm/pcm_meter.c from:
+```
+if (size < 0)
+    size += spcm->boundary;
+```
+to:
+```
+if (size < 0) {
+    s16->old = meter->now;
+    return;
+}
+```
+Run commands:
+```
+make
+sudo make install
+sudo mv /usr/lib/libasound.so.2.0.0 /usr/lib/arm-linux-gnueabihf/
+speaker-test -t wav
+```
+
+#### User **pi** Configuration
+
+These steps are required to run the player under **pi** user instead of **root** user.
+
+Add user **pi** to the **tty** group:
+```
+sudo usermod -a -G tty pi
+```
+Change access rights:
+```
+sudo nano /lib/udev/rules.d/50-udev-default.rules
+```
+from:
+```
+SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0620"
+```
+to
+```
+SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0660"
+```
+
+#### Install **pip3**
+
+```
+sudo apt-get install python3-pip
+```
+
+#### Install VLC and VLC Python bindings
+
+```
+sudo apt-get install vlc
+pip3 install python-vlc
+```
+
+#### Install **mpd** and **mpc**
+
+```
+sudo apt-get install mpd
+sudo apt-get install mpc
+sudo service mpd stop
+sudo update-rc.d mpd disable
+sudo systemctl disable mpd
+sudo systemctl disable mpd.socket
+sudo systemctl disable mpd.service
+sudo rm /usr/lib/systemd/user/mpd.service
+sudo rm /etc/xdg/autostart/mpd.desktop
+sudo chown pi /usr/bin/mpd
+sudo chgrp audio /usr/bin/mpd
+mkdir -p /home/pi/.config/mpd/playlists
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/mpd.conf
+mv mpd.conf ~/.config/mpd
+```
+
+#### Imstall **mpv** and **mpv** Python bindings
+```
+sudo apt-get install mpv
+sudo apt-get install libmpv1
+pip3 install python-mpv
+```
+
+#### Install AirPlay **Shairport Sync**
+
+```
+sudo iwconfig wlan0 power off
+sudo apt-get install build-essential git xmltoman autoconf automake libtool libpopt-dev libconfig-dev libasound2-dev avahi-daemon libavahi-client-dev libssl-dev libsoxr-dev libglib2.0-dev
+git clone https://github.com/mikebrady/shairport-sync.git
+cd shairport-sync
+autoreconf -fi
+./configure --sysconfdir=/etc --with-alsa --with-soxr --with-avahi --with-ssl=openssl --with-systemd --with-metadata --with-dbus-interface
+make
+sudo make install
+cd ..
+rm -rf shairport-sync
+sudo apt install python3-gi
+```
+Edit the configuration file:
+```
+sudo nano /etc/shairport-sync.conf
+```
+Edit the following parameters:
+```
+name = "Peppy Player"; // name of the client
+enabled = "yes"; // set this to yes to get Shairport Sync to solicit metadata from the source and to pass it on via a pipe
+include_cover_art = "yes";
+cover_art_cache_directory="" // to disable image caching
+output_device = "default"; // the name of the alsa output device. Use "alsamixer" or "aplay" to find out the names of devices, mixers, etc.
+mixer_control_name = "Headphone"; // the name of the mixer to use to adjust output volume. If not specified, volume in adjusted in software.
+```
+Stop service:
+```
+sudo systemctl stop shairport-sync
+sudo systemctl disable shairport-sync
+```
+
+#### Install Spotify Connect **Raspotify**
+
+```
+curl -sL https://dtcooper.github.io/raspotify/install.sh | sh
+```
+Edit configuration file:
+```
+sudo nano /etc/default/raspotify
+```
+Set properties:
+```
+DEVICE_NAME="Peppy Player"
+BITRATE="320"
+```
+Stop service:
+```
+sudo systemctl stop raspotify
+sudo systemctl disable raspotify
+```
+
+#### Install **Pygame**
+
+```
+sudo apt-get install python3-pygame
+```
+
+#### Install patched **libsdl1.2**
+
+```
+wget https://www.dropbox.com/s/0tkdym8ojhcmbu2/libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
+sudo dpkg -i libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
+sudo apt-get -f install
+rm libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
+```
+
+#### Install Equalizer ALSA plugin
+
+```
+sudo apt-get install libasound2-plugin-equal
+```
+
+#### Install **peppyalsa** plugin
+
+```
+git clone https://github.com/project-owner/peppyalsa.git
+cd peppyalsa
+sudo apt-get install build-essential autoconf automake libtool libasound2-dev libfftw3-dev
+aclocal && libtoolize
+autoconf && automake --add-missing
+./configure && make
+sudo make install
+cd ..
+rm -rf peppyalsa
+```
+
+#### Install ALSA configuration files
+
+```
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa-config/.asoundrc
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa-config/.asoundrc-equal
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa-config/.asoundrc-equal-peppyalsa
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa-config/.asoundrc-multi
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa-config/.asoundrc-peppyalsa
+```
+
+#### Installing Peppy Player dependencies
+
+```
+sudo apt-get install eject
+sudo apt-get install bluealsa
+sudo apt-get install sqlite3
+pip3 install tornado
+pip3 install RPi.GPIO
+pip3 install discogs_client
+pip3 install pynanosvg
+pip3 install oauth2
+pip3 install feedparser
+pip3 install mutagen
+pip3 install pexpect
+pip3 install Pillow
+pip3 install rpi-backlight
+```
+To avoid root user for rpi-backlight:
+```
+echo 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rulesecho 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rules
+```
+Create named pipes:
+```
+mkfifo myfifo
+mkfifo myfifosa
+```
+Create folders:
+```
+mkdir /home/pi/music
+mkdir /home/pi/podcasts
+mkdir /home/pi/collection
+```
+
+#### **Peppy Player** Installation/Configuration
+
+```
+git clone https://github.com/project-owner/Peppy.git
+```
+Enable the Headless mode:
+```
+nano Peppy/config.txt
+```
+set property:
+```
+headless = True
+```
+Edit startup script:
+```
+sudo nano /etc/rc.local
+```
+Add the player startup command before the line **exit 0**:
+```
+su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
+```
+
+#### Add and disable the poweroff functionality
+
+```
+sudo nano /boot/config.txt
+```
+Add the line:
+```
+#dtoverlay=gpio-poweroff,active_low,gpiopin=4
+```
+
+#### Move ALSA libraries (after Equalizer & Bluealsa installation)
+
+```
+sudo mkdir /usr/lib/alsa-lib/
+sudo cp /usr/lib/arm-linux-gnueabihf/alsa-lib/libasound_module_pcm_equal.so /usr/lib/alsa-lib/
+sudo cp /usr/lib/arm-linux-gnueabihf/alsa-lib/libasound_module_ctl_equal.so /usr/lib/alsa-lib/
+sudo cp /usr/lib/arm-linux-gnueabihf/alsa-lib/libasound_module_pcm_bluealsa.so /usr/lib/alsa-lib/
+```
+
+#### Install **LIRC**
+
+```
+sudo apt-get install lirc
+```
+Edit LIRC configuration file:
+```
+sudo nano /etc/lirc/lirc_options.conf
+```
+Change properties:
+```
+driver = default
+device = /dev/lirc0
+```
+Edit system configuration file:
+```
+sudo nano /boot/config.txt
+```
+Add property:
+```
+dtoverlay=gpio-ir,gpio_pin=23
+```
+Copy configuration files and poweroff:
+```
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/lircd.conf
+sudo mv lircd.conf /etc/lirc/lircd.conf.d
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/hardware.conf
+sudo mv hardware.conf /etc/lirc
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/lircrc
+sudo mv lircrc /etc/lirc
+sudo poweroff
+```
+Switch power off and connect IR sensor to GPIO2 (+5v), GPIO6 (GND) and GPIO16 (signal). To test run the command and press buttons on the remote control:
+```
+sudo mode2 -d /dev/lirc0
+```
+
+#### Install **PyLIRC**
+
+```
+sudo apt-get install python3-dev
+sudo apt-get install liblircclient-dev
+wget https://files.pythonhosted.org/packages/a9/e1/a19ed9cac5353ec07294be7b1aefc8f89985987b356e916e2c39b5b03d9a/pylirc2-0.1.tar.gz
+tar xvf pylirc2-0.1.tar.gz
+cd pylirc2-0.1
+rm pylircmodule.c
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/pylircmodule.c
+sudo python3 setup.py install
+sudo mv /usr/local/lib/python3.7/dist-packages/pylircmodule.cpython-37m-arm-linux-gnueabihf.so /usr/local/lib/python3.7/dist-packages/pylirc.cpython-37m-arm-linux-gnueabihf.so
+cd ..
+sudo rm -rf pylirc*
+```
+To test:
+```
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/test-pylirc.py
+python3 test-pylirc.py
+```
+After test:
+```
+rm test-pylirc.py
+```
+Edit the system configuration file to disable LIRC:
+```
+sudo nano /boot/config.txt
+```
+Comment out the property:
+```
+#dtoverlay=lirc-rpi,gpio_in_pin=23
+```
+Power off
+```
+sudo poweroff
+```
