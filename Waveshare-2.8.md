@@ -6,6 +6,10 @@
 
 The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
+<p align="left">
+[[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-2.8.jpg|alt=waveshare-2.8]]
+</p>
+
 ### Dsik Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
