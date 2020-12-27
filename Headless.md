@@ -4,6 +4,8 @@
 |:--------------------|:----------|:--------------|
 | 480*320 (default) | [hokusai-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-headless.zip) | 1.78 GB (1,913,815,641 bytes) |
 
+The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
 ### Dsik Image Content
 
 This disk image has the following software and configuration:
