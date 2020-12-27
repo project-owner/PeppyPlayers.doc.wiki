@@ -7,7 +7,6 @@
 ### Dsik Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
-* Multi-touch driver was installed and configured.
 * Screen was rotated (lcd_rotate=2 in /boot/config.txt).
 * Rainbow splash disabled (disable_splash=1 in /boot/config.txt)
 * Peppy Player was configured to work with GUI displayed in LCD, Peppy Player splash screen was configured.
