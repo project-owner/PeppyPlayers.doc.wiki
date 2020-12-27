@@ -14,21 +14,22 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Constable Edition Disk Images (latest release 2020.08.22)
-Base Operating System: Raspberry Pi OS (32-bit) Lite 05/27/2020
+### Hokusai Edition Disk Images (latest release 2020.12.25)
+Base Operating System: Raspberry Pi OS (32-bit) Lite 12/02/2020
 
 **IMPORTANT** The latest OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
-| Display | Video Interface | Hardware Resolution | File Name | Zip File Size | Img File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|:--------------|
-| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [constable-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-headless.zip) | 1.78 GB (1,920,841,617 bytes) | 3.70 GB (3,979,952,640 bytes) |
-| [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [constable-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-waveshare.2.8.zip) | 1.71 GB (1,841,225,217 bytes) | 3.69 GB (3,964,289,536 bytes) |
-| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [constable-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-waveshare.3.5.zip) | 1.69 GB (1,818,601,691 bytes) | 3.59 GB (3,865,793,024 bytes) |
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [constable-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-adafruit.3.5.zip) | 1.79 GB (1,932,817,922 bytes) | 3.73 GB (4,014,100,992 bytes) |
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [constable-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-waveshare.5.0.zip) | 1.76 GB (1,897,135,946 bytes) | 3.70 GB (3,981,550,080 bytes) |
-| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [constable-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.08.22/constable-official.7.0.zip) | 1.73 GB (1,859,680,658 bytes) | 3.64 GB (3,916,878,336 bytes) |
+| Display | Video Interface | Hardware Resolution | File Name | Zip File Size |
+|:--------|:----------------|:------------------|:----------|:--------------|
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | | 480*320 (default) | [hokusai-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-headless.zip) | 1.78 GB (1,913,815,641 bytes) |
+| [Waveshare 2.8" LCD](https://www.amazon.com/WaveShare-2-8inch-RPi-LCD-12219/dp/B07Q41G6ZF) | SPI | 320*240 | [hokusai-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.2.8.zip) | 1.69 GB (1,821,268,228 bytes) |
+| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [hokusai-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.3.5.zip) | 1.69 GB (1,821,278,662 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [hokusai-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-adafruit.3.5.zip) | 1.75 GB (1,886,705,511 bytes) |
+| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [hokusai-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.5.0.zip) | 1.74 GB (1,869,569,298 bytes) |
+| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [hokusai-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-official.7.0.zip) | 1.70 GB (1,826,209,276 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://www.amazon.com/Raspberry-Capacitive-400%D71280-Toughened-XYGStudy/dp/B08937XDG1) | HDMI | 1280*400 | [hokusai-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.7.9.zip) | 1.69 GB (1,821,524,125 bytes) |
 
-The login is **pi** the password **Constable**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 ### Displays/Touchscreens
 The following image shows all displays for which the disk images were provided.
@@ -75,7 +76,7 @@ Hardware required for the Headless Disk Image:
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Waveshare 2.8" LCD driver was installed and configured.
 * libts-bin library for touchscreen calibration.
-* Peppy Player was configured to work with GUI displayed in Waveshare LCD.
+* Peppy Player was configured to work with GUI displayed in Waveshare LCD, Peppy Player splash screen was configured.
 
 Additional hardware required for the Waveshare 2.8" Disk Image:
 * [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) connected to Raspberry Pi via GPIO connector.
@@ -84,7 +85,7 @@ Additional hardware required for the Waveshare 2.8" Disk Image:
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Waveshare 3.5" LCD driver was installed and configured.
 * libts-bin library for touchscreen calibration.
-* Peppy Player was configured to work with GUI displayed in Waveshare LCD.
+* Peppy Player was configured to work with GUI displayed in Waveshare LCD, Peppy Player splash screen was configured.
 
 Additional hardware required for the Waveshare 3.5" Disk Image:
 * [Waveshare 3.5" LCD](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) connected to Raspberry Pi via GPIO connector.
