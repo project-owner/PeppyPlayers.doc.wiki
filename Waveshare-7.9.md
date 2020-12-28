@@ -1,25 +1,17 @@
 ### Overview
 
-| Display | Video Interface | Hardware Resolution | File Name | Zip File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|
-| [Waveshare 7.9" HDMI LCD](https://www.amazon.com/Raspberry-Capacitive-400%D71280-Toughened-XYGStudy/dp/B08937XDG1) | HDMI | 1280*400 | [hokusai-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.7.9.zip) | 1.69 GB (1,821,524,125 bytes) |
-
-The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+[Here](https://www.waveshare.com/7.9inch-hdmi-lcd.htm) is the display description on the Waveshare web site. The display is available on [Amazon](https://www.amazon.com/Raspberry-Capacitive-400%D71280-Toughened-XYGStudy/dp/B08937XDG1).
 
 <p align="left">
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-7.9.jpg|alt=waveshare-7.9]]
 </p>
 
-### Dsik Image Content
+### Disk Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Screen was rotated (lcd_rotate=2 in /boot/config.txt).
 * Rainbow splash disabled (disable_splash=1 in /boot/config.txt)
 * Peppy Player was configured to work with GUI displayed in LCD, Peppy Player splash screen was configured.
-
-### Hardware
-
-[Waveshare 7.9" HDMI LCD](https://www.amazon.com/Raspberry-Capacitive-400%D71280-Toughened-XYGStudy/dp/B08937XDG1) connected to Raspberry Pi via HDMI and USB connectors.
 
 ### Installation and Configuration
 
