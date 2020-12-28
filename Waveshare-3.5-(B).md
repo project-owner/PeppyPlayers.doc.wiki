@@ -2,7 +2,7 @@
 
 | Display | Video Interface | Hardware Resolution | File Name | Zip File Size |
 |:--------|:----------------|:------------------|:----------|:--------------|
-| [Waveshare 3.5" LCD (B) see instructions for Rev2.0 below](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | SPI | 480*320 | [hokusai-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.3.5.zip) | 1.69 GB (1,821,278,662 bytes) |
+| [Waveshare 3.5" LCD (B)](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) see instructions for Rev2.0 below | SPI | 480*320 | [hokusai-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.3.5.zip) | 1.69 GB (1,821,278,662 bytes) |
 
 The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
