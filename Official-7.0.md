@@ -6,16 +6,14 @@ The display is available from [Amazon](https://www.amazon.com/Raspberry-Pi-7-Tou
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/official-7.0.jpg|alt=official-7.0]]
 </p>
 
-### Dsik Image Content
+### Disk Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Screen was rotated (lcd_rotate=2 in /boot/config.txt).
 * Rainbow splash disabled (disable_splash=1 in /boot/config.txt)
 * Peppy Player was configured to work with GUI displayed in LCD, Peppy Player splash screen was configured.
 
-### Hardware
-
-[Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) connected to Raspberry Pi via DSI and GPIO connectors.
+### Installation and Configuration
 
 Connect display to the DSI connector - blue side down at display side.
 
@@ -24,8 +22,6 @@ Connect display to the GPIO connector:
 - GND (Black) to the pin #6
 - SDA (Green) to the pin #3
 - SCL (Yellow) to the pin #5
-
-### Installation and Configuration
 
 Here are the steps which were used to create the Disk Image for the Raspberry Official 7.0" touchscreen.
 
