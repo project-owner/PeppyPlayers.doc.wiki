@@ -1,10 +1,6 @@
 ### Overview
 
-| Display | Video Interface | Hardware Resolution | File Name | Zip File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|
-| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | DSI | 800*480 | [hokusai-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-official.7.0.zip) | 1.70 GB (1,826,209,276 bytes) |
-
-The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The display is available from [Amazon](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) and other stores.
 
 <p align="left">
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/official-7.0.jpg|alt=official-7.0]]
