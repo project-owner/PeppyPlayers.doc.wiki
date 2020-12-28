@@ -6,7 +6,7 @@
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-3.5.jpg|alt=waveshare-3.5]]
 </p>
 
-### Dsik Image Content
+### Disk Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Waveshare 3.5" LCD driver was installed and configured.
@@ -17,10 +17,6 @@ Waveshare has several models of the 3.5" display. The provided disk image works 
 ```
 su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
 ```
-
-### Hardware
-
-* [Waveshare 3.5" LCD](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) connected to Raspberry Pi via GPIO connector.
 
 ### Installation and Configuration
 
