@@ -1,10 +1,6 @@
 ### Overview
 
-| Display | Video Interface | Hardware Resolution | File Name | Zip File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|
-| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | SPI | 480*320 | [hokusai-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-adafruit.3.5.zip) | 1.75 GB (1,886,705,511 bytes) |
-
-The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The display is available from the [Adafruit web site](https://www.adafruit.com/product/2097) and Amazon.
 
 <p align="left">
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/adafruit-3.5.jpg|alt=adafruit-3.5]]
