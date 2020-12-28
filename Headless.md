@@ -2,7 +2,7 @@
 
 [Here](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) is the description of the Headless Mode.
 
-### Dsik Image Content
+### Disk Image Content
 
 This disk image has the following software and configuration:
 * Raspbian Lite OS (release date depends on player release)
