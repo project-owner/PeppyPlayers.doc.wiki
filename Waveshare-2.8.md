@@ -6,17 +6,12 @@
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-2.8.jpg|alt=waveshare-2.8]]
 </p>
 
-### Dsik Image Content
+### Disk Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Waveshare 2.8" LCD driver was installed and configured.
 * libts-bin library for touchscreen calibration.
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD, Peppy Player splash screen was configured.
-
-### Hardware
-
-* [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) connected to Raspberry Pi via GPIO connector.
-
 
 ### Installation and Configuration
 
