@@ -6,15 +6,11 @@ The display is available from the [Adafruit web site](https://www.adafruit.com/p
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/adafruit-3.5.jpg|alt=adafruit-3.5]]
 </p>
 
-### Dsik Image Content
+### Disk Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Adafruit 3.5" LCD driver was installed and configured.
 * Peppy Player was configured to work with GUI displayed in Adafruit LCD, Peppy Player splash screen was configured.
-
-### Hardware
-
-* [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) connected to Raspberry Pi via GPIO connector.
 
 ### Installation and Configuration
 
