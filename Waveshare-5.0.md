@@ -6,7 +6,7 @@
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-5.0.jpg|alt=waveshare-5.0]]
 </p>
 
-### Dsik Image Content
+### Disk Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
 * Waveshare 5.0" LCD driver was installed and configured.
@@ -14,10 +14,6 @@ This disk image is based on the Headless Disk Image and has the following additi
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD, Peppy Player splash screen was configured.
 
 Waveshare has several [versions of 5" display](https://www.waveshare.com/wiki/Main_Page#Raspberry_Pi). Despite the statement on their web site that all displays shipped after 2016 should have firmware version 2.1 I received display with firmware version 1.1. In this case driver installation is required. If you have display with firmware version 2.1 then more likely the touchscreen functionality will not be available with this disk image. Unfortunately it's not so easy to define the firmware version number for the particular display. The only way is to ask seller or switch the display on.
-
-### Hardware
-
-* [Waveshare 5.0" LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) connected to Raspberry Pi via GPIO and HDMI connectors.
 
 ### Installation and Configuration
 
