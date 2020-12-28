@@ -19,4 +19,14 @@ Base Operating System: Raspberry Pi OS (32-bit) Lite 12/02/2020
 
 **IMPORTANT** The latest OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
-Use the Contents menu for the particular disk image.
+| Display | File Name | Zip File Size |
+|:--------|:----------|:--------------|
+| [Headless](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | [hokusai-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-headless.zip) | 1.78 GB (1,913,815,641 bytes) |
+| [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | [hokusai-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.2.8.zip) | 1.69 GB (1,821,268,228 bytes) |
+| [Waveshare 3.5" LCD (B)](https://www.amazon.com/waveshare-3-5inch-RPi-LCD-Directly-pluggable/dp/B01N48NOXI) | [hokusai-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.3.5.zip) | 1.69 GB (1,821,278,662 bytes) |
+| [Adafruit 3.5" LCD](https://www.adafruit.com/product/2097) | [hokusai-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-adafruit.3.5.zip) | 1.75 GB (1,886,705,511 bytes) |
+| [Waveshare 5.0" LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | [hokusai-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.5.0.zip) | 1.74 GB (1,869,569,298 bytes) |
+| [Official 7.0" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) | [hokusai-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-official.7.0.zip) | 1.70 GB (1,826,209,276 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://www.amazon.com/Raspberry-Capacitive-400%D71280-Toughened-XYGStudy/dp/B08937XDG1) | [hokusai-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.7.9.zip) | 1.69 GB (1,821,524,125 bytes) |
+
+The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
