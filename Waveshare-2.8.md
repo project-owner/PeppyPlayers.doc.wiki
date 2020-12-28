@@ -1,10 +1,6 @@
 ### Overview
 
-| Display | Video Interface | Hardware Resolution | Touch Type | File Name | Zip File Size |
-|:--------|:----------------|:--------------------|:-----------|:----------|:--------------|
-| [Waveshare 2.8" LCD](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W) | SPI | 320*240 | Resistive | [hokusai-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.2.8.zip) | 1.69 GB (1,821,268,228 bytes) |
-
-The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+[Here](https://www.waveshare.com/wiki/2.8inch_RPi_LCD_(A)) is the display description on the Waveshare web site. The display is available on [Amazon](https://www.amazon.com/Waveshare-2-8inch-RPi-LCD-Resolution/dp/B01N3YNQ9W).
 
 <p align="left">
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-2.8.jpg|alt=waveshare-2.8]]
