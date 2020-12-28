@@ -1,10 +1,6 @@
 ### Overview
 
-| Display | Video Interface | Hardware Resolution | File Name | Zip File Size |
-|:--------|:----------------|:------------------|:----------|:--------------|
-| [Waveshare 5.0" HDMI LCD](https://www.amazon.com/gp/product/B00TIA0PMQ) | HDMI | 800*480 | [hokusai-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.5.0.zip) | 1.74 GB (1,869,569,298 bytes) |
-
-The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+[Here](https://www.waveshare.com/wiki/5inch_HDMI_LCD) is the display description on the Waveshare web site. The display is available on [Amazon](https://www.amazon.com/gp/product/B00TIA0PMQ).
 
 <p align="left">
 [[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-5.0.jpg|alt=waveshare-5.0]]
