@@ -1,10 +1,6 @@
 ### Overview
 
-| Hardware Resolution | File Name | Zip File Size |
-|:--------------------|:----------|:--------------|
-| 480*320 (default) | [hokusai-headless.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-headless.zip) | 1.78 GB (1,913,815,641 bytes) |
-
-The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+[Here](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) is the description of the Headless Mode.
 
 ### Dsik Image Content
 
