@@ -9,7 +9,7 @@
 ### Disk Image Content
 
 This disk image is based on the Headless Disk Image and has the following additional software and configuration:
-* Screen was rotated (lcd_rotate=2 in /boot/config.txt).
+* Screen was rotated (display_rotate=3 in /boot/config.txt).
 * Rainbow splash disabled (disable_splash=1 in /boot/config.txt)
 * Peppy Player was configured to work with GUI displayed in LCD, Peppy Player splash screen was configured.
 
