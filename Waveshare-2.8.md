@@ -152,7 +152,6 @@ sudo reboot
 Test player functionality.<br />
 Cleanup:
 ```
-rm -rf LCD-show/
-rm .bash_history
+rm -rf LCD-show/ .bash_history
 sudo poweroff
 ```
