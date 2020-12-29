@@ -44,6 +44,10 @@ Set property:
 ```
 screen.size = wide
 ```
+This change will enable the wide type of the VU Meter screensaver:
+<p align="left">
+[[https://raw.githubusercontent.com/project-owner/PeppyMeter.doc/master/images/waveshare-7.9.jpg|alt=wide]]
+</p>
 
 #### Configure the touchscreen
 
