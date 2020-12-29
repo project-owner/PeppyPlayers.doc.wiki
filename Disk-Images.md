@@ -30,3 +30,28 @@ Base Operating System: Raspberry Pi OS (32-bit) Lite 12/02/2020
 | [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [hokusai-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-waveshare.7.9.zip) | 1.69 GB (1,821,524,125 bytes) |
 
 The login is **pi** the password **Hokusai**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+
+### Disk Image File Creation Process
+
+The steps below describe how the disk image files were created. They allow to reduce the file size from 8GB to 1.8GB.
+
+- Prepare MicroSD card (8GB) with player for the particular display. Let's call this card the 'source'. Remove the card from the Raspberry Pi.
+- Prepare another MicroSD card with size 16GB or more. It should be larger size as the image from the first step will be copied to this card. Let's call this card the 'compressor'. Insert the 'compressor' card into the Raspberry Pi.
+- Install the program **pishrink** on the 'compressor' card:
+```
+wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh
+chmod +x pishrink.sh
+sudo mv pishrink.sh /usr/local/bin
+```
+- Connect USB Card Reader to the Raspberry Pi.
+- Insert the 'source' card into the reader.
+- Run the command which will copy the disk image (~8GB) from the 'source' card to the 'compressor' card. The filename (backup.img) can be any filename of your choice.
+```
+sudo dd bs=4M if=/dev/sdc of=backup.img status=progress
+```
+- Shrink/compress the disk image running the following command. This step will reduce the image file size 8GB->3.8GB
+```
+sudo pishrink.sh backup.img
+```
+- Copy the compressed disk image file to your host computer. For example use WinSCP for Windows computer.
+- Compress the disk image file on your host machine using any ZIP program. This will further reduce the file size 3.8GB->1.8GB. This file size should satisfy the Github requirements for the maximum single file size which should not exceed 2GB.
