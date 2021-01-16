@@ -12,7 +12,7 @@ cd Peppy
 git fetch
 git checkout origin/master -- util/fileutil.py
 ```
-reboot
+* reboot
 ```
 sudo reboot
 ```
