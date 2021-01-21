@@ -13,7 +13,11 @@ This disk image is based on the Headless Disk Image and has the following additi
 * libts-bin library for touchscreen calibration.
 * Peppy Player was configured to work with GUI displayed in Waveshare LCD, Peppy Player splash screen was configured.
 
-Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have Rev2.0 display you can install this image for model B and then install Rev2.0 driver by following the instructions in the chapter **Method 1. Driver installation** [on this page](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_%28B%29). Then either comment out or remove three last lines in file **/etc/rc.local** starting from the line **fbcp &**. After that in the same file add the line which will start the player:
+Waveshare has several models of the 3.5" display. The provided disk image works for the model B. If you have Rev2.0 display you can install this image for model B and then install Rev2.0 driver by following the instructions in the chapter **Method 1. Driver installation** [on this page](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_%28B%29). Then either comment out or remove the following line in file **/etc/rc.local**:
+```
+fbcp &
+``` 
+After that in the same file add the line which will start the player:
 ```
 su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
 ```
