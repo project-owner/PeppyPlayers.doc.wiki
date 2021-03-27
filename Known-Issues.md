@@ -34,5 +34,13 @@ to:
 output_device = "hw:Headphones"
 ```
 
+#### Discogs issue
+
+The [Discogs](https://www.discogs.com/) web-site changed the policy for HTTP requests. Now all requests should have User-Agent parameter in the HTTP request header. That caused the problem in the player as by default it doesn't send that information. As a result no album art will be displayed for Radio and CD modes. The issue will be fixed in the next release. To fix it right now the [following line in the file /home/pi/Peppy/util/imageutil.py](https://github.com/project-owner/Peppy/blob/30e0e545b57f90e4ed00cf361b35b7434542dc75/util/imageutil.py#L835)
+should be changed to:
+```
+def load_image_from_url(self, url, header=True):
+```
+
 
 
