@@ -322,3 +322,21 @@ And surprisingly, this box has a great sound, and can be significantly louder th
 I am very pleased.
 Maybe I'll rebuild the box "beautifully" one day, with no visible screws.
 If the hardware stores ever open again.
+
+### RetroPeppy by Christian (Germany)
+
+The project by Christian was a gift for his father. The modern 7.9" touchscreen is a nice touch to the vintage radio.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/c1.jpg|alt=c1]]
+</p>
+
+The project consists of the following components:
+
+- Raspberry Pi 3
+- Waveshare 7.9 display
+- HiFiBerry Amp 2
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/c2.jpg|alt=c2]]
+</p>
