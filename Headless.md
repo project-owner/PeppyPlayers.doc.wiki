@@ -427,7 +427,7 @@ sudo nano /boot/config.txt
 ```
 Comment out the property:
 ```
-#dtoverlay=lirc-rpi,gpio_in_pin=23
+#dtoverlay=gpio-ir,gpio_pin=23
 ```
 Power off
 ```
