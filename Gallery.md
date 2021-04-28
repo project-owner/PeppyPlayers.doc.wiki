@@ -340,3 +340,33 @@ The project consists of the following components:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/c2.jpg|alt=c2]]
 </p>
+
+### Bathroom Radio by Flup (Germany)
+
+This is the first project in the gallery which has a 3D printed enclosure. Here is what Flup said about his project:
+
+> In this project I tried to keep the whole thing as simple as possible and did not use a lot of "electronic stuff". I also used a standard USB plug-in power supply, because it fits so well into the socket.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/fl1.jpg|alt=fl1]]
+</p>
+
+Here is the list of the main hardware components used in the project:
+
+- Raspberry Pi Zero W
+- Waveshare 3.5 (B) Rev 2.0
+- LOGILINK PA0217 USB charger 5 V, 2.1 A
+- USB-A to Micro-USB cable
+- Miniature push button T113A RT
+- Visaton ceiling speakers DI-8
+- Hitiland Dual Bluetooth digital amplifier TPA3118
+
+3D printed enclosure includes the following parts:
+- Display frame and holders (black)
+- Radio and power supply housing parts (white)
+- Power supply socket adapter (gray)
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/fl2.jpg|alt=fl2]]
+</p>
+
