@@ -172,7 +172,11 @@ Edit the configuration file:
 ```
 sudo nano /boot/cmdline.txt
 ```
-Add parameter
+Change parameter
+```
+fbcon=map:10
+```
+to
 ```
 fbcon=map:2
 ```
