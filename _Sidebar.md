@@ -13,5 +13,6 @@
     * [Waveshare 5.0"](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0)
     * [Official 7.0](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0)
     * [Waveshare 7.9"](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9)
+* [Release Notes](https://github.com/project-owner/PeppyPlayers.doc/wiki/Release-Notes)
 * [Known Issues](https://github.com/project-owner/PeppyPlayers.doc/wiki/Known-Issues)
 * [Wish List](https://github.com/project-owner/PeppyPlayers.doc/wiki/Wish-List)
