@@ -43,6 +43,10 @@ Set parameters:
 ```
 headless = False
 ```
+Copy changed file to the **defaults**:
+```
+cp Peppy/config.txt Peppy/defaults/
+```
 
 #### Configure the touchscreen functionality
 
