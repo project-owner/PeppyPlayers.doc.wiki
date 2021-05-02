@@ -32,6 +32,8 @@ This disk image has the following software and configuration:
 * **raspotify**, required to support streaming via Spotify Connect.
 * **sqlite3** - command line tool for SQLite database.
 * **rpi-backlight** - this library allows to control DSI Display Backlight.
+* **pyudev** - the library for handling USB disks mounting/unmounting
+* **udisks2** - the library to poweroff USB hard drives
 * The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
@@ -102,6 +104,7 @@ tar xvjf alsa-utils-1.1.8.tar.bz2
 cd alsa-utils-1.1.8
 ./configure --disable-alsaconf --disable-bat --disable-xmlto --with-curses=ncursesw
 make && sudo make install
+cd ..
 wget ftp://ftp.alsa-project.org/pub/lib/alsa-lib-1.1.8.tar.bz2
 tar xvjf alsa-lib-1.1.8.tar.bz2
 cd alsa-lib-1.1.8
@@ -125,6 +128,8 @@ make
 sudo make install
 sudo mv /usr/lib/libasound.so.2.0.0 /usr/lib/arm-linux-gnueabihf/
 speaker-test -t wav
+cd ..
+rm -rf alsa*
 ```
 
 #### User **pi** Configuration
@@ -180,7 +185,7 @@ wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/mpd.
 mv mpd.conf ~/.config/mpd
 ```
 
-#### Imstall **mpv** and **mpv** Python bindings
+#### Install **mpv** and **mpv** Python bindings
 ```
 sudo apt-get install mpv
 sudo apt-get install libmpv1
@@ -212,7 +217,7 @@ name = "Peppy Player"; // name of the client
 enabled = "yes"; // set this to yes to get Shairport Sync to solicit metadata from the source and to pass it on via a pipe
 include_cover_art = "yes";
 cover_art_cache_directory="" // to disable image caching
-output_device = "default"; // the name of the alsa output device. Use "alsamixer" or "aplay" to find out the names of devices, mixers, etc.
+output_device = "hw:Headphones"; // the name of the alsa output device. Use "alsamixer" or "aplay" to find out the names of devices, mixers, etc.
 mixer_control_name = "Headphone"; // the name of the mixer to use to adjust output volume. If not specified, volume in adjusted in software.
 ```
 Stop service:
@@ -292,6 +297,7 @@ wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa
 sudo apt-get install eject
 sudo apt-get install bluealsa
 sudo apt-get install sqlite3
+sudo apt-get install udisks2
 pip3 install tornado
 pip3 install RPi.GPIO
 pip3 install discogs_client
@@ -302,6 +308,7 @@ pip3 install mutagen
 pip3 install pexpect
 pip3 install Pillow
 pip3 install rpi-backlight
+pip3 install pyudev
 ```
 To avoid root user for rpi-backlight:
 ```
@@ -331,6 +338,10 @@ nano Peppy/config.txt
 set property:
 ```
 headless = True
+```
+Copy changed file to the **defaults**:
+```
+cp Peppy/config.txt Peppy/defaults/
 ```
 Edit startup script:
 ```
@@ -392,7 +403,7 @@ wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/lirc
 sudo mv lircrc /etc/lirc
 sudo poweroff
 ```
-Switch power off and connect IR sensor to GPIO2 (+5v), GPIO6 (GND) and GPIO16 (signal). To test run the command and press buttons on the remote control:
+Switch power off and connect IR sensor to GPIO2 (+5v) connector pin #2, GPIO6 (GND) connector pin #14 and GPIO23 (signal) connector pin #16. To test run the command and press buttons on the remote control:
 ```
 sudo mode2 -d /dev/lirc0
 ```
