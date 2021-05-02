@@ -19,6 +19,7 @@ Here are the steps which were used to create the Disk Image for the Waveshare 7.
 
 #### Install the Headless Disk Image
 
+- Connect display using HDMI and USB connectors.
 - Download the [Headless Disk Image](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-headless.zip)
 - Write downloaded disk image to 8GB MicroSD card.
 - Insert a MicroSD card to a Raspberry Pi, power on, login using **putty**.
