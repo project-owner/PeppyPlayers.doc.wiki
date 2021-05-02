@@ -87,7 +87,7 @@ Install touchscreen library and reboot:
 sudo apt-get install libts-bin
 sudo reboot
 ```
-Calibrate the touchscreen:
+Calibrate the touchscreen (can be /dev/fb0):
 ```
 sudo TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/touchscreen ts_calibrate
 ```
