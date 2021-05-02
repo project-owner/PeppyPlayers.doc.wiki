@@ -36,6 +36,10 @@ width = 320
 height = 240
 headless = False
 ```
+Copy changed file to the **defaults**:
+```
+cp Peppy/config.txt Peppy/defaults/
+```
 Edit VU Meter screensaver configuration:
 ```
 nano Peppy/screensaver/peppymeter/config.txt
