@@ -47,6 +47,10 @@ touchscreen = False
 headless = False
 use.display.backlight = True
 ```
+Copy changed file to the **defaults**:
+```
+cp Peppy/config.txt Peppy/defaults/
+```
 Edit VU Meter screensaver configuration:
 ```
 nano Peppy/screensaver/peppymeter/config.txt
