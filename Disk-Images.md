@@ -23,13 +23,13 @@ The login is **pi** the password **Hiroshige**. It's highly recommended to chang
 
 | Display | File Name | Zip File Size |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [hiroshige-headless.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-headless.zip) | 1.75 GB (1,883,846,927 bytes) |
-| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [hiroshige-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.2.8.zip) | 1.74 GB (1,877,852,098 bytes) |
-| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [hiroshige-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.3.5.zip) | 1.74 GB (1,877,508,436 bytes) |
-| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [hiroshige-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-adafruit.3.5.zip) | 1.80 GB (1,937,971,255 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [hiroshige-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.5.0.zip) | 1.78 GB (1,914,729,804 bytes) |
-| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [hiroshige-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-official.7.0.zip) | 1.73 GB (1,866,512,442 bytes) |
-| [Waveshare 7.9" HDMI LCD *](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [hiroshige-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.7.9.zip) | 1.74 GB (1,869,563,891 bytes) |
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [hiroshige-headless.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-headless.zip) | 1.70 GB (1,831,187,024 bytes) |
+| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [hiroshige-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.2.8.zip) | 1.74 GB (1,876,695,805 bytes) |
+| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [hiroshige-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.3.5.zip) | 1.74 GB (1,875,565,642 bytes) |
+| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [hiroshige-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-adafruit.3.5.zip) | 1.80 GB (1,936,568,678 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [hiroshige-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.5.0.zip) | 1.78 GB (1,913,293,811 bytes) |
+| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [hiroshige-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-official.7.0.zip) | 1.73 GB (1,864,944,043 bytes) |
+| [Waveshare 7.9" HDMI LCD *](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [hiroshige-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.7.9.zip) | 1.74 GB (1,869,069,172 bytes) |
 
 *For Raspberry Pi 4 the following line should be commented out in the file **/boot/config.txt**:
 ```
