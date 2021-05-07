@@ -1,3 +1,7 @@
+### Hiroshige Edition
+
+The slow reaction to the touch events was reported. There is no workaround yet.
+
 ### Hokusai Edition
 
 #### File Sorting Issue
