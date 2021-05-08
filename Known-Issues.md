@@ -1,8 +1,5 @@
 ### Hiroshige Edition
 
-All issues mentioned below have been fixed in the source files on GitHub and in disk images. The fix was done on 05/07/2021 10:00PM PST.
-You need to fix the files only if you downloaded either source files or disk image before this date.
-
 ### The touchscreen doesn't react properly.
 
 To fix the issue follow these steps:
