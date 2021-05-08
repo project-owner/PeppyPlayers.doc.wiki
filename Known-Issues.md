@@ -1,6 +1,42 @@
 ### Hiroshige Edition
 
-The slow reaction to the touch events was reported. There is no workaround yet.
+### The touchscreen doesn't react properly.
+
+To fix the issue follow these steps:
+* Login to Pi
+* Go to the Peppy folder
+```
+cd Peppy
+```
+* run the following commands which will get the fixed file from the Github:
+```
+git fetch
+git checkout origin/master -- event/dispatcher.py
+```
+* reboot
+```
+sudo reboot
+```
+
+### VU Meter Screensaver redrawing issues
+
+To fix the issue follow these steps:
+* Login to Pi
+* Go to the Peppy folder
+```
+cd Peppy
+```
+* run the following commands which will get the fixed file from the Github:
+```
+git fetch
+git checkout origin/master -- screensaver/peppymeter/vumeter.py
+```
+* reboot
+```
+sudo reboot
+```
+
+
 
 ### Hokusai Edition
 
