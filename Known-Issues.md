@@ -1,5 +1,7 @@
 ### Hiroshige Edition
 
+According to Yahoo after June 1st 2021 the Yahoo Weather API will be unavailable. As the Peppy Player is using that API for the Weather Screensaver it will be unavailable too. I'm trying to find a free replacement.
+
 All issues mentioned below have been fixed on GitHub (source files + disk images). The fix was done on 05/07/2021 10:55 PM PST.
 You need to change the files only if you downloaded either source files or disk images before this date.
 
