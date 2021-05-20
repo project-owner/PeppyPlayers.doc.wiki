@@ -1,11 +1,29 @@
-### Hiroshige Edition
+## Hiroshige Edition
 
 According to Yahoo after June 1st 2021 the Yahoo Weather API will be unavailable. As the Peppy Player is using that API for the Weather Screensaver it will be unavailable too. I'm trying to find a free replacement.
+
+### The issue with volume level (fixed in code only).
+
+To fix the issue follow these steps:
+* Login to Pi
+* Go to the Peppy folder
+```
+cd Peppy
+```
+* run the following commands which will get the fixed file from the Github:
+```
+git fetch
+git checkout origin/master -- ui/player/radioplayer.py
+```
+* reboot
+```
+sudo reboot
+```
 
 All issues mentioned below have been fixed on GitHub (source files + disk images). The fix was done on 05/07/2021 10:55 PM PST.
 You need to change the files only if you downloaded either source files or disk images before this date.
 
-### The touchscreen doesn't react properly.
+### The touchscreen doesn't react properly (fixed in code & disk images).
 
 To fix the issue follow these steps:
 * Login to Pi
@@ -23,7 +41,7 @@ git checkout origin/master -- event/dispatcher.py
 sudo reboot
 ```
 
-### VU Meter Screensaver redrawing issues
+### VU Meter Screensaver redrawing issues (fixed in code & disk images)
 
 To fix the issue follow these steps:
 * Login to Pi
@@ -41,9 +59,7 @@ git checkout origin/master -- screensaver/peppymeter/vumeter.py
 sudo reboot
 ```
 
-
-
-### Hokusai Edition
+## Hokusai Edition
 
 All issues mentioned below have been fixed in the Hiroshige Edition.
 
