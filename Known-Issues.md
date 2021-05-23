@@ -17,7 +17,7 @@ cd Peppy
 git fetch
 git checkout origin/master -- peppy.py
 git checkout origin/master -- player/client/baseplayer.py
-git checkout origin/master -- player/client/vlcplayer.py
+git checkout origin/master -- player/client/vlcclient.py
 ```
 * reboot
 ```
