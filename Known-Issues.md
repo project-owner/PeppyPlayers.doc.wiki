@@ -2,9 +2,9 @@
 
 According to Yahoo after June 1st 2021 the Yahoo Weather API will be unavailable. As the Peppy Player is using that API for the Weather Screensaver it will be unavailable too. I'll replace that Yahoo API by the OpenWeather API and make a new release soon.
 
-### The issue with 'amixer' volume control type (fixed in code only) 05/22/2021
+### The issue with volume control (fixed in code only) 05/22/2021
 
-The initial volume level is very low.
+Issue: the initial volume level is very low, volume changes in all modes don't affect the radio mode.
 
 To fix the issue follow these steps:
 * Login to Pi
@@ -18,25 +18,6 @@ git fetch
 git checkout origin/master -- peppy.py
 git checkout origin/master -- player/client/baseplayer.py
 git checkout origin/master -- player/client/vlcclient.py
-```
-* reboot
-```
-sudo reboot
-```
-
-### The issue with volume level (fixed in code only).
-
-Volume changes in all modes didn't affect the radio mode.
-
-To fix the issue follow these steps:
-* Login to Pi
-* Go to the Peppy folder
-```
-cd Peppy
-```
-* run the following commands which will get the fixed file from the Github:
-```
-git fetch
 git checkout origin/master -- ui/player/radioplayer.py
 ```
 * reboot
