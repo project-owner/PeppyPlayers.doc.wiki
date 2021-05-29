@@ -76,13 +76,6 @@ sudo systemctl enable splash
 sudo systemctl start splash
 ```
 
-#### Configure Audio
-Run command:
-```
-alsamixer
-```
-and set value 20 using arrow keys.
-
 #### Configure **peppyalsa** plugin
 
 Switch to the peppyalsa plugin and test audio:
