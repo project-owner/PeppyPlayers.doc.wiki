@@ -102,11 +102,6 @@ After display driver installation the system switches to HDMI audio. To switch b
 sudo raspi-config
 ```
 Select System Options/Audio/Headphones.<br />
-Run command:
-```
-alsamixer
-```
-and set value 20 using arrow keys.
 
 #### Configure **peppyalsa** plugin
 
