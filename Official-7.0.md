@@ -82,15 +82,9 @@ Edit the service file:
 ```
 nano splash.service
 ```
-Change the properties from:
+change the line to:
 ```
-/dev/fb1
-splash.png
-```
-to
-```
-/dev/fb0
-splash-800.png
+ExecStart=/usr/bin/fbi -d /dev/fb0 --noverbose -a /home/pi/Peppy/splash/splash-800.png
 ```
 Start service:
 ```
@@ -98,13 +92,6 @@ sudo mv splash.service /etc/systemd/system
 sudo systemctl enable splash
 sudo systemctl start splash
 ```
-
-#### Configure Audio
-Run command:
-```
-alsamixer
-```
-and set value 20 using arrow keys.
 
 #### Configure **peppyalsa** plugin
 
