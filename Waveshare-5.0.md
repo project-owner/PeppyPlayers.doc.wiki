@@ -101,7 +101,7 @@ wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/spla
 Edit the service file:
 ```
 nano splash.service
-
+```
 change the line to:
 ```
 ExecStart=/usr/bin/fbi -d /dev/fb0 --noverbose -a /home/pi/Peppy/splash/splash-800.png
