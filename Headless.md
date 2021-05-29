@@ -19,7 +19,6 @@ This disk image has the following software and configuration:
 * Library **bluealsa**, required for configuring Bluetooth devices as ALSA devices.
 * Library **pynanosvg**, required for displaying SVG vector images.
 * Library **libasound2-plugin-equal**, required for Equalizer functionality.
-* Library **oath2**, required for signing HTTP requests for Yahoo!Weather web service.
 * Library **feedparser**, required for parsing podcasts feeds.
 * Library **pexpect**, required for connecting Bluetooth devices.
 * Library **Pillow**, required for image manipulations.
@@ -34,6 +33,7 @@ This disk image has the following software and configuration:
 * **rpi-backlight** - this library allows to control DSI Display Backlight.
 * **pyudev** - the library for handling USB disks mounting/unmounting
 * **udisks2** - the library to poweroff USB hard drives
+* **pyown**, Python binding for the OpenWeather API, required for the Weather Screensaver.
 * The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
@@ -302,13 +302,13 @@ pip3 install tornado
 pip3 install RPi.GPIO
 pip3 install discogs_client
 pip3 install pynanosvg
-pip3 install oauth2
 pip3 install feedparser
 pip3 install mutagen
 pip3 install pexpect
 pip3 install Pillow
 pip3 install rpi-backlight
 pip3 install pyudev
+pip3 install pyowm
 ```
 To avoid root user for rpi-backlight:
 ```
