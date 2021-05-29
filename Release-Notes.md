@@ -1,3 +1,19 @@
+## Monet Edition 2021.05.29
+
+New features:
+
+- Replaced Yahoo Weather API by OpenWeather API.
+- Added new language support for Dutch. That includes labels, radio stations and audiobooks.
+
+Bug Fixes:
+
+- Fixed amixer volume control issue.
+- Fixed the issue with initial podcast image.
+- The issue related to the Spotify Connect mode was fixed.
+- Fixed the hardware volume control issue.
+- The issue in the Playlist Editor was fixed.
+- Fixed the Configuration Web UI issue with overlapping components.
+
 ## Hiroshige Edition 2021.05.02
 
 New features:
