@@ -101,16 +101,10 @@ wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/spla
 Edit the service file:
 ```
 nano splash.service
+
+change the line to:
 ```
-Change the properties from:
-```
-/dev/fb1
-splash.png
-```
-to
-```
-/dev/fb0
-splash-800.png
+ExecStart=/usr/bin/fbi -d /dev/fb0 --noverbose -a /home/pi/Peppy/splash/splash-800.png
 ```
 Start service:
 ```
@@ -125,11 +119,6 @@ After display driver installation the system switches to HDMI audio. To switch b
 sudo raspi-config
 ```
 Select System Options/Audio/Headphones.<br />
-Run command:
-```
-alsamixer
-```
-and set value 20 using arrow keys.
 
 #### Configure **peppyalsa** plugin
 
