@@ -103,6 +103,6 @@ sudo reboot
 Test player functionality.<br />
 Cleanup:
 ```
-rm -rf adafruit-pitft.sh .bash_history
+rm -rf adafruit-pitft.sh .bash_history .wget-hsts
 sudo poweroff
 ```
