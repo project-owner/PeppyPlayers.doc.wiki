@@ -161,6 +161,6 @@ sudo reboot
 Test player functionality.<br />
 Cleanup:
 ```
-rm -rf LCD-show/ .bash_history
+rm -rf LCD-show/ .bash_history .wget-hsts
 sudo poweroff
 ```
