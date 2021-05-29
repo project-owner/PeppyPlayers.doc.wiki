@@ -1,3 +1,7 @@
+## Monet Edition
+
+All issues mentioned below have been fixed in the Monet Edition.
+
 ## Hiroshige Edition
 
 According to Yahoo after June 1st 2021 the Yahoo Weather API will be unavailable. As the Peppy Player is using that API for the Weather Screensaver it will be unavailable too. I'll replace that Yahoo API by the OpenWeather API and make a new release soon.
