@@ -69,7 +69,7 @@ hdmi_timings=400 0 100 10 140 1280 10 20 20 2 0 0 0 60 0 43000000 3
 display_rotate=3
 disable_splash=1
 ```
-For Raspberry Pi 4 comment out the line:
+Comment out the line (required for Raspberry Pi 4, works with Pi 3 too):
 ```
 #dtoverlay=vc4-fkms-v3d
 ```
