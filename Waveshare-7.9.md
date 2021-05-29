@@ -102,6 +102,17 @@ sudo TSLIB_FBDEVICE=/dev/fb0 TSLIB_TSDEVICE=/dev/input/event0 ts_calibrate
 ```
 sudo apt-get install fbi
 wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/splash.service
+```
+Edit the service file:
+```
+nano splash.service
+```
+change the line to:
+```
+ExecStart=/usr/bin/fbi -d /dev/fb0 --noverbose -a /home/pi/Peppy/splash/splash-1280.png
+```
+Start service:
+```
 sudo mv splash.service /etc/systemd/system
 sudo systemctl enable splash
 sudo systemctl start splash
