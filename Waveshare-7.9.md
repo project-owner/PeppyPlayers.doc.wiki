@@ -124,11 +124,6 @@ To switch from HDMI to the on-board audio run:
 sudo raspi-config
 ```
 Select System Options/Audio/Headphones.<br />
-Run command:
-```
-alsamixer
-```
-and set value 20 using arrow keys.
 
 #### Configure **peppyalsa** plugin
 
