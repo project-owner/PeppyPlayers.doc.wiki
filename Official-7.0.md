@@ -120,6 +120,6 @@ sudo reboot
 Test player functionality.<br />
 Cleanup:
 ```
-rm .wget_hsts .bash_history
+rm .wget-hsts .bash_history
 sudo poweroff
 ```
