@@ -90,7 +90,7 @@ change the line to:
 ```
 ExecStart=/usr/bin/fbi -d /dev/fb1 --noverbose -a /home/pi/Peppy/splash/splash-320.png
 ```
-Configure splash service
+Start splash service
 ```
 sudo mv splash.service /etc/systemd/system
 sudo systemctl enable splash
@@ -103,11 +103,6 @@ After display driver installation the system switches to HDMI audio. To switch b
 sudo raspi-config
 ```
 Select System Options/Audio/Headphones.<br />
-Run command:
-```
-alsamixer
-```
-and set value 20 using arrow keys.
 
 #### Configure **peppyalsa** plugin
 
