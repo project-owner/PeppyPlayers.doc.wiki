@@ -14,29 +14,22 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Hiroshige Edition Disk Images (latest release 2021.05.02)
-Base Operating System: Raspberry Pi OS (32-bit) Lite 03/04/2021
+### Monet Edition Disk Images (latest release 2021.05.29)
+Base Operating System: Raspberry Pi OS (32-bit) Lite 05/07/2021
 
 **IMPORTANT** The latest OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
-The login is **pi** the password **Hiroshige**. It's highly recommended to change the password after the first login using **raspi-config** utility.
-
-Last Updated: 05/07/2021 10:55 PM PST
+The login is **pi** the password **Monet**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 | Display | File Name | Zip File Size |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [hiroshige-headless.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-headless.zip) | 1.70 GB (1,830,894,436 bytes) |
-| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [hiroshige-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.2.8.zip) | 1.74 GB (1,876,299,328 bytes) |
-| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [hiroshige-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.3.5.zip) | 1.74 GB (1,875,082,220 bytes) |
-| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [hiroshige-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-adafruit.3.5.zip) | 1.80 GB (1,935,308,542 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [hiroshige-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.5.0.zip) | 1.78 GB (1,912,550,592 bytes) |
-| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [hiroshige-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-official.7.0.zip) | 1.73 GB (1,863,878,846 bytes) |
-| [Waveshare 7.9" HDMI LCD *](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [hiroshige-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.02/hiroshige-waveshare.7.9.zip) | 1.73 GB (1,867,802,235 bytes) |
-
-*For Raspberry Pi 4 the following line should be commented out in the file **/boot/config.txt**:
-```
-#dtoverlay=vc4-fkms-v3d
-```
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [monet-headless.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-headless.zip) | 1.77 GB (1,911,405,893 bytes) |
+| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [monet-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-waveshare.2.8.zip) | 1.81 GB (1,949,258,578 bytes) |
+| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [monet-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-waveshare.3.5.zip) | 1.81 GB (1,954,340,899 bytes) |
+| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [monet-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-adafruit.3.5.zip) | 1.86 GB (2,001,239,103 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [monet-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-waveshare.5.0.zip) | 1.85 GB (1,990,838,305 bytes) |
+| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [monet-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-official.7.0.zip) | 1.81 GB (1,949,891,655 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [monet-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-waveshare.7.9.zip) | 1.80 GB (1,940,135,070 bytes) |
 
 ### Disk Image File Creation Process
 
