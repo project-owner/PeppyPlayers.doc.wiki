@@ -1,5 +1,12 @@
 ## Monet Edition
 
+Some browsers show the blank page for the Colors Editor. Run the following commands to fix the issue:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- web/client/config
+```
+
 All issues mentioned below have been fixed in the Monet Edition.
 
 ## Hiroshige Edition
