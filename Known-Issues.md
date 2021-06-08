@@ -1,5 +1,12 @@
 ## Monet Edition
 
+There was a bug in saving edited radio playlists from the Web UI. To get the fix run the following commands:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- util/util.py
+```
+
 Some browsers show the blank page for the Colors Editor. Run the following commands to fix the issue:
 ```
 cd Peppy
