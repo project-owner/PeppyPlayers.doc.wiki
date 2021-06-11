@@ -1,5 +1,19 @@
 ## Monet Edition
 
+### Issues in the Collection mode after restart.
+To fix the issues run the following commands:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- peppy.py
+git checkout origin/master -- ui/navigator/collectionbrowser.py
+git checkout origin/master -- ui/navigator/topic.py
+git checkout origin/master -- ui/navigator/topicdetail.py
+git checkout origin/master -- ui/screen/topic.py
+git checkout origin/master -- ui/screen/topicdetail.py
+```
+
+### Saving radio playlists from the Web UI.
 There was a bug in saving edited radio playlists from the Web UI. To get the fix run the following commands:
 ```
 cd Peppy
@@ -7,6 +21,7 @@ git fetch
 git checkout origin/master -- util/util.py
 ```
 
+### Colors Editor. Web UI
 Some browsers show the blank page for the Colors Editor. Run the following commands to fix the issue:
 ```
 cd Peppy
