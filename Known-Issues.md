@@ -12,6 +12,7 @@ git checkout origin/master -- ui/navigator/topicdetail.py
 git checkout origin/master -- ui/screen/topic.py
 git checkout origin/master -- ui/screen/topicdetail.py
 git checkout origin/master -- ui/menu/menu.py
+git checkout origin/master -- event/dispatcher.py
 ```
 
 ### Saving radio playlists from the Web UI.
