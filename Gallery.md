@@ -370,3 +370,27 @@ Here is the list of the main hardware components used in the project:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/fl2.jpg|alt=fl2]]
 </p>
 
+### nanoPeppy by Amala (Indonesia)
+
+I'm glad to add to the Gallery the smallest portable Peppy player which was created so far. Here are Amala's comments about the project:
+
+> For some time I’ve been looking for a way to make a DIY Pi-based DAP, and PeppyPlayer is everything I need and more. It has an easy-to-use UI, works with GPIO buttons, and is relatively not too taxing on the Pi Zero compared to other solutions. I guess the fact that a boombox project can be adapted to make a DAP says a lot about PeppyPlayer’s rich features and flexibility.
+
+> I’ll replace the Velcro strip with a rubber band for that real portable DAP stack feel. Since this is a portable player project I also modified screensaverdispatcher.py to turn off the backlight pin (BCM 24) of the LCD whenever the screensaver kicks in to save battery life.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/a1.jpg|alt=a1]]
+</p>
+
+The components are:
+- Raspberry Pi Zero WH.
+- Waveshare 1.3 inch LCD HAT, https://www.waveshare.com/wiki/1.3inch_LCD_HAT. The screen has a ST7789V controller. Amala modified this driver https://github.com/darrenliew96/gamepi20_drivers to work with it. I changed the init code to suit my HAT, the resolution to 240 x 240, and the rotation to 0.
+- Power to the Pi Zero is from a small 5V/1A power bank. Integrating a battery inside the case will just make it even bulkier and more of a brick than it currently is.
+- LG Hi-Fi Plus USB DAC connected to a pair of earphones/IEM.
+- 1.3 inch LCD 3D printed case from PiSugar: https://github.com/PiSugar/pisugar-case-pihat-cap.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/a2.jpg|alt=a2]]
+</p>
+
+
