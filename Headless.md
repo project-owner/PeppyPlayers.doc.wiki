@@ -70,6 +70,7 @@ Select and configure the following options (can be different location/wording):<
 - System Options / Boot/Auto Login / Console Autologin
 - System Options / Network at Boot
 - Advanced Options/ Expand Filesystem
+- Interface Options/I2C Enable/Yes
 <br />reboot
 
 #### On-board Audio Configuration
@@ -298,6 +299,7 @@ sudo apt-get install eject
 sudo apt-get install bluealsa
 sudo apt-get install sqlite3
 sudo apt-get install udisks2
+sudo apt install python3-smbus
 pip3 install tornado
 pip3 install RPi.GPIO
 pip3 install discogs_client
