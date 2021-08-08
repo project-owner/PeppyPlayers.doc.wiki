@@ -14,22 +14,22 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Monet Edition Disk Images (latest release 2021.05.29)
+### Renoir Edition Disk Images (latest release 2021.08.07)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 05/07/2021
 
 **IMPORTANT** The latest OS needs explicit Country parameter in the Wi-Fi configuration file for Raspberry Pi 3B+ model. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
-The login is **pi** the password **Monet**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **Renoir**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 | Display | File Name | Zip File Size |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [monet-headless.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-headless.zip) | 1.77 GB (1,911,405,893 bytes) |
-| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [monet-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-waveshare.2.8.zip) | 1.81 GB (1,949,258,578 bytes) |
-| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [monet-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-waveshare.3.5.zip) | 1.81 GB (1,954,340,899 bytes) |
-| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [monet-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-adafruit.3.5.zip) | 1.86 GB (2,001,239,103 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [monet-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-waveshare.5.0.zip) | 1.85 GB (1,990,838,305 bytes) |
-| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [monet-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-official.7.0.zip) | 1.81 GB (1,949,891,655 bytes) |
-| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [monet-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2021.05.29/monet-waveshare.7.9.zip) | 1.80 GB (1,940,135,070 bytes) |
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [renoir-headless.zip](https://github.com/project-owner/Peppy/releases/download/2021.08.07/renoir-headless.zip) | 1.88 GB (2,020,071,397 bytes) |
+| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [renoir-waveshare.2.8.zip](https://github.com/project-owner/Peppy/releases/download/2021.08.07/renoir-waveshare.2.8.zip) | 1.86 GB (1,999,751,143 bytes) |
+| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [renoir-waveshare.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.08.07/renoir-waveshare.3.5.zip) | 1.86 GB (1,999,169,928 bytes) |
+| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [renoir-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2021.08.07/renoir-adafruit.3.5.zip) | 1.91 GB (2,060,798,350 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [renoir-waveshare.5.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.08.07/renoir-waveshare.5.0.zip) | 1.91 GB (2,059,338,419 bytes) |
+| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [renoir-official.7.0.zip](https://github.com/project-owner/Peppy/releases/download/2021.08.07/renoir-official.7.0.zip) | 1.87 GB (2,018,391,699 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [renoir-waveshare.7.9.zip](https://github.com/project-owner/Peppy/releases/download/2021.08.07/renoir-waveshare.7.9.zip) | 1.84 GB (1,986,585,405 bytes) |
 
 ### Disk Image File Creation Process
 
