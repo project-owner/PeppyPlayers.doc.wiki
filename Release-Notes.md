@@ -1,3 +1,17 @@
+## Renoir Edition 2021.08.07
+
+New features:
+
+- Implemented NAS Manager which allows to add/configure NAS using the Web Configuration UI.
+- Implemented the Image Viewer for observing images in multiple formats: gif, jpg, png, tif, tga.
+- Added Switch screen/functionality which leverages the I2C bus and allows to switch on/off any connected devices.
+- The VU Meter screensaver now can work as HTTP signal source and target.
+- Added support for user-defined scripts which will be activated on player start/stop, screensaver start/stop and timer start/stop
+- Volume can be changes from any screen now.
+- Made several changes to improve the File Browser performance.
+- Added new language support for Czech.
+- Fixed all known bugs. 
+
 ## Monet Edition 2021.05.29
 
 New features:
