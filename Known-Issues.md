@@ -1,3 +1,9 @@
+## Renoir Edition
+
+### Image Viewer Issues.
+
+Moving images using a touchscreen doesn't work properly. There is no fix yet.
+
 ## Monet Edition
 
 ### Issues in the Collection mode after restart.
