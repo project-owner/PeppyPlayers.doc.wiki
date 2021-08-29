@@ -393,4 +393,25 @@ The components are:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/a2.jpg|alt=a2]]
 </p>
 
+### Kano Peppy Player by Fred (USA)
+
+This is the first project in the gallery which is using large 10" touchscreen. Fred repurposed a Kano Touch Computer Kit into a Peppy player. The audio output from the 3.5mm audio jack was connected to an old Apple speaker system. The kit included the following main components:
+- 10.1" touchscreen
+- Custom model of the Raspberry Pi 3 with the 10/100 Ethernet port removed
+- Power supply with 3000mAh battery, power switch
+- Plastic case
+- Required cables
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/fred-1.jpg|alt=fred-1]]
+</p>
+
+According to Fred:
+
+> The only changes to the directions for modifying the headless image were screen size and creating the rules file. The screen resolution is 800 x 480. I am using the slide show screensaver so it becomes a picture frame for family pictures.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/fred-2.jpg|alt=fred-2]]
+</p>
+
 
