@@ -1,3 +1,27 @@
+## Manet Edition 2021.12.18
+
+New features:
+
+- Refactored all player screen classes. There is one player super class now.
+- Simplified the process of adding new languages. Now there is only one place which should be changed.
+- Added new language support for Polish.
+- Added cache flag to the Slideshow Screensaver.
+- Users can provide their own API Key for the Weather Screensaver. That enables quick weather updates.
+- Playback buttons (play/pause, mute, next/previous, volume up/down) can be pressed on any screen now.
+- Updated radio stations.
+
+Bug Fixes:
+
+- Fixed navigation issue in the Image Viewer.
+- Fixed volume control from IR remote control.
+- Fixed Shutdown button.
+- Fixed center alignment.
+- Fixed CD Player issues.
+- Fixed Spectrum Analyzer Screensaver and updated peppyalsa plugin.
+- Fixed Navigation issue (time slider).
+- Fixed album art issue.
+- Fixed Next/Previous buttons.
+
 ## Renoir Edition 2021.08.07
 
 New features:
