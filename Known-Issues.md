@@ -1,8 +1,14 @@
+## Manet Edition
+
+### Stream mode Issue.
+
+The UI hangs after switching to the Stream mode. The issue will be fixed in the next release.
+
 ## Renoir Edition
 
 ### Image Viewer Issues.
 
-Moving images using a touchscreen doesn't work properly. There is no fix yet.
+Moving images using a touchscreen doesn't work properly. The issue was fixed in the Manet Edition.
 
 ## Monet Edition
 
