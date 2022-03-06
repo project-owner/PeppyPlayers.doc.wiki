@@ -414,4 +414,23 @@ According to Fred:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/fred-2.jpg|alt=fred-2]]
 </p>
 
+### Player in Oak Enclosure by Wolfgang (Germany)
 
+Here is a very well-done implementation of the player by Wolfgang. The custom self-made oak enclosure and electrical wiring deserve a very high appraisal. Here are the details of the building process from Wolfgang:
+
+> I got an oak board from a colleague, which I then planed to required thickness. I have made some sketches for the front panel using a CAD program. Then I created the front panel for display and rear panel on my portal milling machine. All wooden parts are glued together and fixed with screws. The whole enclosure was painted with a furniture varnish after hand sanding.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/w1.jpg|alt=w1]]
+</p>
+
+Here are the main hardware components:
+- Raspberry Pi 4B 2GB
+- HiFiBerry Amp 2
+- The Official 7" TFT Touchscreen
+- 12V 100W Power Supply 
+- Rotary Encoders
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/w2.jpg|alt=w2]]
+</p>
