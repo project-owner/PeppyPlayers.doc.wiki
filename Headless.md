@@ -34,6 +34,8 @@ This disk image has the following software and configuration:
 * **pyudev** - the library for handling USB disks mounting/unmounting
 * **udisks2** - the library to poweroff USB hard drives
 * **pyown**, Python binding for the OpenWeather API, required for the Weather Screensaver.
+* **samba, samba-common-bin** - the libraries for the file sharing functionality.
+
 * The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
@@ -226,6 +228,23 @@ Stop service:
 sudo systemctl stop shairport-sync
 sudo systemctl disable shairport-sync
 ```
+Change User and Group from 'shairport-sync' to 'pi' in file /usr/lib/systemd/system/shairport-sync.service:
+```
+[Service]
+ExecStart=/usr/local/bin/shairport-sync
+User=pi
+Group=pi
+```
+Change user from 'shairport-sync' to 'pi' in file /etc/dbus-1/system.d/shairport-sync-dbus.conf:
+```
+<!-- Allow users "root" and "shairport-sync" to own the Shairport Sync service -->
+  <policy user="root">
+    <allow own="org.gnome.ShairportSync"/>
+  </policy>
+  <policy user="pi">
+    <allow own="org.gnome.ShairportSync"/>
+  </policy>
+```
 
 #### Install Spotify Connect **Raspotify**
 
@@ -245,6 +264,41 @@ Stop service:
 ```
 sudo systemctl stop raspotify
 sudo systemctl disable raspotify
+```
+
+#### Install Samba software (required if file sharing will be in use)
+
+```
+sudo apt-get update
+sudo apt-get install samba samba-common-bin
+sudo cp /etc/samba/smb.conf /etc/samba/smb.conf.bak
+sudo systemctl stop smbd
+sudo systemctl disable smbd
+```
+
+#### Install software for Bluetooth Sink functionality (when player works as a Bluetooth speaker)
+
+```
+sudo apt-get install python-dbus
+wget https://gist.githubusercontent.com/mill1000/74c7473ee3b4a5b13f6325e9994ff84c/raw/104a7aab866742d162926cc3082f2757574c1a92/a2dp-agent
+wget https://gist.githubusercontent.com/mill1000/74c7473ee3b4a5b13f6325e9994ff84c/raw/104a7aab866742d162926cc3082f2757574c1a92/bt-agent-a2dp.service
+sudo mv a2dp-agent /usr/local/bin
+sudo mv bt-agent-a2dp.service /etc/systemd/system
+sudo systemctl enable bt-agent-a2dp.service
+sudo systemctl start bt-agent-a2dp.service
+sudo systemctl stop bt-agent-a2dp.service
+```
+Create the file:
+```
+sudo nano /etc/machine-info
+```
+with content:
+```
+PRETTY_HOSTNAME=Peppy Player
+```
+Run the command:
+```
+rfkill unblock bluetooth
 ```
 
 #### Install **Pygame**
