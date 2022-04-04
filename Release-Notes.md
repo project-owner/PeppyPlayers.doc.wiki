@@ -1,3 +1,16 @@
+## Van Gogh Edition 2022.04.03
+
+New features:
+
+- Implemented REST API. It will allow to create alternative GUIs.
+- Added new mode - Bluetooth Sink. The player will work as a Bluetooth speaker in this mode.
+- Introduced Share Folders functionality. The folders on a Raspberry Pi can be shared with computers in the local network.
+
+Bug fixes:
+    
+- Fixed Stream mode issues.
+- Fixed the issues with Equalizer and VU Meter in the AirPlay mode.
+
 ## Manet Edition 2021.12.18
 
 New features:
