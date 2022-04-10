@@ -434,3 +434,19 @@ Here are the main hardware components:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/w2.jpg|alt=w2]]
 </p>
+
+### Nameless Player by John (USA)
+
+Here is what John said about his project:
+> I worked on getting this working on the cutover point between Manet and Van Gogh Editions, so there were challenges. One was dealing with a non-standard screen, but with a lot of help and a little luck, I got everything working right. The other was a Bluetooth situation that wasn't working for me, but again invaluable assistance was provided. With your great project and your invaluable assistance, I now have something that helps keep me sane(-ish) at work. And, as a bonus, my daughter is wanting something like this, and I look forward to building something similar for her - with another Raspberry Pi 4 as the guts, and this project as the brains.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/jn.jpg|alt=jn]]
+</p>
+
+Here are the hardware specs:
+- Raspberry Pi 4, 2 GB
+- Kumantech 3.5" screen
+- Case for Pi and screen
+- ECOXGEAR EcoEdge Bluetooth speaker
+
