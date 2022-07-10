@@ -65,7 +65,7 @@ nano Peppy/screensaver/spectrum/config.txt
 ```
 Set property:
 ```
-screen.size = small
+screen.size = large
 ```
 
 #### Configure the touchscreen
