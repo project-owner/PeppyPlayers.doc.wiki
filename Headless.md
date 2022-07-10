@@ -35,6 +35,8 @@ This disk image has the following software and configuration:
 * **udisks2** - the library to poweroff USB hard drives
 * **pyown**, Python binding for the OpenWeather API, required for the Weather Screensaver.
 * **samba, samba-common-bin** - the libraries for the file sharing functionality.
+* **youtube-dl** - the library for handling YouTube data
+* **pafy** - the library for fetching information from YouTube video metadata
 
 * The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
 * Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
@@ -365,6 +367,8 @@ pip3 install Pillow
 pip3 install rpi-backlight
 pip3 install pyudev
 pip3 install pyowm
+pip3 install youtube-dl==2020.12.2
+pip3 install pafy
 ```
 To avoid root user for rpi-backlight:
 ```
