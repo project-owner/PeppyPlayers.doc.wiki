@@ -47,7 +47,7 @@ nano Peppy/screensaver/spectrum/config.txt
 ```
 Set property:
 ```
-screen.size = small
+screen.size = wide
 ```
 Edit VU Meter screensaver configuration:
 ```
