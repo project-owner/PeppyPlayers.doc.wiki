@@ -48,6 +48,14 @@ Set property:
 ```
 screen.size = small
 ```
+Edit Spectrum Analyzer screensaver configuration:
+```
+nano Peppy/screensaver/spectrum/config.txt
+```
+Set property:
+```
+screen.size = small
+```
 
 #### Configure the touchscreen functionality
 
