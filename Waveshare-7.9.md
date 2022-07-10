@@ -41,6 +41,14 @@ Copy changed file to the **defaults**:
 ```
 cp Peppy/config.txt Peppy/defaults/
 ```
+Edit Spectrum Analyzer screensaver configuration:
+```
+nano Peppy/screensaver/spectrum/config.txt
+```
+Set property:
+```
+screen.size = small
+```
 Edit VU Meter screensaver configuration:
 ```
 nano Peppy/screensaver/peppymeter/config.txt
