@@ -14,24 +14,24 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Van Gogh Edition Disk Images (latest release 2022.04.03)
+### Cezanne Edition Disk Images (latest release 2022.07.09)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 05/07/2021 (Buster)
 
 **IMPORTANT** The latest Raspberry Pi OS needs explicit Country parameter in the Wi-Fi configuration file. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
-The login is **pi** the password **VanGogh**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **Cezanne**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 To keep the file size under 2 GB (GitHub requirement) the compression algorithm/file format was changed to **'xz'**. It provides better compression ratio. The image files can be extracted from these archives using such programs as [**7-Zip** (free, open-source)](https://www.7-zip.org/), **WinRAR** etc.
 
 | Display | File Name | Zip File Size |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [vangogh-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.04.03/vangogh-headless.img.xz) | 1.66 GB (1,782,750,180 bytes) |
-| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [vangogh-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.04.03/vangogh-waveshare.2.8.img.xz) | 1.56 GB (1,678,603,492 bytes) |
-| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [vangogh-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.04.03/vangogh-waveshare.3.5.img.xz) | 1.57 GB (1,692,998,084 bytes) |
-| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [vangogh-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.04.03/vangogh-adafruit.3.5.img.xz) | 1.62 GB (1,750,049,576 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [vangogh-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.04.03/vangogh-waveshare.5.0.img.xz) | 1.58 GB (1,701,935,320 bytes) |
-| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [vangogh-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.04.03/vangogh-official.7.0.img.xz) | 1.56 GB (1,676,532,544 bytes) |
-| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [vangogh-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.04.03/vangogh-waveshare.7.9.img.xz) | 1.54 GB (1,663,245,072 bytes) |
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [cezanne-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-headless.img.xz) | 1.64 GB (1,770,142,684 bytes) |
+| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [cezanne-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.2.8.img.xz) | 1.61 GB (1,737,438,800 bytes) |
+| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [cezanne-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.3.5.img.xz) | 1.64 GB (1,770,361,380 bytes) |
+| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [cezanne-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-adafruit.3.5.img.xz) | 1.69 GB (1,821,228,188 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [cezanne-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.5.0.img.xz) | 1.59 GB (1,710,363,540 bytes) |
+| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [cezanne-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-official.7.0.img.xz) | 1.62 GB (1,749,051,428 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [cezanne-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.7.9.img.xz) | 1.61 GB (1,735,270,792 bytes) |
 
 ### Disk Image File Creation Process
 
