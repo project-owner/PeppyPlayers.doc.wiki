@@ -29,9 +29,9 @@ To keep the file size under 2 GB (GitHub requirement) the compression algorithm/
 | [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [cezanne-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.2.8.img.xz) | 1.61 GB (1,737,447,244 bytes) |
 | [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [cezanne-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.3.5.img.xz) | 1.64 GB (1,769,488,296 bytes) |
 | [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [cezanne-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-adafruit.3.5.img.xz) | 1.68 GB (1,813,872,676 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [cezanne-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.5.0.img.xz) | 1.59 GB (1,709,541,872 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | cezanne-waveshare.5.0.img.xz | 1.59 GB (1,709,541,872 bytes) |
 | [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [cezanne-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-official.7.0.img.xz) | 1.65 GB (1,772,264,792 bytes) |
-| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | cezanne-waveshare.7.9.img.xz | 1.61 GB (1,734,681,388 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [cezanne-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.7.9.img.xz) | 1.60 GB (1,726,672,912 bytes) |
 
 ### Disk Image File Creation Process
 
