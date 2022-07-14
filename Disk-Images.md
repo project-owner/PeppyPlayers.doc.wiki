@@ -26,7 +26,7 @@ To keep the file size under 2 GB (GitHub requirement) the compression algorithm/
 | Display | File Name | Zip File Size |
 |:--------|:----------|:--------------|
 | [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [cezanne-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-headless.img.xz) | 1.65 GB (1,778,691,704 bytes) |
-| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | cezanne-waveshare.2.8.img.xz | 1.61 GB (1,737,447,244 bytes) |
+| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [cezanne-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.2.8.img.xz) | 1.67 GB (1,794,642,972 bytes) |
 | [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [cezanne-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.3.5.img.xz) | 1.64 GB (1,769,488,296 bytes) |
 | [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [cezanne-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-adafruit.3.5.img.xz) | 1.68 GB (1,813,872,676 bytes) |
 | [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [cezanne-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.07.09/cezanne-waveshare.5.0.img.xz) | 1.60 GB (1,718,978,280 bytes) |
