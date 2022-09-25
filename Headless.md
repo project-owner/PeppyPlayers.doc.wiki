@@ -31,15 +31,18 @@ This disk image has the following software and configuration:
 * **raspotify**, required to support streaming via Spotify Connect.
 * **sqlite3** - command line tool for SQLite database.
 * **rpi-backlight** - this library allows to control DSI Display Backlight.
-* **pyudev** - the library for handling USB disks mounting/unmounting
-* **udisks2** - the library to poweroff USB hard drives
+* **pyudev** - the library for handling USB disks mounting/unmounting.
+* **udisks2** - the library to poweroff USB hard drives.
 * **pyown**, Python binding for the OpenWeather API, required for the Weather Screensaver.
 * **samba, samba-common-bin** - the libraries for the file sharing functionality.
-* **youtube-dl** - the library for handling YouTube data
-* **pafy** - the library for fetching information from YouTube video metadata
+* **youtube-dl** - the library for handling YouTube data.
+* **pafy** - the library for fetching information from YouTube video metadata.
+* **psutil** - the library for collecting host computer information (CPU, Memory, Disks etc.).
+* **pyaztro** - the Python binding for the aztro astrology API.
+* **yfinance** - the library for the Yahoo! Finance API.
 
 * The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
-* Peppy Player configured to start during booting process (/etc/rc.local). Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
+* Peppy Player configured to start as a service. Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
 ### Hardware
 
@@ -369,6 +372,10 @@ pip3 install pyudev
 pip3 install pyowm
 pip3 install youtube-dl==2020.12.2
 pip3 install pafy
+pip3 install numpy -U
+pip3 install psutil
+pip3 install yfinance
+pip3 install pyaztro
 ```
 To avoid root user for rpi-backlight:
 ```
@@ -403,13 +410,21 @@ Copy changed file to the **defaults**:
 ```
 cp Peppy/config.txt Peppy/defaults/
 ```
-Edit startup script:
+
+#### Configure player as a service
+
+Get the service file from Github:
 ```
-sudo nano /etc/rc.local
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/peppy.service
 ```
-Add the player startup command before the line **exit 0**:
+Move the service file to the system folder:
 ```
-su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
+sudo mv peppy.service /etc/systemd/system
+```
+Refresh service daemon and enable player as a service:
+```
+systemctl daemon-reload
+systemctl enable peppy.service
 ```
 
 #### Add and disable the poweroff functionality
