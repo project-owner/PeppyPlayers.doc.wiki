@@ -423,8 +423,8 @@ sudo mv peppy.service /etc/systemd/system
 ```
 Refresh service daemon and enable player as a service:
 ```
-systemctl daemon-reload
-systemctl enable peppy.service
+sudo systemctl daemon-reload
+sudo systemctl enable peppy.service
 ```
 
 #### Add and disable the poweroff functionality
