@@ -450,3 +450,17 @@ Here are the hardware specs:
 - Case for Pi and screen
 - ECOXGEAR EcoEdge Bluetooth speaker
 
+### Spectra by Tobias (Germany)
+
+I'm glad to present the new amazing project created by Tobias. Here is the author's description of the project:
+
+> Spectra is my third audio player using Peppy Player. I would call it my masterpiece. It is the first time I used noble wood instead of plywood and a very nice, wide display. IN-13 indicator tubes dating back to the Nixie-era are used to show the audio spectrum of the currently played media. I also customized the VU-meter screensaver to make use of magic eye tubes as level indicator.
+If you like to see Spectra in action, follow this link to YouTube: [Spectra](https://www.youtube.com/watch?v=IFTfLY49xJQ)
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t6.jpg|alt=t6]]
+</p>
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t7.jpg|alt=t7]]
+</p>
