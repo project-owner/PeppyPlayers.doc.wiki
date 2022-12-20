@@ -25,13 +25,13 @@ To keep the file size under 2 GB (GitHub requirement) the compression algorithm/
 
 | Display | File Name | Zip File Size |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [signac-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.18/signac-headless.img.xz) | 1.65 GB (1,776,086,236 bytes) |
-| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [signac-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.18/signac-waveshare.2.8.img.xz) | 1.71 GB (1,847,147,876 bytes) |
-| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [signac-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.18/signac-waveshare.3.5.img.xz) | 1.67 GB (1,803,542,820 bytes) |
-| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [signac-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.18/signac-adafruit.3.5.img.xz) | 1.81 GB (1,949,897,020 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [signac-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.18/signac-waveshare.5.0.img.xz) | 1.71 GB (1,844,592,976 bytes) |
-| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [signac-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.18/signac-official.7.0.img.xz) | 1.71 GB (1,842,229,264 bytes) |
-| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [signac-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.18/signac-waveshare.7.9.img.xz) | 1.66 GB (1,782,706,252 bytes) |
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [signac-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-headless.img.xz) | 1.64 GB (1,772,042,464 bytes) |
+| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [signac-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-waveshare.2.8.img.xz) | 1.70 GB (1,836,255,956 bytes) |
+| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [signac-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-waveshare.3.5.img.xz) | 1.71 GB (1,844,609,776 bytes) |
+| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [signac-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-adafruit.3.5.img.xz) | 1.80 GB (1,942,169,268 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [signac-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-waveshare.5.0.img.xz) | 1.71 GB (1,842,788,400 bytes) |
+| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [signac-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-official.7.0.img.xz) | 1.70 GB (1,834,346,160 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [signac-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-waveshare.7.9.img.xz) | 1.67 GB (1,797,169,264 bytes) |
 
 ### Disk Image File Creation Process
 
