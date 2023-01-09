@@ -1,3 +1,19 @@
+## Signac Edition
+
+### Album art stops refreshing in the Radio mode.
+
+The player fetches album art images from the Discogs web site. Fetching some images fails with timeout messages. After that the player stops refreshing album art images in UI.
+
+The following steps should be executed in order to fix the issue:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- ui/player/radioplayer.py
+git checkout origin/master -- util/imageutil.py
+```
+
+The issue will be fixed in the next release.
+
 ## Manet Edition
 
 ### Stream mode Issue.
