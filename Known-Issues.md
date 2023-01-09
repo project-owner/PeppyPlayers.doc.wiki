@@ -4,7 +4,7 @@
 
 The player fetches album art images from the Discogs web site. Fetching some images fails with timeout messages. After that the player stops refreshing album art images in UI.
 
-The following steps should be executed in order to fix the issue:
+The following commands should be executed in the terminal in order to fix the issue:
 ```
 cd Peppy
 git fetch
