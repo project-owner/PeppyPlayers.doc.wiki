@@ -10,9 +10,8 @@ cd Peppy
 git fetch
 git checkout origin/master -- ui/player/radioplayer.py
 git checkout origin/master -- util/imageutil.py
-sudo reboot
 ```
-
+Reboot using Web UI.
 The issue will be fixed in the next release.
 
 ## Manet Edition
