@@ -89,14 +89,6 @@ Install touchscreen library:
 ```
 sudo apt-get install libts-bin
 ```
-Disable Peppy Player in the startup script:
-```
-sudo nano /etc/rc.local
-```
-Comment out the line:
-```
-su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
-```
 ```
 sudo reboot
 ```
