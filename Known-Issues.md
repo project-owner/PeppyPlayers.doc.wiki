@@ -4,16 +4,19 @@
 
 The player fetches album art images from the Discogs web site. Fetching some images fails with timeout messages. After that the player stops refreshing album art images in UI.
 
-The following commands should be executed in the terminal in order to fix the issue:
+The player doesn't create a correct **mount** command for **nfs** type of NAS.
+
+The following commands should be executed in the terminal in order to fix the above-mentioned issues:
 ```
 cd Peppy
 git fetch
 git checkout origin/master -- ui/player/radioplayer.py
 git checkout origin/master -- util/imageutil.py
+git checkout origin/master -- util/nasmanager.py
 ```
 Reboot using Web UI.
 
-The issue will be fixed in the next release.
+The issues will be fixed for the disk images in the next release.
 
 ## Manet Edition
 
