@@ -4,6 +4,8 @@
 
 The player fetches album art images from the Discogs web site. Fetching some images fails with timeout messages. After that the player stops refreshing album art images in UI.
 
+### Issue mounting NAS of NFS type.
+
 The player doesn't create a correct **mount** command for **nfs** type of NAS.
 
 The following commands should be executed in the terminal in order to fix the above-mentioned issues:
