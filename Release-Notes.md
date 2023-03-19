@@ -1,3 +1,35 @@
+## Marc Edition 2023.03.19
+
+New features:
+
+- Added a Jukebox functionality.
+- Refactored configuration of the GPIO buttons. Implemented GPIO Menu buttons.
+- Implemented the Radio Info screen.
+- Fixed the Stock screensaver.
+- Implemented different layouts for List and Icon views.
+- Implemented navigation through menus using numeric keyboard/GPIO buttons.
+
+Bug fixes:
+
+- Volume value issue in the slider 
+- Player startup with Lyrics screensaver
+- Album art in radio mode
+- Screensaver title in small resolutions
+- Radio Favorites images issue
+- Slideshow screensaver with user-defined folder in the random screensaver
+- Playback of cross-platform collections
+- Gradient mode of the Horoscope icon
+- Mounting NAS of NFS type
+- Czech labels
+- Permanent HTTP output for VU Meter screensaver
+- Current enabled mode in the Home menu
+- Lag in multiple VU Meter types running concurrently
+- Background images issue
+- YA Stream in the Home menu when player is offline
+- Spectrum screensaver refresh issue
+- Icons for Italian and Spanish radio stations
+- CD player issues
+
 ## Van Gogh Edition 2022.04.03
 
 New features:
