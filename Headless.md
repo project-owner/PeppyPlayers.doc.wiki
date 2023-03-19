@@ -39,7 +39,8 @@ This disk image has the following software and configuration:
 * **pafy** - the library for fetching information from YouTube video metadata.
 * **psutil** - the library for collecting host computer information (CPU, Memory, Disks etc.).
 * **pyaztro** - the Python binding for the aztro astrology API.
-* **yfinance** - the library for the Yahoo! Finance API.
+* **yahooquery** - the library for the Yahoo! Finance API.
+* **python3-serial** - the library for devices connected through serial interface.
 
 * The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
 * Peppy Player configured to start as a service. Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
@@ -359,6 +360,7 @@ sudo apt-get install bluealsa
 sudo apt-get install sqlite3
 sudo apt-get install udisks2
 sudo apt install python3-smbus
+sudo apt-get install python3-serial
 pip3 install tornado
 pip3 install RPi.GPIO
 pip3 install discogs_client
@@ -374,7 +376,7 @@ pip3 install youtube-dl==2020.12.2
 pip3 install pafy
 pip3 install numpy -U
 pip3 install psutil
-pip3 install yfinance
+pip3 install yahooquery
 pip3 install pyaztro
 ```
 To avoid root user for rpi-backlight:
