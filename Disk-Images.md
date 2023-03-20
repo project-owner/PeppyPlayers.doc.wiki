@@ -14,24 +14,24 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Signac Edition Disk Images (latest release 2022.12.18)
+### Marc Edition Disk Images (latest release 2023.03.19)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 05/07/2021 (Buster)
 
 **IMPORTANT** The latest Raspberry Pi OS needs explicit Country parameter in the Wi-Fi configuration file. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
-The login is **pi** the password **Signac**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **Marc**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 To keep the file size under 2 GB (GitHub requirement) the compression algorithm/file format was changed to **'xz'**. It provides better compression ratio. The image files can be extracted from these archives using such programs as [**7-Zip** (free, open-source)](https://www.7-zip.org/), **WinRAR** etc.
 
 | Display | File Name | Zip File Size |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [signac-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-headless.img.xz) | 1.64 GB (1,772,042,464 bytes) |
-| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [signac-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-waveshare.2.8.img.xz) | 1.70 GB (1,836,255,956 bytes) |
-| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [signac-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-waveshare.3.5.img.xz) | 1.71 GB (1,844,609,776 bytes) |
-| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [signac-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-adafruit.3.5.img.xz) | 1.80 GB (1,942,169,268 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [signac-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-waveshare.5.0.img.xz) | 1.71 GB (1,842,788,400 bytes) |
-| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [signac-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-official.7.0.img.xz) | 1.70 GB (1,834,346,160 bytes) |
-| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [signac-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2022.12.20/signac-waveshare.7.9.img.xz) | 1.67 GB (1,797,169,264 bytes) |
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [marc-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.03.19/marc-headless.img.xz) | 1.64 GB (1,768,849,960 bytes) |
+| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [marc-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.03.19/marc-waveshare.2.8.img.xz) | 1.71 GB (1,841,079,300 bytes) |
+| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [marc-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.03.19/marc-waveshare.3.5.img.xz) | 1.78 GB (1,919,242,764 bytes) |
+| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [marc-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.03.19/marc-adafruit.3.5.img.xz) | 1.78 GB (1,918,480,876 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [marc-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.03.19/marc-waveshare.5.0.img.xz) | 1.71 GB (1,845,169,708 bytes) |
+| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [marc-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.03.19/marc-official.7.0.img.xz) | 1.71 GB (1,838,796,744 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [marc-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.03.19/marc-waveshare.7.9.img.xz) | 1.66 GB (1,785,048,612 bytes) |
 
 ### Disk Image File Creation Process
 
