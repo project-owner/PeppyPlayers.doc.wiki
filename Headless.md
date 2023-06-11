@@ -38,9 +38,12 @@ This disk image has the following software and configuration:
 * **youtube-dl** - the library for handling YouTube data.
 * **pafy** - the library for fetching information from YouTube video metadata.
 * **psutil** - the library for collecting host computer information (CPU, Memory, Disks etc.).
-* **pyaztro** - the Python binding for the aztro astrology API.
 * **yahooquery** - the library for the Yahoo! Finance API.
 * **python3-serial** - the library for devices connected through serial interface.
+* **sounddevice** - the dependency library for Vosk.
+* **vosk** - the voice assistant library.
+* **beautifulsoup4** - the library for parsing HTML pages (required for the Horoscope screensaver).
+* **internetarchive** - the official API library for the Internet Archive.
 
 * The patched version of the ALSA library **libasound.so.2.0.0** was built and installed. The patch allows to enable VU Meter screensavers.
 * Peppy Player configured to start as a service. Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
@@ -377,7 +380,10 @@ pip3 install pafy
 pip3 install numpy -U
 pip3 install psutil
 pip3 install yahooquery
-pip3 install pyaztro
+pip3 install vosk sounddevice
+pip3 install beautifulsoup4
+pip3 install -U requests
+pip3 install internetarchive
 ```
 To avoid root user for rpi-backlight:
 ```
