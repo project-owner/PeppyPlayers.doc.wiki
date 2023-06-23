@@ -55,7 +55,7 @@ nano Peppy/screensaver/peppymeter/config.txt
 ```
 Set property:
 ```
-screen.size = wide
+meter.size = wide
 ```
 This change will enable the wide type of the VU Meter screensaver:
 <p align="left">
