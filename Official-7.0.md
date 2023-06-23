@@ -57,7 +57,7 @@ nano Peppy/screensaver/peppymeter/config.txt
 ```
 Set property:
 ```
-screen.size = large
+meter.size = large
 ```
 Edit Spectrum Analyzer screensaver configuration:
 ```
