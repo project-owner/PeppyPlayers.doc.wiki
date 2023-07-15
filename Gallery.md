@@ -464,3 +464,20 @@ If you like to see Spectra in action, follow this link to YouTube: [Spectra](htt
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/t7.jpg|alt=t7]]
 </p>
+
+### Portable Player by Dee (USA)
+
+Here is another interesting project from Dee. This time he created a portable player by converting a regular Bluetooth speaker into a smart Wi-Fi player. The Raspberry Pi Zero board was incorporated into a Bluetooth speaker.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d3-1.jpg|alt=d3-1]]
+</p>
+
+Here are Dee's comments about the project:
+> I decided I wanted a portable Peppy Player so I looked around and found an IKEA 8-inch ENEBY Bluetooth speaker that looked suitable and sounded great.  When I took it apart I was pleased to find that a pi Zero W would just fit inside the case and that I could wire an Adafruit MPM3610 into the ENEBY power bus to get 5V at enough amperage to run the pi from line voltage or its battery.  I added a power switch for the pi and an LED that flashes along with the pi’s activity.  I’m pleased with the result. Thank you for continuing to improve this most useful program.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d3-2.jpg|alt=d3-2]]
+</p>
+
+
