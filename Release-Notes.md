@@ -1,3 +1,28 @@
+## Kandinsky Edition 2023.09.24
+
+New features:
+
+- Refactored the keyboard editor - added a cursor functionality.
+- Implemented a File Playlist Editor in the Web UI.
+- Added new VU Meter Screensaver types.
+- Implemented VU Meter screensaver in the Web UI.
+- It's possible now to hide/show different Player screen elements.
+- Improved performance of the image viewer (zoom in, zoom out and pan actions).
+- Added mpd dictionary update functionality.
+- Refactored condiguration files.
+- Added 'append' property for the file logging.
+- Created Screens configuration in the Web UI.
+- Added 'Playlists' icon to the File Navigator.
+- 'Clock' screensaver can be used in the Timer now.
+
+Bug fixes:
+
+- Fixed YA Streams issue.
+- Fixed the Stock screensaver.
+- Fixed Archive search index issue.
+- Fixed shutdown problem with connected USB disks.
+- Fixed I2C interrupt definition issue.
+
 ## Marc Edition 2023.03.19
 
 New features:
