@@ -14,24 +14,24 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Klimt Edition Disk Images (latest release 2023.06.11)
+### Kandinsky Edition Disk Images (latest release 2023.09.24)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 05/07/2021 (Buster)
 
 **IMPORTANT** The latest Raspberry Pi OS needs explicit Country parameter in the Wi-Fi configuration file. Without this parameter the Wi-Fi will not work. Please follow the instructions described on the [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi) wiki page to make it working.
 
-The login is **pi** the password **Klimt**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **Kandinsky**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 To keep the file size under 2 GB (GitHub requirement) the compression algorithm/file format was changed to **'xz'**. It provides better compression ratio. The image files can be extracted from these archives using such programs as [**7-Zip** (free, open-source)](https://www.7-zip.org/), **WinRAR** etc.
 
 | Display | File Name | File Size |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [klimt-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/klimt-headless.img.xz) | 1.72 GB (1,856,793,676 bytes) |
-| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [klimt-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/klimt-waveshare.2.8.img.xz) | 1.89 GB (2,032,775,540 bytes) |
-| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [klimt-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/klimt-waveshare.3.5.img.xz) | 1.84 GB (1,985,983,684 bytes) |
-| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [klimt-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/klimt-adafruit.3.5.img.xz) | 1.79 GB (1,928,532,728 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [klimt-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/klimt-waveshare.5.0.img.xz) | 1.74 GB (1,877,329,180 bytes) |
-| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [klimt-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/klimt-official.7.0.img.xz) | 1.78 GB (1,917,020,940 bytes) |
-| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [klimt-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/klimt-waveshare.7.9.img.xz) | 1.58 GB (1,699,897,100 bytes) |
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless) | [kandinsky-headless.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/kandinsky-headless.img.xz) | 1.73 GB (1,860,341,640 bytes) |
+| [Waveshare 2.8" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-2.8) | [kandinsky-waveshare.2.8.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/kandinsky-waveshare.2.8.img.xz) | 1.88 GB (2,025,215,184 bytes) |
+| [Waveshare 3.5" LCD (B)](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-(B)) | [kandinsky-waveshare.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/kandinsky-waveshare.3.5.img.xz) | 1.88 GB (2,026,144,020 bytes) |
+| [Adafruit 3.5" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Adafruit-3.5) | [kandinsky-adafruit.3.5.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/kandinsky-adafruit.3.5.img.xz) | 1.79 GB (1,932,466,720 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0) | [kandinsky-waveshare.5.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/kandinsky-waveshare.5.0.img.xz) | 1.78 GB (1,919,998,020 bytes) |
+| [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [kandinsky-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/kandinsky-official.7.0.img.xz) | 1.79 GB (1,924,533,836 bytes) |
+| [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [kandinsky-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.06.11/kandinsky-waveshare.7.9.img.xz) | 1.57 GB (1,694,601,924 bytes) |
 
 ### Disk Image File Creation Process
 
