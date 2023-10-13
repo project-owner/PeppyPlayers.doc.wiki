@@ -399,6 +399,7 @@ Create folders:
 mkdir /home/pi/music
 mkdir /home/pi/podcasts
 mkdir /home/pi/collection
+mkdir /home/pi/playlists
 ```
 
 #### **Peppy Player** Installation/Configuration
