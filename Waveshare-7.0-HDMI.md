@@ -1,191 +1,68 @@
 ### Overview
 
-[Here](https://www.waveshare.com/wiki/5inch_HDMI_LCD) is the display description on the Waveshare web site. The display is available on [Amazon](https://www.amazon.com/gp/product/B00TIA0PMQ).
+[Here](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/7inch-hdmi-lcd-c.htm) is the display description on the Waveshare web site. The display is available on [Amazon](https://www.amazon.com/dp/B083V7WK15).
 
 <p align="left">
-[[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-5.0.jpg|alt=waveshare-5.0]]
+[[https://raw.githubusercontent.com/project-owner/PeppyPlayers.doc/master/images/waveshare-7.0-hdmi.jpg|alt=waveshare-7.0-hdmi]]
 </p>
 
-### Disk Image Content
-
-This disk image is based on the Headless Disk Image and has the following additional software and configuration:
-* Waveshare 5.0" LCD driver was installed and configured.
-* libts-bin library for touchscreen calibration.
-* Peppy Player was configured to work with GUI displayed in Waveshare LCD, Peppy Player splash screen was configured.
-
-Waveshare has several [versions of 5" display](https://www.waveshare.com/wiki/Main_Page#Raspberry_Pi). Despite the statement on their web site that all displays shipped after 2016 should have firmware version 2.1 I received display with firmware version 1.1. In this case driver installation is required. If you have display with firmware version 2.1 then more likely the touchscreen functionality will not be available with this disk image. Unfortunately it's not so easy to define the firmware version number for the particular display. The only way is to ask seller or switch the display on.
+This disk image is based on the Waveshare 5.0" HDMI disk image.
 
 ### Installation and Configuration
 
-Here are the steps which were used to create the Disk Image for the Waveshare 5.0" touchscreen.
+Here are the steps to create the Disk Image for the Waveshare 7.0" HDMI touchscreen.
 
-#### Install the Headless Disk Image
+#### Install the Waveshare 5.0" HDMI Disk Image
 
-- Connect display to the GPIO connector.
-- Download the [Headless Disk Image](https://github.com/project-owner/Peppy/releases/download/2020.12.25/hokusai-headless.zip)
+- Connect a display to the HDMI and USB connectors.
+- Download the [Waveshare 5.0" HDMI Disk Image](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images)
 - Write downloaded disk image to 8GB MicroSD card.
 - Insert a MicroSD card to a Raspberry Pi, power on, login using **putty**.
 
 #### Configure Peppy Player for display
 
-Edit the player configuration file
-```
-nano Peppy/config.txt
-```
+Edit the player configuration file: nano Peppy/configuration/config.txt
+
 Set parameters:
 ```
-width = 800
-height = 480
-hdmi = True
-headless = False
+width = 1024
+height = 600
 ```
 Copy changed file to the **defaults**:
 ```
-cp Peppy/config.txt Peppy/defaults/
-```
-Edit VU Meter screensaver configuration:
-```
-nano Peppy/screensaver/peppymeter/config.txt
-```
-Set property:
-```
-meter.size = large
-```
-Edit Spectrum Analyzer screensaver configuration:
-```
-nano Peppy/screensaver/spectrum/config.txt
-```
-Set property:
-```
-screen.size = large
+cp Peppy/configuration/config.txt Peppy/configuration/defaults/
 ```
 
-#### Configure the touchscreen functionality
+#### Configure HDMI display
 
-Edit the system configuration file:
+Edit a system configuration file: sudo nano /boot/firmware/cmdline.txt
+
+Add the display configuration at the beginning of the line:
 ```
-sudo nano /boot/config.txt
+video=HDMI-A-1:1024x600@60
 ```
-Set the parameters:
+Comment out the line in the system configuration file: sudo nano /boot/firmware/config.txt
 ```
-max_usb_current=1
-hdmi_group=2
-hdmi_mode=87
-hdmi_cvt 800 480 60 6 0 0 0
-hdmi_drive=1
-disable_splash=1
-```
-Install the display driver:
-```
-git clone https://github.com/waveshare/LCD-show.git
-cd LCD-show/
-./LCD5-show
-```
-The Pi will be rebooted during installation.<br />
-Create the rules file:
-```
-sudo nano /etc/udev/rules.d/95-ads7846.rules
-```
-with content:
-```
-SUBSYSTEM=="input", KERNEL=="event[0-9]*", ATTRS{name}=="ADS7846 Touchscreen", SYMLINK+="input/touchscreen"
-```
-Install touchscreen library and reboot:
-```
-sudo apt-get install libts-bin
-sudo reboot
-```
-Calibrate the touchscreen (can be /dev/fb0):
-```
-sudo TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/touchscreen ts_calibrate
+#dtoverlay=ads7846,cs=1,penirq=25,penirq_pull=2,speed=50000,keep_vref_on=0,swapxy=0,pmax=255,xohms=150,xmin=200,xmax=3900,ymin=200,ymax=3900
 ```
 
-#### Install the **Splash Screen**
+#### Configure the **Splash Screen**
 
+Edit the service file: sudo nano /etc/systemd/system/splash.service
+
+Change the line to:
 ```
-sudo apt-get install fbi
-wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/splash.service
+ExecStart=fbi -d /dev/fb0 --noverbose /home/pi/Peppy/splash/splash-1024.png
 ```
-Edit the service file:
+Start splash service
 ```
-nano splash.service
-```
-change the line to:
-```
-ExecStart=/usr/bin/fbi -d /dev/fb0 --noverbose -a /home/pi/Peppy/splash/splash-800.png
-```
-Start service:
-```
-sudo mv splash.service /etc/systemd/system
-sudo systemctl enable splash
+sudo systemctl daemon-reload
 sudo systemctl start splash
 ```
 
-#### Configure Audio
-After display driver installation the system switches to HDMI audio. To switch back to the on-board audio run:
+#### Cleanup
 ```
-sudo raspi-config
-```
-Select System Options/Audio/Headphones.<br />
-
-#### Configure **peppyalsa** plugin
-
-Change the audio card number from 0 (HDMI) to 1 (Headphones):
-```
-nano .asoundrc-equal-peppyalsa
-```
-Change the properties:
-```
-type hw card 0
-...
-slave.pcm "plughw:0,0"
-```
-to
-```
-type hw card 1
-...
-slave.pcm "plughw:1,0"
-```
-Switch to edited file and test audio:
-```
-cp .asoundrc-equal-peppyalsa .asoundrc
-speaker-test -t wav
-```
-
-#### Restore the player startup (removed after display driver installation)
-
-Edit the startup script:
-```
-sudo nano /etc/rc.local
-```
-Add the player startup command before the line **exit 0**:
-```
-su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
-```
-
-#### Remove console messages during booting
-
-Edit the configuration file:
-```
-sudo nano /boot/cmdline.txt
-```
-Change parameter
-```
-fbcon=map:10
-```
-to
-```
-fbcon=map:2
-```
-
-#### Reboot / Test / Cleanup
-
-```
-sudo reboot
-```
-Test player functionality.<br />
-Cleanup:
-```
-sudo rm -rf LCD-show/ .bash_history .wget-hsts
-sudo poweroff
+rm .wget-hsts .bash_history
+touch .bash_history
+history -c
 ```
