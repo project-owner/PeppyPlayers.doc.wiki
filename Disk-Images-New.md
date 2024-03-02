@@ -1,6 +1,6 @@
 Disk images simplify Peppy player installation and configuration processes. That can save a lot of time especially for people who are not so familiar with Linux or don't want to learn all the details involved into the configuration process. All software components of the Peppy Player can be also installed and configured manually by following [the steps for the Headless Disk Image creation](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New).
 
-The latest disk images exceed a maximum allowed size for a single file (2GB) on GitHub. Therefore all disk image files have been divided into two files. To get a disk image both files should be downloaded. To extract a disk image use such programs as [**7-Zip** (free, open-source)](https://www.7-zip.org/), **WinRAR** etc. Then [write an extracted disk image to your SD card](https://elinux.org/RPi_Easy_SD_Card_Setup). Minimum SD card size is 8GB. Insert SD card with image into your Raspberry Pi and you are ready to go. The initial startup process usually takes longer than the regular one. Please be patient.
+The latest disk images exceed a maximum allowed size for a single file (2GB) on GitHub. Therefore all disk image files have been divided into two files. To get a disk image both files should be downloaded. To extract a disk image use such programs as [**7-Zip** (free, open-source)](https://www.7-zip.org/), **WinRAR** etc. Then write an extracted disk image to your SD card. Minimum SD card size is 8GB. Insert SD card with image into your Raspberry Pi and you are ready to go. The initial startup process usually takes longer than the regular one. Please be patient.
 
 The disk images for the previous releases can be found [here](https://github.com/project-owner/Peppy/releases). The username for each release is **pi** and the password is the name of the edition e.g. **Turner**.
 
@@ -17,11 +17,11 @@ Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk
 Base Operating System: Raspberry Pi OS (32-bit) Lite 12/11/2023 (Bookworm)
 
 The upgrade to the new versions of the OS (Bookworm) and other software (e.g. Python 3.11, Pygame 2) caused many changes in the player's code. As a result of these changes the following functionality is not available in the player anymore:
-* Support for CD players was dropped as Pygame 2 dropped it.
+* Support for CD players was dropped as SDL 2/Pygame 2 dropped it.
 * The disk images for SPI displays are not available anymore as it was impossible to make the latest OS and Pygame 2 working with those displays.
 * Sliding actions are not available for touchscreens (e.g. adjusting volume). The touch actions should be used instead.
 
-If you still need any of these functionalities you can continue using the old disk images (Kandinsky Edition). Although the new player functionality (e.g. Radio Browser) is unavailable there.
+I hope that eventually all these issues will be resolved. If you still need any of these functionalities you can continue using the old disk images (Kandinsky Edition). Although the new player functionality (e.g. Radio Browser) is unavailable there.
 
 | Display | Image File Name | Disk Image Parts |
 |:--------|:----------|:--------------|
