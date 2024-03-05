@@ -1,3 +1,14 @@
+## Malevich Edition
+
+### Radio Browser favorites doesn't work
+
+A long press for saving station in favorites doesn't work. To fix the problem:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- ui/button/button.py
+```
+
 ## Signac Edition
 
 ### Album art stops refreshing in the Radio mode.
