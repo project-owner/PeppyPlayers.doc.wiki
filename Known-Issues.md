@@ -9,6 +9,16 @@ git fetch
 git checkout origin/master -- ui/button/button.py
 ```
 
+### Radio Browser for Czech and Dutch doesn't work
+
+To fix the problem:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- languages/Czech/labels.properties
+git checkout origin/master -- languages/Dutch/labels.properties
+```
+
 ## Signac Edition
 
 ### Album art stops refreshing in the Radio mode.
