@@ -26,6 +26,7 @@ To fix the problem:
 cd Peppy
 git fetch
 git checkout origin/master -- util/volumecontrol.py
+git checkout origin/master -- player/vlcclient.py
 ```
 
 ## Signac Edition
