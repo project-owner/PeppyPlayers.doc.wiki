@@ -19,6 +19,15 @@ git checkout origin/master -- languages/Czech/labels.properties
 git checkout origin/master -- languages/Dutch/labels.properties
 ```
 
+### Jumping volume level while switching modes
+
+To fix the problem:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- util/volumecontrol.py
+```
+
 ## Signac Edition
 
 ### Album art stops refreshing in the Radio mode.
