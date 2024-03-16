@@ -29,6 +29,15 @@ git checkout origin/master -- util/volumecontrol.py
 git checkout origin/master -- player/vlcclient.py
 ```
 
+### OTF fonts are not supported in the Web Configuration
+
+To fix the problem:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- util/util.py
+```
+
 ## Signac Edition
 
 ### Album art stops refreshing in the Radio mode.
