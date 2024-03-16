@@ -7,6 +7,7 @@ A long press for saving station in favorites doesn't work. To fix the problem:
 cd Peppy
 git fetch
 git checkout origin/master -- ui/button/button.py
+git checkout origin/master -- util/util.py
 ```
 
 ### Radio Browser for Czech and Dutch doesn't work
