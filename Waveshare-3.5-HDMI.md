@@ -103,6 +103,9 @@ sudo systemctl start splash
 ```
 
 #### Cleanup
+
+```
 rm -rf .wget-hsts .bash_history
 touch .bash_history
 history -c
+```
