@@ -8,6 +8,7 @@ cd Peppy
 git fetch
 git checkout origin/master -- ui/button/button.py
 git checkout origin/master -- util/util.py
+git checkout origin/master -- ui/player/radiobrowserplayer.py
 ```
 
 ### Radio Browser for Czech and Dutch doesn't work
