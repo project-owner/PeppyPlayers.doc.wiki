@@ -40,6 +40,18 @@ git fetch
 git checkout origin/master -- util/util.py
 ```
 
+### Random screensaver issue
+
+To fix the problem:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- screensaver/peppymeter/peppymeter.py
+git checkout origin/master -- screensaver/random/random.py
+git checkout origin/master -- screensaver/screensaverdispatcher.py
+git checkout origin/master -- screensaver/pexels/pexels.py
+```
+
 ## Signac Edition
 
 ### Album art stops refreshing in the Radio mode.
