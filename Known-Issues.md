@@ -1,51 +1,25 @@
 ## Malevich Edition
 
-### Radio Browser favorites doesn't work
+The following issues have been found in the Malevich Edition
 
-A long press for saving station in favorites doesn't work. To fix the problem:
+- Radio Browser favorites doesn't work. A long press for saving station in favorites doesn't work
+- Radio Browser for Czech and Dutch doesn't work
+- Jumping volume level while switching modes
+- OTF fonts are not supported in the Web Configuration
+- Random screensaver issue
+
+The following commands should be executed in order to fix these issues:
+
 ```
 cd Peppy
 git fetch
 git checkout origin/master -- ui/button/button.py
 git checkout origin/master -- util/util.py
 git checkout origin/master -- ui/player/radiobrowserplayer.py
-```
-
-### Radio Browser for Czech and Dutch doesn't work
-
-To fix the problem:
-```
-cd Peppy
-git fetch
 git checkout origin/master -- languages/Czech/labels.properties
 git checkout origin/master -- languages/Dutch/labels.properties
-```
-
-### Jumping volume level while switching modes
-
-To fix the problem:
-```
-cd Peppy
-git fetch
 git checkout origin/master -- util/volumecontrol.py
 git checkout origin/master -- player/vlcclient.py
-```
-
-### OTF fonts are not supported in the Web Configuration
-
-To fix the problem:
-```
-cd Peppy
-git fetch
-git checkout origin/master -- util/util.py
-```
-
-### Random screensaver issue
-
-To fix the problem:
-```
-cd Peppy
-git fetch
 git checkout origin/master -- screensaver/peppymeter/peppymeter.py
 git checkout origin/master -- screensaver/random/random.py
 git checkout origin/master -- screensaver/screensaverdispatcher.py
