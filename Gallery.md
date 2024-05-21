@@ -480,4 +480,19 @@ Here are Dee's comments about the project:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d3-2.jpg|alt=d3-2]]
 </p>
 
+### Modern Futuristic Radio by HappyFly (Germany)
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/mfr.jpg|alt=mfr]]
+</p>
+
+Here is the futuristic radio placed in the awesome 3D printed enclosure. The project consists of the following elements:
+- Raspberry Pi 3
+- Display RPG LCD 3.5 (A)
+- PC speakers
+- Volume control with illuminated knob
+- Power supply
+- 3D printed enclosure designed in Tinkercad
+
+
 
