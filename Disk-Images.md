@@ -13,7 +13,7 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Malevich Edition Disk Images (latest release 2024.02.25)
+### Picasso Edition Disk Images (latest release 2024.06.01)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 12/11/2023 (Bookworm)
 
 The upgrade to the new versions of the OS (Bookworm) and other software (e.g. Python 3.11, Pygame 2) caused many changes in the player's code. As a result of these changes the following functionality is not available in the player anymore:
@@ -25,12 +25,12 @@ I hope that eventually all these issues will be resolved. If you still need any 
 
 | Display | Image File Name | Disk Image Parts |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New) | malevich-headless.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.02.25/malevich-headless.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.02.25/malevich-headless.img.xz.002)|
-| [Waveshare 3.5" HDMI](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-HDMI) | malevich-waveshare.3.5.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.02.25/malevich-waveshare.3.5.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.02.25/malevich-waveshare.3.5.hdmi.img.xz.002)|
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0-New) | malevich-waveshare.5.0.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.02.25/malevich-waveshare.5.0.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.02.25/malevich-waveshare.5.0.hdmi.img.xz.002) |
-| [Waveshare 7.0" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.0-HDMI) | malevich-waveshare.7.0.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.02.25/malevich-waveshare.7.0.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.02.25/malevich-waveshare.7.0.hdmi.img.xz.002)|
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New) | picasso-headless.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-headless.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-headless.img.xz.002)|
+| [Waveshare 3.5" HDMI](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-HDMI) | picasso-waveshare.3.5.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.3.5.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.3.5.hdmi.img.xz.002)|
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0-New) | picasso-waveshare.5.0.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.5.0.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.5.0.hdmi.img.xz.002) |
+| [Waveshare 7.0" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.0-HDMI) | picasso-waveshare.7.0.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.7.0.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.7.0.hdmi.img.xz.002)|
 
-The login is **pi** the password **Malevich**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **Picasso**. It's highly recommended to change the password after the first login using **raspi-config** utility.
 
 ### Kandinsky Edition Disk Images (previous release 2023.09.24)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 05/07/2021 (Buster)
