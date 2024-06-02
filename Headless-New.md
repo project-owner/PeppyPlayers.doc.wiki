@@ -39,6 +39,8 @@ This disk image has the following software and configuration:
 * **vosk** - the voice assistant library.
 * **beautifulsoup4** - the library for parsing HTML pages (required for the Horoscope screensaver).
 * **internetarchive** - the official API library for the Internet Archive.
+* **deezer-python** - the library to access the API of the online streaming service Deezer for the Catalog mode.
+* **minim** - the library to access the API of the online streaming services Qobuz, Spotify and iTunes for the Catalog mode.
 
 * Peppy Player configured to start as a service. Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
 
@@ -332,6 +334,11 @@ pip3 install pafy --break-system-packages
 pip3 install yahooquery --break-system-packages
 pip3 install vosk sounddevice --break-system-packages
 pip3 install rpi-backlight --break-system-packages
+pip3 install deezer-python --break-system-packages
+
+git clone https://github.com/bbye98/minim.git
+cd minim
+pip3 install -e .
 ```
 To avoid root user for rpi-backlight:
 ```
