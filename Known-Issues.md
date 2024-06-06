@@ -1,3 +1,14 @@
+## Picasso Edition
+
+Use the following commands to fix the issue related to the saving radio station images from the Configuration Web UI for languages other than English:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- util/util.py
+git checkout origin/master -- web/server/handlers/uploadhandler.py
+git checkout origin/master -- web/server/webserver.py
+```
+
 ## Malevich Edition
 
 The following issues have been found in the Malevich Edition
