@@ -13,26 +13,27 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Picasso Edition Disk Images (latest release 2024.06.01)
-Base Operating System: Raspberry Pi OS (32-bit) Lite 12/11/2023 (Bookworm)
+### Miro Edition Disk Images (latest release 2024.07.06)
+Base Operating System: Raspberry Pi OS (32-bit) Lite 07/04/2024 (Bookworm)
 
 The upgrade to the new versions of the OS (Bookworm) and other software (e.g. Python 3.11, Pygame 2) caused many changes in the player's code. As a result of these changes the following functionality is not available in the player anymore:
 * Support for CD players was dropped as SDL 2/Pygame 2 dropped it.
 * The disk images for SPI displays are not available anymore as it was impossible to make the latest OS and Pygame 2 working with those displays.
 * Sliding actions are not available for touchscreens (e.g. adjusting volume). The touch actions should be used instead.
 
-I hope that eventually all these issues will be resolved. If you still need any of these functionalities you can continue using the old disk images (Kandinsky Edition). Although the new player functionality (e.g. Radio Browser) is unavailable there.
+I hope that eventually all these issues will be resolved. If you still need any of these functionalities you can continue using the old disk images (Kandinsky Edition). Although the new player functionality (e.g. Radio Browser, Catalog etc.) is unavailable there.
 
 | Display | Image File Name | Disk Image Parts |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New) | picasso-headless.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-headless.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-headless.img.xz.002)|
-| [Waveshare 3.5" HDMI](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-HDMI) | picasso-waveshare.3.5.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.3.5.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.3.5.hdmi.img.xz.002)|
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0-New) | picasso-waveshare.5.0.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.5.0.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.5.0.hdmi.img.xz.002) |
-| [Waveshare 7.0" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.0-HDMI) | picasso-waveshare.7.0.hdmi.img | [part1](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.7.0.hdmi.img.xz.001) [part2](https://github.com/project-owner/Peppy/releases/download/2024.06.01/picasso-waveshare.7.0.hdmi.img.xz.002)|
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New) | [miro-headless.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-headless.img.xz) | 1.54 GB (1,662,467,848 bytes) |
+| [Waveshare 3.5" HDMI](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-HDMI) | [miro-waveshare.3.5.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.3.5.hdmi.img.xz) | 1.58 GB (1,704,084,004 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0-New) | [miro-waveshare.5.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.5.0.hdmi.img.xz) | 1.60 GB (1,722,110,144 bytes) |
+| [Waveshare 7.0" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.0-HDMI) | [miro-waveshare.7.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.7.0.hdmi.img.xz) | 1.62 GB (1,747,970,132 bytes) |
+| [Official 7.0" Touchscreen<br>**WARNING!**<br>The screen is not rotated like in the previous disk images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0-New) | [miro-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-official.7.0.img.xz) | 1.61 GB (1,729,948,224 bytes) |
 
-The login is **pi** the password **Picasso**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **miro**. It's highly recommended to change the password after the first login using the **raspi-config** utility.
 
-### Kandinsky Edition Disk Images (previous release 2023.09.24)
+### Kandinsky Edition Disk Images (release 2023.09.24)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 05/07/2021 (Buster)
 
 These old disk images have been listed here for those who still need functionality (e.g. CD player, SPI display) which is not available in the new images anymore.
@@ -47,7 +48,7 @@ These old disk images have been listed here for those who still need functionali
 | [Official 7.0" Touchscreen](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0) | [kandinsky-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.09.24/kandinsky-official.7.0.img.xz) | 1.79 GB (1,923,918,232 bytes) |
 | [Waveshare 7.9" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.9) | [kandinsky-waveshare.7.9.img.xz](https://github.com/project-owner/Peppy/releases/download/2023.09.24/kandinsky-waveshare.7.9.img.xz) | 1.57 GB (1,694,601,924 bytes) |
 
-The login is **pi** the password **Kandinsky**. It's highly recommended to change the password after the first login using **raspi-config** utility.
+The login is **pi** the password **Kandinsky**. It's highly recommended to change the password after the first login using the **raspi-config** utility.
 
 ### Disk Image File Creation Process
 
@@ -67,9 +68,9 @@ sudo mv pishrink.sh /usr/local/bin
 ```
 sudo dd bs=4M if=/dev/sdc of=backup.img status=progress
 ```
-- Shrink/compress the disk image running the following command. This step will reduce the image file size 8GB->6.7GB
+- Shrink/compress the disk image running the following command. This step will reduce the image file size 8GB->5GB
 ```
 sudo pishrink.sh backup.img
 ```
 - Copy the compressed disk image file to your host computer. For example use WinSCP for Windows computer.
-- Compress the disk image file on your host machine using any ZIP program. This will further reduce the file size 6.7GB->2.4GB.
+- Compress the disk image file on your host machine using any ZIP program. This will further reduce the file size 5GB->1.7GB.
