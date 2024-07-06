@@ -6,7 +6,7 @@
 
 This disk image has the following software and configuration:
 * Raspbian Lite OS (release date depends on player release)
-* pip3 Python3 package management utility.
+* **pip** Python package management utility.
 * **Pygame** library, required for UI.
 * RPi.GPIO library, required for Rotary Encoders, python3-serial for serial interface, python3-smbus for I2C interface.
 * Tornado Web Server (required for Web UI). Web Server enabled by default.
@@ -16,24 +16,21 @@ This disk image has the following software and configuration:
 * Library **libasound2-plugin-equal**, required for Equalizer functionality.
 * Library **feedparser**, required for parsing podcasts feeds.
 * Library **pexpect**, required for connecting Bluetooth devices.
-* Library **Pillow**, required for image manipulations.
 * Version control system **git**, required for installing software from GitHub.
 * The following media players were installed and configured:
-  * **vlc** - VLC media player 3.0.20 Vetinari. This is the default player.
-  * **mpd** - Music Player Daemon 0.23.12. Configured for **pi** user.
-  * **mpv** - mpv 0.35.1
+  * **vlc** - VLC media player. This is the default player.
+  * **mpd** - Music Player Daemon. Configured for **pi** user.
+  * **mpv** - media player.
 * **shairport-sync**, required to support streaming via AirPlay.
 * **raspotify**, required to support streaming via Spotify Connect.
 * **sqlite3** - command line tool for SQLite database.
 * **rpi-backlight** - this library allows to control DSI Display Backlight.
 * **pyudev** - the library for handling USB disks mounting/unmounting.
-* **udisks2** - the library to poweroff USB hard drives.
 * **pyown**, Python binding for the OpenWeather API, required for the Weather Screensaver.
 * **samba, samba-common-bin** - the libraries for the file sharing functionality.
 * **youtube-dl** - the library for handling YouTube data.
 * **pafy** - the library for fetching information from YouTube video metadata.
 * **psutil** - the library for collecting host computer information (CPU, Memory, Disks etc.).
-* **yahooquery** - the library for the Yahoo! Finance API.
 * **python3-serial** - the library for devices connected through serial interface.
 * **sounddevice** - the dependency library for Vosk.
 * **vosk** - the voice assistant library.
@@ -42,11 +39,11 @@ This disk image has the following software and configuration:
 * **deezer-python** - the library to access the API of the online streaming service Deezer for the Catalog mode.
 * **minim** - the library to access the API of the online streaming services Qobuz, Spotify and iTunes for the Catalog mode.
 
-* Peppy Player configured to start as a service. Peppy Player configured to work in Headless Mode. In this mode it can be controlled from Web UI, IR remote control and voice commands.
+* Peppy Player configured to start as a service. Peppy Player configured to work in Headless Mode. In this mode it can be controlled using Web UI, IR remote control or voice commands.
 
 ### Hardware
 
-Hardware required for the Headless Disk Image:
+Hardware required for controlling a Pi with the Headless Disk Image:
 * Any computer or mobile device with Web Browser to control Peppy Player via Web UI.
 
 ### Installation and Configuration
@@ -75,11 +72,10 @@ sudo raspi-config
 Select and configure the following options (can be different location/wording):<br />
 - System Options / Password
 - System Options / Boot/Auto Login / Console Autologin
-- System Options / Network at Boot
 - Advanced Options/ Expand Filesystem
 - Interface Options/I2C Enable/Yes
 
-Set HDMI audio as ouput if you use it and skip the next step (Audio Configuration).
+Set HDMI audio as output if you use it and skip the next step (Audio Configuration).
 
 Reboot
 
@@ -103,27 +99,15 @@ Add **pi** user to the user groups:
 sudo adduser pi tty
 sudo adduser pi bluetooth
 ```
-Change access rights:
-```
-sudo nano /lib/udev/rules.d/50-udev-default.rules
-```
-from:
-```
-SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0620"
-```
-to
-```
-SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0660"
-```
-
 Set a pretty host name in the network:
 sudo nano /etc/machine-info
 ```
 PRETTY_HOSTNAME=Peppy Player
 ```
-Install Git:
+Install Git and pip:
 ```
 sudo apt-get install git
+sudo apt-get install python3-pip
 ```
 Install Samba service if you plan to use a file sharing:
 ```
@@ -150,11 +134,6 @@ rfkill unblock bluetooth
 echo "deb http://archive.raspbian.org/raspbian/ bookworm main" | sudo tee /etc/apt/sources.list.d/armbian.list
 printf 'Package: *\nPin: release n=bookworm\nPin-Priority: 100\n' | sudo tee --append /etc/apt/preferences.d/limit-bookworm
 sudo apt install bluez-alsa-utils
-```
-Remove the duplicated line:
-sudo nano /lib/systemd/system/bluealsa.service
-```
-#SystemCallFilter=@system-service
 ```
 Install Equalizer ALSA plugin:
 ```
@@ -221,7 +200,7 @@ Uncomment the line if you use a shutdown hardware.
 Install VLC and VLC Python bindings
 ```
 sudo apt-get install vlc
-pip3 install python3-vlc
+sudo apt-get install python3-vlc
 ```
 
 Install **mpd** and **mpc**
@@ -245,7 +224,7 @@ mv mpd.conf ~/.config/mpd
 Install **mpv** and **mpv** Python bindings
 ```
 sudo apt-get install mpv
-pip3 install python3-mpv
+sudo apt-get install python3-mpv
 ```
 
 Install AirPlay **Shairport Sync**
@@ -317,29 +296,32 @@ sudo systemctl disable raspotify
 #### Install Python libraries
 ```
 sudo apt-get install python3-pygame
-sudo apt install libegl-dev
+sudo apt-get install libegl-dev
 sudo apt-get install sqlite3
-sudo apt install python3-smbus
+sudo apt-get install python3-smbus
 sudo apt-get install python3-serial
-sudo apt install python3-tornado
-sudo apt install python3-discogs-client
-sudo apt install python3-feedparser
-sudo apt install python3-pexpect
-sudo apt install python3-pyudev
-sudo apt install python3-psutil
-sudo apt install python3-internetarchive
-pip3 install pyowm --break-system-packages
-pip3 install youtube-dl==2020.12.2 --break-system-packages
-pip3 install pafy --break-system-packages
-pip3 install yahooquery --break-system-packages
-pip3 install vosk sounddevice --break-system-packages
-pip3 install rpi-backlight --break-system-packages
-pip3 install deezer-python --break-system-packages
+sudo apt-get install python3-tornado
+sudo apt-get install python3-discogs-client
+sudo apt-get install python3-feedparser
+sudo apt-get install python3-pexpect
+sudo apt-get install python3-pyudev
+sudo apt-get install python3-psutil
+sudo apt-get install python3-internetarchive
+python -m pip install beautifulsoup4 --break-system-packages
+python -m pip install pyowm --break-system-packages
+python -m pip install pafy --break-system-packages
+python -m pip install vosk sounddevice --break-system-packages
+python -m pip install rpi-backlight --break-system-packages
+python -m pip install deezer-python --break-system-packages
 
 git clone https://github.com/bbye98/minim.git
 cd minim
-pip3 install -e .
+python -m pip install -e . --break-system-packages
 ```
+copy manually **minim** folder
+copy manually two folders from youtube_dl-2023.8.7 to .local/lib/python3.11/site-packages/
+copy manually pafy/backend_youtube_dl.py
+
 To avoid root user for rpi-backlight:
 ```
 echo 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rules
