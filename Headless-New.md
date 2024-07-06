@@ -319,7 +319,9 @@ cd minim
 python -m pip install -e . --break-system-packages
 ```
 copy manually **minim** folder
+
 copy manually two folders from youtube_dl-2023.8.7 to .local/lib/python3.11/site-packages/
+
 copy manually pafy/backend_youtube_dl.py
 
 To avoid root user for rpi-backlight:
