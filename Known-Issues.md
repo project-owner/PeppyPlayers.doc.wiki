@@ -2,6 +2,7 @@
 
 Use the following commands to fix the YA Stream playback issue:
 ```
+python -m pip install -U yt-dlp --break-system-packages
 cd Peppy
 git fetch
 git checkout origin/master -- ui/player/yaplaylistplayer.py
