@@ -1,3 +1,15 @@
+## Miro Edition
+
+Use the following commands to fix the YA Stream playback issue:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- ui/player/yaplaylistplayer.py
+git checkout origin/master -- ui/player/yasearchplayer.py
+git checkout origin/master -- ui/screen/screen.py
+git checkout origin/master -- util/yastreamutil.py
+```
+
 ## Picasso Edition
 
 Use the following commands to fix the issue related to the saving radio station images from the Configuration Web UI for languages other than English:
