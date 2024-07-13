@@ -13,7 +13,7 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Miro Edition Disk Images (latest release 2024.07.06)
+### Miro Edition Disk Images (latest release 2024.07.06 patched on 2024.07.13)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 07/04/2024 (Bookworm)
 
 The upgrade to the new versions of the OS (Bookworm) and other software (e.g. Python 3.11, Pygame 2) caused many changes in the player's code. As a result of these changes the following functionality is not available in the player anymore:
