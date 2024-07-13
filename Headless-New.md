@@ -28,8 +28,7 @@ This disk image has the following software and configuration:
 * **pyudev** - the library for handling USB disks mounting/unmounting.
 * **pyown**, Python binding for the OpenWeather API, required for the Weather Screensaver.
 * **samba, samba-common-bin** - the libraries for the file sharing functionality.
-* **youtube-dl** - the library for handling YouTube data.
-* **pafy** - the library for fetching information from YouTube video metadata.
+* **yt-dlp** - the library for handling YouTube data.
 * **psutil** - the library for collecting host computer information (CPU, Memory, Disks etc.).
 * **python3-serial** - the library for devices connected through serial interface.
 * **sounddevice** - the dependency library for Vosk.
@@ -309,20 +308,16 @@ sudo apt-get install python3-psutil
 sudo apt-get install python3-internetarchive
 python -m pip install beautifulsoup4 --break-system-packages
 python -m pip install pyowm --break-system-packages
-python -m pip install pafy --break-system-packages
 python -m pip install vosk sounddevice --break-system-packages
 python -m pip install rpi-backlight --break-system-packages
 python -m pip install deezer-python --break-system-packages
+python -m pip install -U yt-dlp --break-system-packages
 
 git clone https://github.com/bbye98/minim.git
 cd minim
 python -m pip install -e . --break-system-packages
 ```
 copy manually **minim** folder
-
-copy manually two folders from youtube_dl-2023.8.7 to .local/lib/python3.11/site-packages/
-
-copy manually pafy/backend_youtube_dl.py
 
 To avoid root user for rpi-backlight:
 ```
