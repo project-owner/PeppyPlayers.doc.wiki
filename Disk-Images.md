@@ -25,11 +25,11 @@ I hope that eventually all these issues will be resolved. If you still need any 
 
 | Display | Image File Name | Disk Image Parts |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New) | [miro-headless.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-headless.img.xz) | 1.54 GB (1,662,467,848 bytes) |
-| [Waveshare 3.5" HDMI](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-HDMI) | [miro-waveshare.3.5.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.3.5.hdmi.img.xz) | 1.58 GB (1,704,084,004 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0-New) | [miro-waveshare.5.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.5.0.hdmi.img.xz) | 1.60 GB (1,722,110,144 bytes) |
-| [Waveshare 7.0" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.0-HDMI) | [miro-waveshare.7.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.7.0.hdmi.img.xz) | 1.62 GB (1,747,970,132 bytes) |
-| [Official 7.0" Touchscreen<br>**WARNING!**<br>The screen is not rotated like in the previous disk images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0-New) | [miro-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-official.7.0.img.xz) | 1.61 GB (1,729,948,224 bytes) |
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New) | [miro-headless.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-headless.img.xz) | 1.60 GB (1,720,823,680 bytes) |
+| [Waveshare 3.5" HDMI](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-HDMI) | [miro-waveshare.3.5.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.3.5.hdmi.img.xz) | 1.59 GB (1,708,664,828 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0-New) | [miro-waveshare.5.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.5.0.hdmi.img.xz) | 1.60 GB (1,726,177,484 bytes) |
+| [Waveshare 7.0" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.0-HDMI) | [miro-waveshare.7.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.7.0.hdmi.img.xz) | 1.60 GB (1,728,844,324 bytes) |
+| [Official 7.0" Touchscreen<br>**WARNING!**<br>The screen is not rotated like in the previous disk images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0-New) | [miro-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-official.7.0.img.xz) | 1.58 GB (1,702,718,280 bytes) |
 
 The login is **pi** the password **miro**. It's highly recommended to change the password after the first login using the **raspi-config** utility.
 
