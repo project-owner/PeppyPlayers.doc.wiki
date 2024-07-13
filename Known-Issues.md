@@ -10,6 +10,13 @@ git checkout origin/master -- ui/player/yasearchplayer.py
 git checkout origin/master -- ui/screen/screen.py
 git checkout origin/master -- util/yastreamutil.py
 ```
+Run the following commands to fix the time labels in case of six digits time (e.g. 01:02:03)
+```
+cd Peppy
+git fetch
+git checkout origin/master -- ui/slider/timeslider.py
+git checkout origin/master -- ui/text/outputtext.py
+```
 
 ## Picasso Edition
 
