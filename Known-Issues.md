@@ -1,6 +1,6 @@
 ## Miro Edition
 
-Use the following commands to fix the YA Stream playback issue:
+Use the following commands to fix the YA Streams playback issue:
 ```
 python -m pip install -U yt-dlp --break-system-packages
 cd Peppy
