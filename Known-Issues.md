@@ -1,5 +1,31 @@
 ## Miro Edition
 
+The following issues have not been fixed in the disk images yet:
+
+To fix the hardware buttons issue run the following commands:
+```
+sudo apt-get remove python3-RPi.GPIO
+sudo apt-get install python3-rpi-lgpio
+```
+To use the **amixer** volume control set the following values in the file **/home/pi/Peppy/configuration/config.txt**:
+```
+[volume.control]
+type = amixer
+amixer.scale = linear
+amixer.control = PCM
+initial.volume.level =
+maximum.level = 100
+```
+
+To fix the radio player startup issue run the following commands:
+```
+cd Peppy
+git fetch
+git checkout origin/master -- peppy.py
+```
+
+The following issues have been fixed in the disk images on 07/13/2024
+
 Use the following commands to fix the YA Streams playback issue:
 ```
 python -m pip install -U yt-dlp --break-system-packages
@@ -17,20 +43,7 @@ git fetch
 git checkout origin/master -- ui/slider/timeslider.py
 git checkout origin/master -- ui/text/outputtext.py
 ```
-To fix the hardware buttons issue run the following commands:
-```
-sudo apt-get remove python3-RPi.GPIO
-sudo apt-get install python3-rpi-lgpio
-```
-To use the **amixer** volume control set the following values in the file **/home/pi/Peppy/configuration/config.txt**:
-```
-[volume.control]
-type = amixer
-amixer.scale = linear
-amixer.control = PCM
-initial.volume.level =
-maximum.level = 100
-```
+
 
 ## Picasso Edition
 
