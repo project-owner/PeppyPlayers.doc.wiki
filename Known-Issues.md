@@ -22,7 +22,7 @@ To fix the hardware buttons issue run the following commands:
 sudo apt-get remove python3-RPi.GPIO
 sudo apt-get install python3-rpi-lgpio
 ```
-To use the **amixer** volume control type set the following values in the file **/home/pi/Peppy/configuration/config.txt**:
+To use the **amixer** volume control set the following values in the file **/home/pi/Peppy/configuration/config.txt**:
 ```
 [volume.control]
 type = amixer
