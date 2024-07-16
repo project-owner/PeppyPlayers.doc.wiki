@@ -17,6 +17,20 @@ git fetch
 git checkout origin/master -- ui/slider/timeslider.py
 git checkout origin/master -- ui/text/outputtext.py
 ```
+To fix the hardware buttons issue run the following commands:
+```
+sudo apt-get remove python3-RPi.GPIO
+sudo apt-get install python3-rpi-lgpio
+```
+To use the **amixer** volume control type set the following values in the file **/home/pi/Peppy/configuration/config.txt**:
+```
+[volume.control]
+type = amixer
+amixer.scale = linear
+amixer.control = PCM
+initial.volume.level =
+maximum.level = 100
+```
 
 ## Picasso Edition
 
