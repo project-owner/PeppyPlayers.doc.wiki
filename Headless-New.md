@@ -26,7 +26,6 @@ This disk image has the following software and configuration:
 * **sqlite3** - command line tool for SQLite database.
 * **rpi-backlight** - this library allows to control DSI Display Backlight.
 * **pyudev** - the library for handling USB disks mounting/unmounting.
-* **pyown**, Python binding for the OpenWeather API, required for the Weather Screensaver.
 * **samba, samba-common-bin** - the libraries for the file sharing functionality.
 * **yt-dlp** - the library for handling YouTube data.
 * **psutil** - the library for collecting host computer information (CPU, Memory, Disks etc.).
@@ -97,6 +96,17 @@ Add **pi** user to the user groups:
 ```
 sudo adduser pi tty
 sudo adduser pi bluetooth
+```
+Change access rights to the tty device:
+sudo nano /lib/udev/rules.d/50-udev-default.rules
+
+from:
+```
+SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0620"
+```
+to
+```
+SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0660"
 ```
 Set a pretty host name in the network:
 sudo nano /etc/machine-info
@@ -307,7 +317,6 @@ sudo apt-get install python3-pyudev
 sudo apt-get install python3-psutil
 sudo apt-get install python3-internetarchive
 python -m pip install beautifulsoup4 --break-system-packages
-python -m pip install pyowm --break-system-packages
 python -m pip install vosk sounddevice --break-system-packages
 python -m pip install rpi-backlight --break-system-packages
 python -m pip install deezer-python --break-system-packages
@@ -317,7 +326,11 @@ git clone https://github.com/bbye98/minim.git
 cd minim
 python -m pip install -e . --break-system-packages
 ```
-copy manually **minim** folder
+copy manually **minim** folder:
+```
+sudo cp -r src/minim /usr/lib/python3/dist-packages
+sudo cp -r src/minim.egg-info /usr/lib/python3/dist-packages
+```
 
 To avoid root user for rpi-backlight:
 ```
