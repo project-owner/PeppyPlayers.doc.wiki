@@ -13,7 +13,7 @@ The following hardware is required for all disk images:
 
 Any additional hardware (e.g. DAC or Amplifier) can be configured after the disk image installation.
 
-### Miro Edition Disk Images (latest release 2024.07.06 patched on 2024.07.13)
+### Klee Edition Disk Images (latest release 2025.02.23)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 07/04/2024 (Bookworm)
 
 The upgrade to the new versions of the OS (Bookworm) and other software (e.g. Python 3.11, Pygame 2) caused many changes in the player's code. As a result of these changes the following functionality is not available in the player anymore:
@@ -25,13 +25,13 @@ I hope that eventually all these issues will be resolved. If you still need any 
 
 | Display | Image File Name | Disk Image Parts |
 |:--------|:----------|:--------------|
-| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New) | [miro-headless.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-headless.img.xz) | 1.60 GB (1,720,823,680 bytes) |
-| [Waveshare 3.5" HDMI](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-HDMI) | [miro-waveshare.3.5.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.3.5.hdmi.img.xz) | 1.59 GB (1,708,664,828 bytes) |
-| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0-New) | [miro-waveshare.5.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.5.0.hdmi.img.xz) | 1.60 GB (1,726,177,484 bytes) |
-| [Waveshare 7.0" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.0-HDMI) | [miro-waveshare.7.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-waveshare.7.0.hdmi.img.xz) | 1.60 GB (1,728,844,324 bytes) |
-| [Official 7.0" Touchscreen<br>**WARNING!**<br>The screen is not rotated like in the previous disk images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0-New) | [miro-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2024.07.06/miro-official.7.0.img.xz) | 1.58 GB (1,702,718,280 bytes) |
+| [Headless](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New) | [klee-headless.img](https://github.com/project-owner/Peppy/releases/download/2025.02.23/klee-headless.img.xz) | 1.57 GB (1,687,360,236 bytes) |
+| [Waveshare 3.5" HDMI](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-3.5-HDMI) | [klee-waveshare.3.5.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2025.02.23/klee-waveshare.3.5.hdmi.img.xz) | 1.62 GB (1,746,765,524 bytes) |
+| [Waveshare 5.0" LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-5.0-New) | [klee-waveshare.5.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2025.02.23/klee-waveshare.5.0.hdmi.img.xz) | 1.55 GB (1,672,402,252 bytes) |
+| [Waveshare 7.0" HDMI LCD](https://github.com/project-owner/PeppyPlayers.doc/wiki/Waveshare-7.0-HDMI) | [klee-waveshare.7.0.hdmi.img](https://github.com/project-owner/Peppy/releases/download/2025.02.23/klee-waveshare.7.0.hdmi.img.xz) | 1.60 GB (1,728,076,152 bytes) |
+| [Official 7.0" Touchscreen<br>**WARNING!**<br>The screen is not rotated like in the previous disk images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Official-7.0-New) | [klee-official.7.0.img.xz](https://github.com/project-owner/Peppy/releases/download/2025.02.23/klee-official.7.0.img.xz) | 1.50 GB (1,620,707,772 bytes) |
 
-The login is **pi** the password **miro**. It's highly recommended to change the password after the first login using the **raspi-config** utility.
+The login is **pi** the password **Klee**. It's highly recommended to change the password after the first login using the **raspi-config** utility.
 
 ### Kandinsky Edition Disk Images (release 2023.09.24)
 Base Operating System: Raspberry Pi OS (32-bit) Lite 05/07/2021 (Buster)
