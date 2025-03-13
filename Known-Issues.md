@@ -1,3 +1,22 @@
+## Klee Edition
+
+Run the following commands before applying fixes listed below:
+```
+cd Peppy
+git fetch
+```
+
+The 'YA Stream' mode is not functional at the moment. Run the following command to avoid player hanging in this mode:
+```
+git checkout origin/master -- util/yastreamutil.py
+```
+
+Run the following commands to avoid the issue with Random/Weather screensaver:
+```
+git checkout origin/master -- screensaver/peppyweather/peppyweather.py
+git checkout origin/master -- screensaver/random/random.py
+```
+
 ## Miro Edition
 
 The following issues have not been fixed in the disk images yet:
