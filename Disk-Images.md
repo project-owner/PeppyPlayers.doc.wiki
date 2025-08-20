@@ -1,6 +1,6 @@
 Disk images simplify Peppy player installation and configuration processes. That can save a lot of time especially for people who are not so familiar with Linux or don't want to learn all the details involved into the configuration process. All software components of the Peppy Player can be also installed and configured manually by following [the steps for the Headless Disk Image creation](https://github.com/project-owner/PeppyPlayers.doc/wiki/Headless-New).
 
-The latest disk images exceed a maximum allowed size for a single file (2GB) on GitHub. Therefore all disk image files have been divided into two files. To get a disk image both files should be downloaded. To extract a disk image use such programs as [**7-Zip** (free, open-source)](https://www.7-zip.org/), **WinRAR** etc. Then write an extracted disk image to your SD card. Minimum SD card size is 8GB. Insert SD card with image into your Raspberry Pi and you are ready to go. The initial startup process usually takes longer than the regular one. Please be patient.
+Minimum SD card size is 8GB. Insert SD card with image into your Raspberry Pi and you are ready to go. The initial startup process usually takes longer than the regular one. Please be patient.
 
 The disk images for the previous releases can be found [here](https://github.com/project-owner/Peppy/releases). The username for each release is **pi** and the password is the name of the edition e.g. **Turner**.
 
