@@ -16,6 +16,10 @@ Run the following commands to avoid the issue with Random/Weather screensaver:
 git checkout origin/master -- screensaver/peppyweather/peppyweather.py
 git checkout origin/master -- screensaver/random/random.py
 ```
+Run the following commands to fix the issue with default radio station icon:
+```
+git checkout origin/master -- util/util.py
+```
 
 ## Miro Edition
 
