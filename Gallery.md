@@ -494,5 +494,27 @@ Here is the futuristic radio placed in the awesome 3D printed enclosure. The pro
 - Power supply
 - 3D printed enclosure designed in Tinkercad
 
+### The Fourth Player by Dee (USA)
+
+Here is the new Peppy Player by Dee. This time the player is based on a Marshall Acton III bluetooth speaker which provides a better sound than ever before.
+
+The following image shows the 3d-printed box with the Raspberry Pi Zero, 128GB USB memory stick (enough space for FLAC files), 5V power supply, power switch and line cord in and out. The player is running a headless Miro Edition of the Peppy Player.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d.4.1.jpg|alt=d4-1]]
+</p>
+
+The next picture shows the last stage of open-box testing.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d.4.2.jpg|alt=d4-2]]
+</p>
+
+The third image shows the finished view from the top: the box is velcroed to the back of the speaker, and you can see the power switch that controls the Peppy Player.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/d.4.3.jpg|alt=d4-3]]
+</p>
+
 
 
