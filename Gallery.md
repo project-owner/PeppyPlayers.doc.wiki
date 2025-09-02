@@ -496,7 +496,7 @@ Here is the futuristic radio placed in the awesome 3D printed enclosure. The pro
 
 ### The Fourth Player by Dee (USA)
 
-Here is the new Peppy Player by Dee. This time the player is based on a Marshall Acton III bluetooth speaker which provides a better sound than ever before.
+Here is the new Peppy Player by Dee. This time the player was based on a Marshall Acton III bluetooth speaker which provides a better sound than ever before.
 
 The following image shows the 3d-printed box with the Raspberry Pi Zero, 128GB USB memory stick (enough space for FLAC files), 5V power supply, power switch and line cord in and out. The player is running a headless Miro Edition of the Peppy Player.
 
