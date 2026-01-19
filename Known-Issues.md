@@ -20,7 +20,7 @@ Run the following command to fix the issue with the default radio station icon:
 ```
 git checkout origin/master -- util/util.py
 ```
-Run the following command to fix the issue with the Voice Assistant functionality:
+Run the following command to fix the issue with starting the Voice Assistant functionality:
 ```
 git checkout origin/master -- voiceassistant/voiceassistant.py
 ```
